@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AI 来了，很多技术人都有感触：原来三周做完的东西，AI 三天就能做出来。编程的溢价，正在缩水。 出路在哪？ 看看市场：FDE 新发布的职位，比传统技术岗位，涨了近五倍。 什么是 FDE？ 没这么高深，是把模型能力转化为业务价值的人。 那么 FDE 是怎么交付一个完整项目的呢？ 一个真实的OPC FDE 项目：影楼老板无心一问"AI 能修图吗"，3 个月，一个人，五大步骤，从一句话需求做到 SaaS 系统上线收款。 第一步：痛点缘起。 一句话需求，一句话痛点，把需求翻译成一个可验收的指标。指标没定下来，一行代码都不写。 第二步：从 Demo 到 PoC。 Demo 验证"能不能做"，PoC 验证"做出来用得怎么样"。另外，PoC 的裁判必须是客户的员工，不能是自己。 第三步：商业化评估。 解决问题，客户付的是成本；包装成产品，客户看的是回报——投资要看数据：市场多大、对手是谁、能不能赚钱、能赚多少。 第四步：面向多企业的 SaaS。 企业客户要的不是功能，是可管理、可计量、可追踪的服务。从PoC 到 SaaS，是一个产品化的过程。 第五步：系统实现与交付。 想通了前四步，第五步反而是最容易的。一个 FDE 项目，最难的从来都不是系统的实现与交付。 限于小绿书 1000 字限制，直播和大家细聊：《企业AI编程，FDE 从一句话需求到 Saas 系统？》，一个真实项目的完整闭环，现场拆解。 欢迎预约，直播间不见不散。]]></title>
+      <description><![CDATA[<p>AI 来了，很多技术人都有感触：原来三周做完的东西，AI 三天就能做出来。编程的溢价，正在缩水。 出路在哪？ 看看市场：FDE 新发布的职位，比传统技术岗位，涨了近五倍。 什么是 FDE？ 没这么</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982113&amp;idx=1&amp;sn=777c59bf8b5a09ae3c40e49b1ed75646&amp;chksm=bc9564bf2d2eb9734eebc9def6a9287acaf4f64d116ce2f3ec2e061166c76f1dc48bd32041db&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 11:41:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[用AI接手老项目，就用这4大步骤，6大工具！（长文，收藏）]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXecRticGDZeChHyXRtKtFWFGTZDabAtNeib61OicbfH6Aib6ICjh46KUJ40KjG3NqoZddRZJd8icicxjq955uIBPef23dl45bibmonxew/640?wxtype=jpeg&amp;wxfrom=0"/><p>昨晚直播《企业级AI编程，老项目接手全流程》，今天把纪要+PPT分享给大家。继续直播AI相关的话题，欢迎预约。【背景】刚接手一个项目，老员工离职，没有文档，没有交接，新需求却已经来了，怎么办？背景：1</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982111&amp;idx=1&amp;sn=90ffe8244c52c4d6f8f20ce05480af61&amp;chksm=bcef45ba8d4a509086cf5211e866e42e75408c680f42479666bc5433136961ac14053028dd26&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXcsvWOFoibEjbiclxXzl8WyV9eM7QBmgaK4mHeiaN3XG6qPQtdr7YMd36hNxSWU9GOaIMw26iccozKF9oibt6fIwccS89gaugLS31hI/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近裁员的密度，远超我的预期。据外媒报道，Meta这轮裁员大概涉及了8000人，约占员工总数的10%。今年预计裁员将达到22000人！然而这次优化并不是因为公司活不下去了，而是公司方向变了，其核心目的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981674&amp;idx=1&amp;sn=9185ade39e6a8ffe0728bc9689afef76&amp;chksm=bc996340c916bac90e7540a5e5d920b9f3bb242cda173906b04a7213cf3bfef8033d631d1a89&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 23 Sep 2026 11:46:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[让AI来解决缓存不一致，spec要怎么写？（6/100）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXexf3ThCdxZzUQXZxoCLMV7mv4ibowdNOJxpRkMGwialL6ic5UAO2raRFIlU41AjMibJgicQegU3iaPaHUeyfAWrrtbzNrFicN6HEH2lM/640?wxtype=jpeg&amp;wxfrom=0"/><p>《AI时代的架构设计100讲》第6讲：缓存不一致AI时代，架构设计变了吗？架构师的职责变了吗？准备新起一个AI时代的架构设计系列，初定100讲，每周更新2-3讲，这是第6讲。上一讲，聊了《Cache</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981668&amp;idx=1&amp;sn=8b96fb9bb927400395b84f9e1c2389d4&amp;chksm=bc3eeea3c523c0dd45d36338bb322d383e68ae5f7d450ff40506bbc072c236f5d3c62f551db4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 22 Sep 2026 11:54:29 +0800</pubDate>
     </item>
   </channel>
 </rss>

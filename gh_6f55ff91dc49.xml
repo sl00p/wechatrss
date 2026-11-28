@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[挖到了 3 个有意思的 GitHub 项目，游戏特效和音效素材。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2X3xZygPESJSj3pRQhS3NppbAmRByeXLV85kFCmPpkNB4sTJgKrfhPbpJgYZMiawwb4xlXiaNMkg3QGibgwvkVht2u4cYt1xvRk4/640?wxtype=jpeg&amp;wxfrom=0"/><p>01技能特效开源项目Elemental Sandbox 是一个用 Three.js 做的网页特效试玩场。你可以操控一个 3D 角色，放出冰刺、闪电、陨石、光束等六种技能。操作有点像《英雄联盟》里放技能</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247538738&amp;idx=1&amp;sn=b16e91824ec21c44e2fa753ab02f2557&amp;chksm=f802a2fe0afceab2a60b5dd7e60e526e2d6d8ce92565b3e49ac7723ff94be48faae61bf43cc5&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 11:32:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[逛了最近刚开源 GitHub 榜单，这 3 个还挺有意思的。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU0cGA5UdGCsoDxqhQnd3fbzX8OK3mS0bP8Vn9lZzJaibiaZ3RawBQTdoDuAicpA7SMjwia9S7BibXazsXV68TVk9b1fNGSibRXMOX7tU/640?wxtype=jpeg&amp;wxfrom=0"/><p>01在 Windows 任务栏看设备电量BatteryHub 是个免费开源的 Windows 小工具。装上它，就能在任务栏看无线鼠标、键盘、耳机和游戏手柄的剩余电量了。电量低时数字还会变红，充电时也会</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247538736&amp;idx=1&amp;sn=36e970efb8b69b95f8b66a102b628a62&amp;chksm=f8244777c5f271a477d89dc9b400cdaee5e8111df615eed1df761e92034968b4d506321801fa&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU3evxIy83v2RrJTlrfYHB9Kb3IR068f8sSSsCjtSwibNSGPZibx8G1lfMvickrbqMepz66Kic1vt1sA0qAGzicc1hw5lafmQCW1OhZo/640?wxtype=jpeg&amp;wxfrom=0"/><p>GPT-6 Astra 上线后，X 上已经出现了一批很有意思的作品。我看最近刷到很有趣的 Demo 整理了一下。有 3D 生成、游戏生成，还有一些是帮助自己工作提效的。01现实物体、建筑数字化复原先看</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247536681&amp;idx=1&amp;sn=3a1f8bf1b30e903324f0eb11a3d7ed8f&amp;chksm=f8ea6816abfdb3afc3ff92e7af9ae662cae59d6eac3658b70735ae624e84b69e5fe2c6be0b21&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 06 Sep 2026 14:33:35 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[盘点本周 TOP 14 的 GitHub 开源项目，看看能用到哪些。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2rvrvnDQ9tCjw6t1oYiaIMmT5V1Vwa37XiaE4P1xeO21EPetBpFFJWCKxSCWzFibxyvwGxht3yGBZdWCWoDSqUoYYsBjMSNXRW7U/640?wxtype=jpeg&amp;wxfrom=0"/><p>01一大波科研 SkillsScientific Agent Skills 收录了 160 多个科研 Skill，并整理了 100 多个科学数据库的使用方式。这些 Skill 包括生物信息、药物发现、</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247536562&amp;idx=1&amp;sn=9a8a6c9921b1c1b4b00ef60b32790354&amp;chksm=f807d41bbd746f8affe8840c63a3dde264f0733752644b2a4547ecc7e17fc63d3f08e50d8774&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Sep 2026 13:41:07 +0800</pubDate>
     </item>
   </channel>
 </rss>

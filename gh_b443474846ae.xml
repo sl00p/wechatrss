@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Claude Code新模式来了！不换模型，Token消耗最高砍掉77%]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/lYDricib2fsm4zbIjiarNibPXpHAcwRib60LkLULzTha7iciabicpk7kfGU1FcyiaDwFg6lOy2WOxFLfjURr9S2RcqqjvRzzKK2mTud1tjkcQPMxbqcA/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 飞野、四月 编辑 | 四月 用过 Claude Code 的开发者，几乎都有过同一种体验：干活确实爽，但看着后台飞速跳动的 Token 消耗和账单，心也在滴血。过去想让 AI 智能体跑得更快</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298162&amp;idx=1&amp;sn=a1c799d007e754ff91b997ab5d5d8625&amp;chksm=bccaf17fadcf2da53f5b8634050799679d0130bde01bace5c2da4ab3d7bac5763bd72050c868&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 10:15:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[智能体 AI 架构：当前挑战与未来机遇]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNj71FibMCUrU0AJLjxk2KSatsZJMkohjL4MCDrZabOXuUUHdutxFd6JhozgfegusRWD0825jKZJj5GQtr8c7CRkOiaYA6TcO6VWk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Rafał Gancarz 译者 ｜ 明知山 大多数软件工程师和架构师对微服务和云原生架构早已耳熟能详，多年来也一直参与构建基于这些架构的系统。基于微服务的系统通常由数十、数百甚至数千个服务</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298162&amp;idx=2&amp;sn=035265cac569ebe5cbdafb3cfdf1b753&amp;chksm=bc454bb69eefd9e4ae2bfd97bc730473ddabe31a554173a888f9b896be47ae104560c1458d10&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 10:15:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Cloudflare 推出面向后量子时代 Web 安全的公共证书颁发机构]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjnbb2CwkxlN3fXZrzhryPSggXSugnQy3kph4ibTdB3Iia6O5L5MkIp3QjiaImbwETvBxJtdZwY5HJwHATibVGtKicCiav79CuQOZce4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Leela Kumili 译者 ｜ 平川 Cloudflare 已经 对默克尔树证书（MTC）进行了测试，并将其作为传统证书链的替代方案。根据 Chrome 实验报告，其中位数性能提升了 9</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298162&amp;idx=3&amp;sn=c75c55625bf15146000ae99e3718d269&amp;chksm=bcdddf031f9d2137b965fdf5e9dbaff8e8d0b2fba18905f1e07634d4a0469728f4059b501e8b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 29 Nov 2026 10:15:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[年烧百万美元后的多Agent大撤退：为什么这位前谷歌架构师年初鼓吹裁员50%，年底却亲手拆掉AI工厂？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNj5LdqSwY2fPqwicJINZENzLhBDicRzS0E7HFucI6JjPoo9kvJDfaXYiabo6eFQkSP2k0riaUNS9xABWWvj0pNpnsL9kTAyXRPdxibw/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜林绮蓓策划｜Tina去年底到今年初，拥有四十年编程经验、曾任职于谷歌和亚马逊的资深架构师、前 Sourcegraph 工程负责人兼畅销书《Vibe Coding》作者 Steve Yegge，曾</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298131&amp;idx=1&amp;sn=cf2368b9d595689d6cd483b676e6e2ea&amp;chksm=bc740f993a5e96b2093fe8ac7835f65d579818182807b6432b766771ba04c858217e9412453a&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgTia8a631GdbLuEzojMYIy5XXXq0EcZgM9M9XQrZ6SkHCR1UJSVIuyaE8B2CIgoQuMNiatOuJQEgpmY9zpFWypATK6VOicEFae0E/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 白默11 月 13 日，2026 年达喀尔青年奥林匹克运动会将在塞内加尔闭幕，这是奥林匹克运动首次进入非洲。中国代表团也派出了 66 名运动员参赛。把奥运带到非洲大陆，是本届青奥会写下的第一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297181&amp;idx=1&amp;sn=913847eeb5801c4e810a1136841b0fb2&amp;chksm=bc17a0e0b21c8f883d446602bd81cffe03f91d59add36203d9bc8ade85369c2dbe7f8d60450b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 13 Nov 2026 14:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[智能互动 Agent 在快手商业场景的落地实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaFjcuBD4pgTEiajayRRzWXFaricDRiauKeAwKIbq6Y12mZXzzAW18oyicAdMpibDC4kPb8o4fuNick630OWZlL3bUiaV6iaSyqO7xL23Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 邱慧，快手大模型应用算法专家编辑 | 宇琪审核 | 罗燕珊策划 | AICon 全球人工智能开发与应用大会随着大语言模型能力的持续演进，电商场景下的智能对话系统正从传统 FAQ 问答向具备规</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297181&amp;idx=2&amp;sn=99a3272a1cd987cc96e9be0941de758f&amp;chksm=bca642d3834c6eb8134b76a9c30d716a000eb819f7a43f4edd365874161ed4550a7ee5d37c22&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 14:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Cloudflare 推出面向 AI 应用程序的 Web Search API]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNj2arEu2bCm9lIVYaoAWIwjBvEcdj4JcdCKl79GlwK0ib5z6JickthAshwYhNDG7SpH7uq5KWzr48V5JmOgYNLGpCSicNOfyZeeq4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Renato Losio 译者 | 平川 Datadog 发布 Scout，一个用于排查生产问题的模型。它在 Bits Investigation（该公司的 AI SRE 产品）中运行，能够</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297181&amp;idx=3&amp;sn=85e5a9f6502386a8e00ef958b48a4094&amp;chksm=bcc3c876af189081f88e62b9c6c8570a5c94ad7cd41fab2dfca0a298ecfc811fb4e1aa9c0cbc&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 14:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Token 越烧越多，利润却没涨：李彦宏要重新设计企业组织]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhux1tNZPPoXu0cV0s570UOfibNVU9hhj5azPnFVhm4KRFdkcOAB1rqUtUTYEyiaqHJOACNh8VNkwjBgibWD76vMZ7STBpkhaZ9h4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 褚杏娟 “为什么我的 Token 花费越来越多，但是收入和利润不见涨？”百度创始人李彦宏在 2026 百度世界大会上抛出了一个不少企业正在面对的问题。他观察到，一些年初还在强调 Tokenm</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297121&amp;idx=1&amp;sn=c16a0c5f477c988e7d1db150d7aed9cf&amp;chksm=bce78b8414837f312deee9a4a3b54874d9ad63d694b9a79ae25c49bf34dc4cc1f53ece36432f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 12 Nov 2026 13:52:40 +0800</pubDate>
     </item>
   </channel>
 </rss>
