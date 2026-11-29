@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[字节跳动 ByteKMP 技术沙龙：从基建优化到业务落地]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BRUibSegkTcPHg5xPJGlx8LziblQVhgDaxpwiaS8Md5waekbs5m9PprksmSicvtd3xS2hZIHG8uboModchT1qHia38VpDOXLicRmB2TfA9WGyq8FA/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月1日 14:00–17:00，我们邀请到了来自JetBrains团队的Frederik Pietzko 及 字节跳动多位工程师，一起聊聊 Kotlin 生态的演进路线，字节跳动 ByteKMP</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&amp;mid=2247548646&amp;idx=1&amp;sn=fbb8e2728fed3e8560c0f7b43ce01fb9&amp;chksm=fd76137e4db1c84aeb4f923963c08b57f588701bccd0dfb58c19c16461d3d7bc73a41918cd5d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 21:11:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[好项目别藏着！来参加掘金 X-Lab 年度大会！]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BRUibSegkTcNKdJkLibQJXIKCpujgG3YpcN9NFOZoAM1icy6Vvf4aApw2ZoNPYjCaicWgicpdSk7NXe0lcw0vPzUaSTG8pHc5sHBNA6M7UyM5nLI/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 带来的新生意，可能就藏在你身边某个开发者朋友的电脑里。也许你的朋友正在开发一款 AI 工具，也许某个独立开发者已经悄悄做出了一个有意思的产品，又或者，你所在的技术社群里，正有人在寻找新的产品机会</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&amp;mid=2247548628&amp;idx=1&amp;sn=a46ffec1ded38aecec13a3fc371fe984&amp;chksm=fd2e2d09ce12a71aa39b95c8d327a3d67a180aefa5406fde10a1a8e00524a4e6a8c2a24efda8&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/lCQLg02gtibuAOpPyRmlcbStA5W76cgj80MqfNwpibEnvJaibnG5yUt9f0pECvzvWX81dHicsicVb4Licat5dM57F0GQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>1. 参考flea-cache使用之Redis哨兵模式接入源代码:https://github.com/Huazie/flea-framework/tree/dev/flea-cache2. 依赖je</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&amp;mid=2247547599&amp;idx=1&amp;sn=378375f431307238ce2f60428b0d808b&amp;chksm=fd4d929430310b5443f1b429ba1b97900ceed1d3cd0337208e8b05e188ebebc9ea9e3a491571&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 25 Dec 2025 08:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[不仅免费，还开源？这个 AI Mock 神器我必须曝光它]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/lCQLg02gtibvKPYoRAuFHeiboYCkfIhhImKm4NdecyEE5ib2HKWZw3tO2E2Sk85ShHibwAX5dYlB1zEJsxlGDGPVqA/640?wxtype=jpeg&amp;wxfrom=0"/><p>此前用 Popup 弹窗做联调，窗小、易误关、操作繁琐；于是我重构为 Sidebar 常驻侧栏：规则随时可见，刷新也不丢。「换成 Sidebar 侧边栏」：钉在页面右边，想开就开，数据都存着，再也不怕</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&amp;mid=2247547598&amp;idx=1&amp;sn=c54e9131fe49fae7627f8fc02c7ed4ac&amp;chksm=fd51b4b0ff48820d11964a438d279b6dc7601ab1c1d138be0dacc51bab2a78c969caa09ab576&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 24 Dec 2025 08:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

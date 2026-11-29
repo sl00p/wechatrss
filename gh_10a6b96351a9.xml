@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[11月份，我分享5次企业AI编程，每次都有几千字的纪要（见下方链接），并且分享了PPT和资料。 第一次，《企业AI编程，SDD开发全流程》： 1. 通用层三个基线：prd模板、design约束、arch约束； 2. 实例化层三个产出：prd-A、design-A、arch-A； 3. 执行层两个模式：PLAN和CODE。 <a class="normal_text_link mp_article_text_link" data-itemshowtype="0" data-unique-id="mx1ucgwa-hllsut" target="_blank" href="https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981945&amp;idx=1&amp;sn=51d24fba628274caf933a1e098ecd4dc&amp;scene=21#wechat_redirect">代码都被AI写了，那规范是AI写，还是人来写？（SPEC与PPT可收藏）</a> 第二次，《企业AI编程，10倍个人提效》： 1. 最内层提效，体系化开发流程，保证交付质量； 2. 中间层提效，Loop工程，提高单任务效率； 3. 最外层提效，多 Agent 调度，并行任务。 <a class="normal_text_link mp_article_text_link" data-itemshowtype="0" data-unique-id="mx1ueq6i-9d9ew8" target="_blank" href="https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982013&amp;idx=1&amp;sn=54f64cd7d4b7fd16932521956df6a411&amp;scene=21#wechat_redirect">保证质量的前提下，AI编程，到底有没有可能实现10倍提效？（长文，收藏）</a> 第三次，《企业AI编程，10倍团队提效》： 1. 调用进网关； 2. 配置进仓库； 3. 质量门禁进CICD； 4. 经验进知识库； <a class="normal_text_link mp_article_text_link" data-itemshowtype="0" data-unique-id="mx1ufym3-z60585" target="_blank" href="https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982040&amp;idx=1&amp;sn=ca70f7a022d379a3a9efcd0d9c40ef6c&amp;scene=21#wechat_redirect">想要团队提效？编程Agent必须统一，岗位必须融合，团队必须拆小！（很多人都不同意）</a> 第四次，《企业AI编程，用AI接手老项目》： 1. 了解项目资料：把项目 Wiki 和代码地图建起来（Zread 和 codemap）； 2. 明确需求与方案：把模糊需求问到能执行，把方案定下来（grill-me 和 to-spec）； 3. 代码实现与 Review：AI 写、换个 AI 查（ponytail, implement, code-review）； 4. 测试与验收：用例跑起来，人工兜底（TDD）。 <a class="normal_text_link mp_article_text_link" data-itemshowtype="0" data-unique-id="mx1uhfml-zidl9s" target="_blank" href="https://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982111&amp;idx=1&amp;sn=90ffe8244c52c4d6f8f20ce05480af61&amp;scene=21#wechat_redirect">用AI接手老项目，就用这4大步骤，6大工具！（长文，收藏）</a> 企业AI编程，分享继续，这次聊聊FDE做项目的过程，分为几步？难吗？每个人都能做吗？ 欢迎预约，一起来玩。]]></title>
+      <description><![CDATA[<p>11月份，我分享5次企业AI编程，每次都有几千字的纪要（见下方链接），并且分享了PPT和资料。 第一次，《企业AI编程，SDD开发全流程》： 1. 通用层三个基线：prd模板、design约束、ar</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982115&amp;idx=1&amp;sn=24aa2d442ab45d08bf64a19d0212ae5a&amp;chksm=bc10b99fdbdf41421469069bcdf4441b87924489a2b0e180a55e1aa1140af262802025697940&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 08:16:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI 来了，很多技术人都有感触：原来三周做完的东西，AI 三天就能做出来。编程的溢价，正在缩水。 出路在哪？ 看看市场：FDE 新发布的职位，比传统技术岗位，涨了近五倍。 什么是 FDE？ 没这么高深，是把模型能力转化为业务价值的人。 那么 FDE 是怎么交付一个完整项目的呢？ 一个真实的OPC FDE 项目：影楼老板无心一问"AI 能修图吗"，3 个月，一个人，五大步骤，从一句话需求做到 SaaS 系统上线收款。 第一步：痛点缘起。 一句话需求，一句话痛点，把需求翻译成一个可验收的指标。指标没定下来，一行代码都不写。 第二步：从 Demo 到 PoC。 Demo 验证"能不能做"，PoC 验证"做出来用得怎么样"。另外，PoC 的裁判必须是客户的员工，不能是自己。 第三步：商业化评估。 解决问题，客户付的是成本；包装成产品，客户看的是回报——投资要看数据：市场多大、对手是谁、能不能赚钱、能赚多少。 第四步：面向多企业的 SaaS。 企业客户要的不是功能，是可管理、可计量、可追踪的服务。从PoC 到 SaaS，是一个产品化的过程。 第五步：系统实现与交付。 想通了前四步，第五步反而是最容易的。一个 FDE 项目，最难的从来都不是系统的实现与交付。 限于小绿书 1000 字限制，直播和大家细聊：《企业AI编程，FDE 从一句话需求到 Saas 系统？》，一个真实项目的完整闭环，现场拆解。 欢迎预约，直播间不见不散。]]></title>
       <description><![CDATA[<p>AI 来了，很多技术人都有感触：原来三周做完的东西，AI 三天就能做出来。编程的溢价，正在缩水。 出路在哪？ 看看市场：FDE 新发布的职位，比传统技术岗位，涨了近五倍。 什么是 FDE？ 没这么</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982113&amp;idx=1&amp;sn=777c59bf8b5a09ae3c40e49b1ed75646&amp;chksm=bc9564bf2d2eb9734eebc9def6a9287acaf4f64d116ce2f3ec2e061166c76f1dc48bd32041db&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<p>决定人生高度的9项底层能力，9月份，第三项：决策力（昨天本期第3次直播），聊了聊重要决策过程中的常见偏见。 当初不觉得，现在回过头来，自己曾经被诸多偏见带歪过。至于偏见，往往自己很难看见。昨天分享了</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981676&amp;idx=1&amp;sn=b5e68b1369e0a1d06c1531a295089e97&amp;chksm=bcccba8a4f67d98e3a9eba52f0f5fd078e3735b9afa7b982b11ea2c4bc21f33f3b046c6a9330&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 24 Sep 2026 12:18:52 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[确认裁员22000人，赔偿N+4！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXcsvWOFoibEjbiclxXzl8WyV9eM7QBmgaK4mHeiaN3XG6qPQtdr7YMd36hNxSWU9GOaIMw26iccozKF9oibt6fIwccS89gaugLS31hI/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近裁员的密度，远超我的预期。据外媒报道，Meta这轮裁员大概涉及了8000人，约占员工总数的10%。今年预计裁员将达到22000人！然而这次优化并不是因为公司活不下去了，而是公司方向变了，其核心目的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981674&amp;idx=1&amp;sn=9185ade39e6a8ffe0728bc9689afef76&amp;chksm=bc996340c916bac90e7540a5e5d920b9f3bb242cda173906b04a7213cf3bfef8033d631d1a89&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 23 Sep 2026 11:46:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz904PmcHynj3nQzKJh34Ph4hsPYTiaYSusGiczQqT58DODEnYXiclibtltz76T0cNIIIFcHCRxicBW7GDynILwibY7a1WVkYz48osDfhJY/640?wxtype=jpeg&amp;wxfrom=0"/><p>导 读用 AI 写代码已经很快了，但管住交付质量、推着仓库持续演进，依然件件耗人。LoopForge 是我们开源的一套团队 AI 研发工作台：不重造编程工具，而是给 Claude Code、Codex</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649808339&amp;idx=1&amp;sn=2e9c890bc411b1419bc589e93718e241&amp;chksm=bfd775663d3fcedbeb99cd7b18aae7364cb1b9c1348c40485bff70d818c8da73620c5fa54562&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 18:12:02 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz906U84TlDEXLemNlmH7ovByaEZIW1SK08iaeHkFWAM5VFKWQCldScb3yzk5FhT2zpETWj61paiaUcU5ZqYd8ZwibUKYaMSJl0Z9mz8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：eileennchen人类最大的优势，是可以把反复验证过的经验沉淀为直觉。对 Agent 来说，能在恰当的时候想起、核对并更新过往经验，才能称得上好的Agent记忆。在构建开源多智能体框架 Oc</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649808338&amp;idx=1&amp;sn=57cfea874bf5950111a3c255609227b5&amp;chksm=bfc49e12d70cc518ee8eb341dc3e4f64099a0d09ca103e84faf594e74c9c299a7cbf32d04218&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907C1b7NtDOOrfLRnftYjcpULnLMNiaPz844uOu6U78SWK5NS8s42UUDglFCKb7huEDhQRicVCRm9qbelnyRbqSzib9MVhPdg3uMOI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：赵秀雯导语：AI 时代下，平台如何做内容治理与分发？SkillHub 作为国内最大的 Skill 社区之一，与小红书、知乎、App Store 这些传统内容社区做推广搜有什么不同？SkillHu</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803078&amp;idx=1&amp;sn=13cad02f15d9addef06e2a31fb3a3f93&amp;chksm=bf90ccf4d6f5be5e649781c24047fcb8cefca1451c848418564def57a09889b093375672e267&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 10 Aug 2026 17:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从胡言乱语到精准改代码：我是如何让 AI 读懂老项目的]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz906ZXFOuRIdibtlpptCbMAvibyjjtymdQjzdfViaFvdic0LE2VicDiapN6D1NfTat9LT8XzgWpfWZXtEeZ1W5kIXdPzibvzSYfNYricWQSw/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：被删AI 时代赋予 AI 的新角色：AI 铲屎官。在 AI 很强的现在，依然很多人会认为，AI 更适用于新项目快速迭代，但很难在一个背负着沉重的历史包袱的项目中起到很大的用处。最近大半年都在重构</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803058&amp;idx=1&amp;sn=f3ed1b512d61666ebc7d4852a33911b5&amp;chksm=bfe2c037e5a30d1378c2882e93396ab4dd03ac6cd9a4a519820cd4af21dc883cabc4799245d2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 07 Aug 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

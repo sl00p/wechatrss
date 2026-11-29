@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[戳破合法的面具：银狐类活动中合法签名远控与深层驻留技术分析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/jHUbrwW0VwVhXm2d0vrict72rETcQPkN3XdAEM9m4HBNOFQPvgGKj9pyWicGgIw6L0u6sFibAlEVgmnjIz47PiarWkhTgmMvbnibdc9cbnOEibXn8/640?wxtype=jpeg&amp;wxfrom=0"/><p>核心发现2026年 10 月到 11 月的银狐类投放链呈现出一个明确趋势：落地组件从自编木马转向带厂商数字签名的正版商业远程管理软件。攻防重心随之从恶意代码的免杀对抗，转移到可信文件的滥用上，文件信誉</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI5ODk3OTM1Ng==&amp;mid=2247512216&amp;idx=1&amp;sn=b06fd5a46456ba51bcdda390601cae01&amp;chksm=ed5226eed66dd75bcba51c2f30c615273b57092f07a090149e34216592895e52aeac1c70eb24&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 17:30:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Sec-Jev：面向基础安全场景的 System One 模型后训练]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/VnHqNyq3Qlicnp4vCgm1bkic39uxK89P67ly9h9O4W3oPD2EO1IFib4p7mV10wIe2KI3rK5Qf8ibImialTTz2V1ia8wm5ibtMNwPjBxlaS1JOasHkQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>安全业务中，大量工作并不需要长篇分析，而需要在极短时间内做出可靠判断：一份外发文件属于哪一类、敏感程度如何；一个终端威胁事件的风险有多高；一个新捕获的文件是否值得投入分析；Agent 读取的一段外部内</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI5ODk3OTM1Ng==&amp;mid=2247512187&amp;idx=1&amp;sn=e218af7c5b8cf59066e68287a8ff2168&amp;chksm=edf85060f90ab59cdac5e4385de99ab6dd52a9dc58e5179e0e5ef62cdc9fcb733d5c40a0bf30&amp;scene=0&amp;xtrack=1#rd</link>

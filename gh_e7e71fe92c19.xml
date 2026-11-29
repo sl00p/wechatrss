@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[SDC2026 议题回顾 | 代码迁移中的安全隐患： Android 框架中 Java-Kotlin 并行实现漏洞的分析与挖掘]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1bWLtj90dM79p9TnspLMDLLksEXibngLON5QFHRicwL6icumIicRaA0a97FYR0WJIoYZpMqdpmLDcxLtlyvtRzXaTMr5vs4icqkhiaI/640?wxtype=jpeg&amp;wxfrom=0"/><p>SDC2026 议题回顾在Android框架逐步从Java向Kotlin迁移的过程中，同一系统组件可能同时保留两套实现。这两套实现虽然服务于相同的功能，却可能因为实现细节的不同而产生语义差异。这些差异</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=1&amp;sn=69ddf4d51c4a57d2c6eef3214d4cc73e&amp;chksm=b074ced6569736be2374f6fbfd5b3c335d55f276dd5015ba2c8c19afeaf793af2abc58f224b3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Linux内核惊现潜伏12年高危漏洞：无需认证，远程拿下Root]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3axmjzV1SBtq9H97RpeCMjuSsI2LPgSvEFqqKGvVb0EzZIrBUbtrJxQPpU75gHPOaRiaRKa2icgVEXbHdkylPfxy68QS63vf9UY/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，Linux 内核 NFS 服务被披露存在一个高危安全漏洞，编号为 CVE-2026-99362，代号 NFS2ROOT，CVSS 评分为 9.8。该漏洞可追溯至 2014 年，攻击者在无需身份认</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=2&amp;sn=ebd3d7d8b75c74bda67828f625ffbb42&amp;chksm=b0ed320efa1ef0158132e1338f1f78e18e6a21ad4886319d77206753a2371a932f94e9050b47&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[今日更新1节 | 当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2bvcQpjzWhR3ZKsVZDBuFalElso4eEiaN9tPZMubqFUUMAMRBHH1A9H1TAK9H9ganBNQLLZpCDFUl792GgU3Tlte23XY47jYzY/640?wxtype=jpeg&amp;wxfrom=0"/><p>今日课程更新Part1在真实的企业安全体系中，防火墙从来不是“绝对安全”的代名词。相反，它位于所有网络流量的最前端，承担访问控制、协议检测与入侵防护等关键职责，是企业边界安全中最核心的一道关口。正因如</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=3&amp;sn=3fa89cf79b05af7ef3caebdd6788b1a3&amp;chksm=b04b2aadd7d469aae87fd779a8c3782e3f0549d97a3d220b67f535c475f549b7a105614328b2&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[安卓root方案APatch SELinux_hide mmap ABI漏洞分析]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K128uIczOsD4oRxsLlu7Q6e24SMUppHUUfAscYm70Ibc9FZygGQ2WsvrSkw69WG7L4SS43oOibib8iclzNAEUbm3jm60ZczsCAxaE/640?wxtype=jpeg&amp;wxfrom=0"/><p>KP 0.13.9 SELinux 隐藏功能漏洞技术分析——/sys/fs/selinux/status mmap ABI 违规分析（检测验证示例见附录）分析对象：KP（KernelPatch）0.1</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624657&amp;idx=1&amp;sn=1414b6655d95ee3d6f624881d5d53838&amp;chksm=b0aacb00b4098784c61f3d52f76a5bb4542ff6bd1b7394e34e82d1f90497792f1288d5672e0a&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0AGRUIZw5yaRTv129o0ETDicrDciaItOic4rH7xJlibZIeofC7uzu4F72AEAR55tf5icsFWbeUNxXXLKnL10sun3ylY8rFqS2kP7xw/640?wxtype=jpeg&amp;wxfrom=0"/><p>做Windows内核漏洞研究，你是不是还停留在：一个人、一套WinDbg，靠经验、靠运气挖洞？一周的审计工作量全凭人肉硬啃；AI给出漏洞假设，但分不清哪些是真相，哪些是幻觉；Fuzz跑了无数崩溃，却很</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624097&amp;idx=3&amp;sn=7125f2b3e674078efe8adf97eca980c4&amp;chksm=b0aff7e85be0e05a79b556da2a242a4177dfcbe8862717059cfee3658df611f0aae4c332b02c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 11 Nov 2026 17:58:10 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SDC2026议题回顾 | ZeroMDASH：领域自适应的Agent-Native 通用漏洞挖掘工程]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0tovFvpKDRqKpYYmhjMZYuwKPM98QbwiaD5hcW5EZW35Zic4e9SNa9qpG4MlXL3GP7SXUk3mKIVakicT4FbrnicwD19ib6Wp0fmv54/640?wxtype=jpeg&amp;wxfrom=0"/><p>SDC2026议题回顾随着大模型能力不断提升，AI Agent 正在逐步参与复杂的软件漏洞挖掘工作。但面对超大型代码仓库和陌生技术领域，如何让 Agent 理解领域知识、建立有效的威胁模型，并持续完成</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624076&amp;idx=1&amp;sn=d81e5d15a36449e5a558cd171bb96c1e&amp;chksm=b0d303147ab858fbde52676f9e0d28990d2fd676c013f833fcf97b0e7388ce4eebf66d8d0d06&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 10 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[当 AI 在加速狂奔，什么反而应该“慢”下来？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/sm1UZBHjpbjACG9w5B3S7NWWiaxvXHKtXEP0B6teibU5U66QRiaia94HHaKBqb09DdhpjMOoibeTxh5EZkbg1ZP40crXWGx4p5MpTd8bYSl8OqOU/640?wxtype=jpeg&amp;wxfrom=0"/><p>王鹏 腾讯研究院专家加速时代的悖论：当“你的 AI”开始对“我的 AI”说话2026 年，人工智能正在经历一次深刻的角色跨越：从过去几年的“对话交互”，全面走向“自主交付”。过去，AI 停留在屏幕侧边</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624076&amp;idx=2&amp;sn=52107da80f8900bcc85ecbf3d1a1faea&amp;chksm=b0051ee98863291cecceb30addccd84d7c2ca52af7b22721d8a9cf1574bb9adc985fecaa1494&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 10 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Google紧急修复Chrome高危零日漏洞：CVE-2026-125350已遭在野利用]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0LKEicqP79eECiaQMVNbBG6HFFh0xxQyIiczpcwtvreAIdWU0DsYxVzMEcRCd7qpTMXic8fGBaM7ibm6TF8v5ibv1ExMm7icr7KEap5o/640?wxtype=jpeg&amp;wxfrom=0"/><p>Google近日发布Chrome浏览器安全更新，修复了一项已遭攻击者在野利用的高危零日漏洞。该漏洞编号为 CVE-2026-125350，存在于Chrome的XML组件中，属于释放后使用（Use-Af</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624076&amp;idx=3&amp;sn=36e6b97c2778f1f3d18d79cc1335d49f&amp;chksm=b06c439e8a7a077e3963dc2ca8c2df1745279faf055549a2dcf9d1fb4fafd582206c50223f4f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 10 Nov 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
