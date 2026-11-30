@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[一次对话上线：开源大模型 0-day 部署实践——华为云 ModelArts × 昇腾 NPU 上的 vLLM-Ascend 部署 Skill 工程落地]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEyTRRo7W98ibibrhZ833icLuSLokqKg0hHk4crH8LzN7hUYJelCtjsr06xYvMqibicb1LqriaGficX3tbicJpGBmtVd6SH4wBQl4wDP46I/640?wxtype=jpeg&amp;wxfrom=0"/><p>【CSDN 编者按】 点击底部阅读全文，查看完整项目实践文档。本文详解华为云 ModelArts 与昇腾 NPU 上的开源大模型 0-day 部署 Skill，通过四层架构、三种拓扑映射、28 项本地</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839291&amp;idx=1&amp;sn=5987604471191aa9cd822f14c57f3e9d&amp;chksm=c38690e10252a52c06b9604094feeb23e76321955e06c8bddf94ac18f5fdecf20469cef60339&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 15:06:25 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[96%开发者工作中已用上AI、Claude Code超越GitHub Copilot，JetBrains 2026开发者报告出炉]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEwn4VfY1WbQVZhjRUibRGqa5lGrfE5X5gksV1OHMBxNdqIficLu4fa3kzkqyWUTCqsgTCyeLC0vMsjzPibd8icI9sJIthRgzmmL7Ak/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 屠敏出品 | CSDN（ID：CSDNnews）过去一年，从代码补全到自主编程，AI 正在一步步进入程序员的日常工作，甚至开始接手越来越多的开发任务。那么，AI 究竟在多大程度上改变了开发者</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839291&amp;idx=2&amp;sn=995ab69638ce5729fcf4705d266bdcca&amp;chksm=c32af3a38f999d48522f85632de6f3a6efe1c1413db1474d09758c805c8927ad96521beac65e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 15:06:25 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[openJiuwen 首发 CoRSI：以协同演进，迈向 AI 研发下一代 AI]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEwrjJIGZullgXREAappjEXRkKDebnjssRUATcLfMryViaVhibll85lGCHxJYxB8MzMzicG17u4YMeh2ZvyqyO04YobODSU62LOiaoY/640?wxtype=jpeg&amp;wxfrom=0"/><p>导语：openJiuwen 首发并开源 CoRSI。CoRSI 是 JiuwenAgentOS 的持续演进引擎，以 Artifact、Harness 与模型的协同演进为核心，让企业 AI 系统运行更快</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839197&amp;idx=1&amp;sn=d1378fc152d99ddbe549ac7fc78d3c1e&amp;chksm=c3e317d5a0388fc42d50c8ee456082efebe9353f7cf3e7bb0e84b3563e1ee3f3b3ce0f27ef4f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEwOChLmtIEGWCNfEKWIhTJRYFAbEgju3dSnRibCfAg9R84Vq6VEza2Mexzfzsne7s1guaziaouuJqvFIsicYXCaFcZw7WZYibQIibHg/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 屠敏出品 | CSDN（ID：CSDNnews）Linux 内核又曝出一批高危安全漏洞，不过这次引发关注的，不只是漏洞本身，还有它们的公开方式。据外媒 Phoronix 报道，Trend M</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247837507&amp;idx=2&amp;sn=38a78e09b5360d443f5f47470d002759&amp;chksm=c3bc8d425f93ad4676c26d75a0de61ade1e6988d4524644818130fb47132ec4b2d4e3c7fa0da&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 23 Oct 2026 14:15:35 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[公司裁掉两个年薪50+万元工程师，花2小时教他用Claude Code「接盘」：“我年薪17万，一个人干三个人的活！”]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjExLQ1Anx2I3TBRIx908SibeYFPCtbvcV7NWVWnwvh02MVlU6ic4m7EpnGgicTm3WboicFYhgKiaoU7lNoLWzlSIPYnZ68Ag6AnxoxRc/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 郑丽媛出品 | CSDN（ID：CSDNnews）“公司裁掉了两名高薪工程师，然后让我和 Claude Code 接手他们的工作，而我的年薪只有 2.6 万美元。”本周，一名来自西班牙的系统</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247837444&amp;idx=1&amp;sn=f85aae662f40bbf38ac83eea19e56b1e&amp;chksm=c319f6f0aa677670aa8d746989de31005e3da6dfe54f4dade71b5949df2200c8ad50abbc5f2f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 22 Oct 2026 15:12:55 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[不换模型，智能体能少犯错吗？WorkSwarm RSI 实测]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEwfko2bDwdB9MFdVe2GJBUH5rKzpEab0cp17m57ZniaQibJAYmLYf6vRZkwfl5FibhGwQiaK48fVnnM5t9pFIzmQGLVRVBicNveddWg/640?wxtype=jpeg&amp;wxfrom=0"/><p>智能体已经能够帮开发者整理需求、编写代码，甚至独立完成一些相对复杂的任务。但在实际使用中，我们经常会遇到一个问题：智能体这次犯了错，经过纠正后完成了任务，下次遇到类似情况，却可能再次出现相同的问题。以</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247837444&amp;idx=2&amp;sn=151c23ea32bd9cd59fa9af74ded1a48d&amp;chksm=c3c4accf15b5bb19dc37aca4feadd3622726e55e697c949d636a2b93398dc5f206c14f22b109&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 22 Oct 2026 15:12:55 +0800</pubDate>
     </item>
   </channel>
 </rss>

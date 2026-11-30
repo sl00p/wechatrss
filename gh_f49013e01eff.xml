@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Harness 标准化后，工程师还需要做哪些工程设计和决策]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/3Xrv1bwNrT5FPsMc27dL3gpub6Hfokcev3J60vydzs32KXZCXwHRYvicLQHYfBxkPzw1cOnR1HGY603I2Jf5Gia8EeadsdgYR6zNJSTkNYGcw/640?wxtype=jpeg&amp;wxfrom=0"/><p>各自手搓 while 循环、拼 Prompt、写正则兜底的阶段已经过去了。各大模型厂商都在投入 Harness，从官方 Agent SDK 到托管运行时，循环调度、工具接入、沙盒和状态管理都有了标准实</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517629&amp;idx=1&amp;sn=239f3fff9b0f73444da3ea2257199680&amp;chksm=f40f22d6e465b7b758e40bea9d98e8b0cab63f985eafc74ee2c83820bd2863599f65b3fb9dd9&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 11:13:16 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AgentTeams 更新：一键部署自动化 AI 研发团队]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/3Xrv1bwNrT4YyUHFyQB4cOHa4kcM1DRJicMdLV6kAY8Quic3HDunIb2bCcg0clribxcEVg2h6Ln23Vibx715havTdn84so8bQDf0axCPZoutf6o/640?wxtype=jpeg&amp;wxfrom=0"/><p>Vibe Coding 缩短了从想法到代码的时间。要让编码提效延伸到整个研发周期，还要做好需求确认、开发与测试之间的交接，以及最终验收。以一个 PR 为例，测试人员需要拿到明确的验收标准和待测提交，审</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517603&amp;idx=1&amp;sn=03aeab191871dee15f0ada2688240a5d&amp;chksm=f488891492ff08793a41ae5c379fe411e2962c55d8d89fbd92e56909b23ddd50fee1b14a3be7&amp;scene=0&amp;xtrack=1#rd</link>

@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[浅谈ios的风控检测与对抗]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1iaSLvtv0jYyMrLcVfs1XjZKPePjqd6LtcR8wmhns6DHBtrbWic45Bf6DOAGrRYemC663BE8kEFpOoPj1OdmiasNDX1Up4xxvNkw/640?wxtype=jpeg&amp;wxfrom=0"/><p>开始分析一个 iOS 应用时，最先遇到的往往不是复杂算法，而是几件很具体的事：进程能不能正常启动，Frida 能不能附加，脚本执行以后，业务还能不能继续。接着，问题会变得有些反直觉。越狱路径已经查不到</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=1&amp;sn=64b33a48636d071a11eea23b5c3c4564&amp;chksm=b02385e5e2729c0ab0450225d31c20980625b9b9c72cb7d105ba6b2c7e0751ae035bf124a0ac&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[伪装成手机检测工具，竟能秘密录音、窃取聊天记录：苹果应用商店曝间谍软件]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2yianwAsbSwl0Miayn6oic55MrSumwrvFAN528TVibX9dAquhdBv1JUqTUTF3sAlCF3bapr0fm86wIQSl3UOoja1ibCGfDDibGWkZwU/640?wxtype=jpeg&amp;wxfrom=0"/><p>一款伪装成手机信号检测工具的 iPhone 应用，在苹果 App Store 上架长达半年，却被安全研究人员发现暗藏间谍软件。该应用能够调用手机麦克风进行录音、追踪用户位置、获取照片和联系人信息，甚至</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=2&amp;sn=033b028419aab3730c94421d8811a93d&amp;chksm=b069c9e77bff49f674615417c0bb2cfb41547bcca211bd758640cdc14e262acb53db55fd8dfa&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[『本周更新1节+彩蛋』冰与火的战歌：Windows内核攻防实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0YbujPnu9sg9oyiaXRJWeKSvNVCW4ljDg56S7hgPVvibw49jNvoL1ngg5zVLdjVOARxfVzsibFbDP5IQB7dgwkibicwdwOKOkibu3MA/640?wxtype=jpeg&amp;wxfrom=0"/><p>彩蛋课堂：OEP注入本周更新在技术迭代如潮的今天，Windows内核依旧是系统安全与开发领域的“兵家必争之地”。它深藏于系统最底层，掌控着内存管理、进程调度、硬件交互的核心权限——既是系统“防火墙”，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=3&amp;sn=29675989c1e7cdc4c3cc342fe46a22fa&amp;chksm=b087dee632a8decbbb82871acdc8a4d1969b7d3d35f032aba72317c5c6ada343c6886b639218&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[SDC2026 议题回顾 | 代码迁移中的安全隐患： Android 框架中 Java-Kotlin 并行实现漏洞的分析与挖掘]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1bWLtj90dM79p9TnspLMDLLksEXibngLON5QFHRicwL6icumIicRaA0a97FYR0WJIoYZpMqdpmLDcxLtlyvtRzXaTMr5vs4icqkhiaI/640?wxtype=jpeg&amp;wxfrom=0"/><p>SDC2026 议题回顾在Android框架逐步从Java向Kotlin迁移的过程中，同一系统组件可能同时保留两套实现。这两套实现虽然服务于相同的功能，却可能因为实现细节的不同而产生语义差异。这些差异</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=1&amp;sn=69ddf4d51c4a57d2c6eef3214d4cc73e&amp;chksm=b074ced6569736be2374f6fbfd5b3c335d55f276dd5015ba2c8c19afeaf793af2abc58f224b3&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1Dz2v8b8rW8LhrFXE1JbvQdnHHL9wmK0oodwiaicibobZYxFJfYicg8z4PwULl9RxKQAktCXovgI4qpMef204ejMAVxa2RYmSnU1k/640?wxtype=jpeg&amp;wxfrom=0"/><p>一年一度的双十一来了！对于网络安全从业者、技术开发者和安全研究人员来说，持续学习、精进技术，是保持竞争力的重要方式。无论你正在学习逆向工程、漏洞挖掘、二进制安全，还是希望深入探索 AI 安全与攻防技术</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624110&amp;idx=4&amp;sn=b6dfda9a1d9ef39804fca01593113103&amp;chksm=b0427c719ab5c4c0a6fb9e9c01ba40a832898186138583ca8bf79716d8ebc7b8ec9a1afd8d5d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 12 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[某咖啡附近门店接口逆向实战：从 Chaos VM 字节码到纯 Node.js 零登录复现]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3ufWP5BYMFibDSQI7Yly1UXE22OajPGMeGXAoKiatbvXibyKAgPl3Semro9VgYnzsXSjXyA57rupEBuaxcfYjov1VEFLv4bDs3TU/640?wxtype=jpeg&amp;wxfrom=0"/><p>目标：不启动微信、不打开小程序，用一段纯 Node.js 代码直接拉取某咖啡"附近门店"列表。手段：xiaojianbang 小程序 trace 抓包 + 反汇编腾讯 Chaos VM 字节码 + 还</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624097&amp;idx=1&amp;sn=f89189c314a5a34170434256981c6a6b&amp;chksm=b05fb5849c30ee8c3613c3e3dea846510f237f26948427d813de357be2d1719e3954d282160b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 11 Nov 2026 17:58:10 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[新型 GhostFrame 恶意软件现身：可控制 VMware ESXi 虚拟机，无需进入系统即可窃取 Windows 凭证]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0VMHTfdj9iaOP5DZ4IVicZvMNPibGQP3dDF1CiaPiaicJVTJE5kFjoNY9mx5IecfWm47MRsMlxu8s6VuWXDkvrLM8FNv8NpfX3FdB5c/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，Recorded Future 旗下 Insikt Group 研究团队披露了一种名为 GhostFrame 的新型恶意软件框架。该框架针对 VMware ESXi 虚拟化环境设计，攻击者在获得</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624097&amp;idx=2&amp;sn=d5e566be4554abe25c7ae078f6218379&amp;chksm=b0a9b128ae11b0661640d630e868475ff083a63efe7a788b63823f473ffed05b2e5f23d3c606&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 11 Nov 2026 17:58:10 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[（参与双11满减）今日更新！AI驱动的Windows内核漏洞挖掘与Fuzzing实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0AGRUIZw5yaRTv129o0ETDicrDciaItOic4rH7xJlibZIeofC7uzu4F72AEAR55tf5icsFWbeUNxXXLKnL10sun3ylY8rFqS2kP7xw/640?wxtype=jpeg&amp;wxfrom=0"/><p>做Windows内核漏洞研究，你是不是还停留在：一个人、一套WinDbg，靠经验、靠运气挖洞？一周的审计工作量全凭人肉硬啃；AI给出漏洞假设，但分不清哪些是真相，哪些是幻觉；Fuzz跑了无数崩溃，却很</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624097&amp;idx=3&amp;sn=7125f2b3e674078efe8adf97eca980c4&amp;chksm=b0aff7e85be0e05a79b556da2a242a4177dfcbe8862717059cfee3658df611f0aae4c332b02c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 11 Nov 2026 17:58:10 +0800</pubDate>
     </item>
   </channel>
 </rss>

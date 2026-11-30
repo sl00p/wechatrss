@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AgentKit 实战：从 “能跑” 到 “可信”，让 Skill 经得起生产检验]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FefN54xdt1spMTiaaeAda0e4ZZgB12F8IkV2ickicxVcvMZo8U5sI11Rf3BicEvkLnR79IZA9jWB7769rytZOIcic3wVG955Zpn5ga70/640?wxtype=jpeg&amp;wxfrom=0"/><p>火山引擎 AgentKit是企业智能体开发与运行平台，连接模型、工具与运行环境，支持 Agent 的构建、运行与治理。技能（Skill）是其中一部分重要能力，用于将企业的业务规则和操作经验组织成可复用</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247524778&amp;idx=1&amp;sn=4a4780334578a8d6f020a5bf44bc034f&amp;chksm=e8b707ff0180e1b047b3fa40d31cd6ee383a9391e518c82a95c230cc266853b25f13a2b3547e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefF8kyW7pGrXAgbWPmbyuIib2xU9qs0QPck0ibEdwAHFnthDIW3Cv10ibbhKrkWSzkXv0VUIsmuB5sECs5bL8Z6HeZFoxzUbVFZAQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>第 18 名，前 0.3%，金牌。在约 6400 支队伍参加的 Kaggle RSNA Knee Abnormality Detection 竞赛中，字节国际商业化 Creative AI 团队的自主</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247524778&amp;idx=2&amp;sn=7089b965cccb2555be5fff9c549a2d3c&amp;chksm=e89ece35816ce24b62b63318fa34a7b1e3bf6ddf06aac6add3de382383ca80feb94814176d7e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[让 SSD 读懂业务优先级——NeoHint 的设计与实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FeeRhRm54k0qhNhQZkzMNLft5YxonZrP6mWf9wBsSmibHKoFgHwo9DVjhZhkUciawemtkZZoIgQQDia5nbvar0Csib29D2dc42LGa0w/640?wxtype=jpeg&amp;wxfrom=0"/><p>服务器 STE 固件团队在 FMS 2026 分享 NeoHint：让主机侧I/O优先级贯穿设备执行链路。在今年美国 FMS 2026（Future of Memory and Storage）峰会上</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247524727&amp;idx=1&amp;sn=5fd1623144dd5847582c8391d3dec46d&amp;chksm=e8f86b3644c5b46bdf077a1f058a882ca9c5149461c2fdea636013a22ea1c772c1cdfd85f6d1&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FeezaxnAem2U0Mg5S309viarPkvcs8tyFvKdzQaZPBggyOzicp2IibL5W3niafCQ17tgbz2ibnib7yTNoy5lkZ92JYEBvjXXfcbt4DKiaM/640?wxtype=jpeg&amp;wxfrom=0"/><p>Agent 真正开始工作后，文件成为新的断点让 ArkClaw 完成一次调研类任务，交付结果往往不只是一段文字。报告、图表、原始数据，乃至后续可继续运行的脚本，都可能同步产出。对 Agent 来说，任</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521375&amp;idx=2&amp;sn=0f9e1f1fc0b9613c809dd6014c82e3ca&amp;chksm=e881194d57503c2b47364b9b3239d5a8ac381cb9ca8492d27959eaac843c37e79cb80f9209bd&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 19 Aug 2026 18:02:29 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[对比与生成：抖音SOTA多模态表征模型DME]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefA9KwkBSh9PWHKjesU1FYwiaXDVX79H95oLWXz2OS22x9teX8PxTtJDERfNINrFHC2No2nicBZtOZbDDuKKzjTjFgMic2tPKEvP8/640?wxtype=jpeg&amp;wxfrom=0"/><p>抖音搜索多模态团队联合中国人民大学高瓴人工智能学院，发布抖音多模态表征模型 DME（Douyin Multimodal Embedding），在多模态表征权威评测榜单 MMEB-v2（78 个数据集，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521321&amp;idx=1&amp;sn=4881e96023fe955d32daac031479bc92&amp;chksm=e834148d1ae69398588cbe6ad9d19f225bfbad2f5328c00ea6ca317299eddd5ed110e1181607&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 18 Aug 2026 19:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Lance Meetup 2026 · 上海站｜正式开启报名！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/z7E34Sf57eiaZQwkBJeXPb5rWibbTUphZBpvOlbl297nWrOFXiaH0GE20IRIfnGKXEn0pm0n2NQlWWT6l8Nc7TZKmYTp426R6j8eSTgXH5HSuc/640?wxtype=jpeg&amp;wxfrom=0"/><p>当 AI 迈向多模态、具身智能与大规模训推，数据基础设施如何平衡成本、性能与治理？Lance &amp; LanceDB 中文社区 · 上海站线下沙龙将于 9 月 12 日正式举办，这也是上半年继北京站之后，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521321&amp;idx=2&amp;sn=3bf7e34ca6f1ec24f8a946668b0518f5&amp;chksm=e831fda1eb83229590c3443c21d62df729c7c83f0cdd51df2284da60b06ddb049400032cbdf5&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 18 Aug 2026 19:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

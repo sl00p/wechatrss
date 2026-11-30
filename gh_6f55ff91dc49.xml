@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[推荐 11 个本月火火火火的 GitHub 开源项目，尤其是第 9 个。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU1kRNArMUVJUZ4gHzT9jXv4sKHDhd1My3RBzPEYl99Uf3nFIvzB6rQElownJdc9tp4ZP0Etia1N3cG1IswAHXGMm22hjDqibQroE/640?wxtype=jpeg&amp;wxfrom=0"/><p>01rea-video：视频拆解刷到一条视频，想知道里面的镜头怎么拍、特效怎么做的。可以用用 rea-video。这个开源项目能把视频按镜头拆开，分析哪些画面是实拍、哪些可能是 AI 生成的、哪些是用</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247538925&amp;idx=1&amp;sn=94419586bfd335e3b4b341787692ea1b&amp;chksm=f89ea8f2f7d8dfb6ce3ba3bedbdc72033c282981651fe93fbbb0114118b87fb0b65a02481134&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 11:50:14 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[民间大神移植《GTA 6》进度已经到 90% 了，这几个 GitHub 项目关注一下。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU1PsVlnvLr4KY1JK0Yo5CFlnF6qWednIlx525WIM8bz1aHtSIVEwT3tqcpvb7I45M4xejaxb5RLb6HY83wOvpQ0FgQ4uf47OOw/640?wxtype=jpeg&amp;wxfrom=0"/><p>01看看 GTA 6 的民间 PC 移植进展PortWatch VI 这个开源项目一个追踪《GTA 6》民间 PC 移植进展的网站。主要关注把 Xbox Series 版本搬到电脑上的重编译、模拟和移</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247538913&amp;idx=1&amp;sn=5c8dac0776a4d4d4a04541f8f4b1ea34&amp;chksm=f8431ba066b7d85aceda8122e50ccb70eaf2ccfcc5683bb2fa1ff5fe5f3b9a3427698e7974b2&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU3GTmia0XXPbzA5oUbWic5s9ib5ucCIIxiaWGxhG4MjwzrvhlPAobYeg48sLOofKxMhbq0pvcnASa4uKRPpGCzoLjSw2B7Va1rSkEU/640?wxtype=jpeg&amp;wxfrom=0"/><p>刚刚，面壁智能小钢炮又上新了。新的端侧语言基础模型 MiniCPM5-2B 正式开源。之前介绍过 MiniCPM 系列的其他模型，截止 26 年 8 月，这个系列开源下载量现在已经突破 5000 万了</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247536728&amp;idx=1&amp;sn=da0f244952a905b6e1e6c2985564c58a&amp;chksm=f8536086a7bf9126486180e0fce9cb3ff02989f62a4909a86768f0d0e49c8bc57d733b679dee&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 08 Sep 2026 12:11:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[最近火出圈的 GPT-6 Astra + 3D 玩法，很多都基于这个神级开源 MCP。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2lJ4TpdBUxLL8OyFKBXDhYb7wxLuVZoVvsVAeLyGibtjdUo4BLohs8Cm2C554YWCTPMAU6CbHj84YQfBt9AFicz9x9MPqfeHpTE/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近看了很多超级炫酷的 GPT-6 Astra 演示，很多是 3D 的，很抢眼。就比如昨天我发的那个帖子。很多人都是用 Blender 这个玩意儿，让 GPT-6 Astra 生成精美的 3D 演示的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247536724&amp;idx=1&amp;sn=f31a6e255ca663a00167fba0e83dd64a&amp;chksm=f84dd13a215dbc9161e9ebf00cb58e9a0ecc833bb5829e2dcf2ec143c841345c9ff29d3ed19d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Sep 2026 12:01:26 +0800</pubDate>
     </item>
   </channel>
 </rss>

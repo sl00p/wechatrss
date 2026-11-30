@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AI 攻击进入“机器节奏”：从 BabidiGhost、Rhysida 到 ARTEX 的真实证据]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOq8o1pH5BN1eFJKuuNlXgTswhFyMxRhQ5SUzO50oWR9Z2z5sDVhtmAuiaL9LibYibvCGffZuUiaDzhicd0PnzTunOBa9emuo7wDllhm0/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · AI 攻击前沿AI 攻击进入“机器节奏”从 BabidiGhost、Rhysida 到 ARTEX 的真实证据漏洞没有突然变得更高级，但弱口令、暴露服务、可读密钥和过度权限，正在被更快、</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521601&amp;idx=1&amp;sn=6d60fbaac991a7ac08c28e1d6213af46&amp;chksm=ebda0c1fca4057ff58fd74d9933fa4bfb4113a23a9d725a58c687cf43fba199caa7aca375151&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 14:58:34 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[11分钟到root：Cairn智能体自主挖出MONAI Label零日]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9dO3I7FvlPWmomYHZiamLvZBuSRHrlnm912llOF5XtiaJD3h7evZ2lU1YiaSPdib5o6UcYEa5Dt0MT95fhnmL5raYW2GclDQ9DBR4/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · 自主智能体 · 零日漏洞11分钟到root：Cairn智能体自主挖出MONAI Label零日Amazon披露的48小时自主渗透战役：操作者只给出目标清单和一句目标，路径规划、接口识别、</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521589&amp;idx=1&amp;sn=512955a83ded1e0e58cce7f07cbdd9bc&amp;chksm=ebc1a01538e0b490e666022c62a5972ab185c0500b07d9d7f6de0970f9929eab924fc9c7e122&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqicEhS2Ox1OslvwwjOgib2LDhPt0DktvdH7UIHtvHdbBedible0GS8Ttu3icPqsD8sFTGKzEq6SPtPX668bKKWlmzWkrcsp3hPuFe4/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁深度分析 · 供应链安全14小时的信任劫持Coder模块注册表供应链攻击事件深度复盘攻击者没有篡改任何一个软件包，只是改了"路标"——而所有信任这个域名的构建流水线，亲手把密钥交了出去。· Clo</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520276&amp;idx=1&amp;sn=c79ece0e56c0524b4614b87ee868af99&amp;chksm=ebd840c30ccf1c2bf7aab4192bf6a7720035a97f67b65681c99f7b82a598331ac5f66d6e6391&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 08 Sep 2026 12:02:44 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[一枚硬币大小的植入设备，60秒接管波音737的“神经中枢”：Bus Driver攻击深度解析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9Rfn9jvicFcno0C7O5QSIoWsUJfLBCBric9dPnTF08qLK8d85zmoTuKw0xpHoUlDOwcAp4IU8QPOt4YE9hnfnwib0O9V5VbH8FNA/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁分析 · 安全研究一枚硬币大小的植入设备，60秒接管波音737的"神经中枢"：Bus Driver攻击深度解析Bus Driver攻击深度解析：从USENIX Security 2026顶会论文，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520263&amp;idx=1&amp;sn=9eea3168151bcc82f3f38b87b296646e&amp;chksm=eb8be0cb9053697336d5f5a3f550eabb265857c0b928a40276eba04d30d043d7fbd6e89411b3&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Sep 2026 16:21:50 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[年底绩效取数分析4小时缩到1小时：靠一套自检验Agent Loop]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr5IoE1wNFo4HvdMIzSg5wCDNZv5m6AHUX7Uh7q9CdCVeP6riaprk0JGz3w21KpzcV7GH8mmwHlTNeyhrgCuVichH4AHg84VCbEJ0/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告每月做经营分析，都得在好几个平台之间筛维度、拼表、对口径，光核对一轮数据就要 4 小时。后来有了 AI</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698414&amp;idx=1&amp;sn=69d51a5dd31d65e7e435067248b4ba77&amp;chksm=eb06372e49da24b651c325c543b8e9e93d0bfd5ac4131e014587e4976f51522af6151f447c15&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 08:45:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[面向多 Agent 并发协作的桌面工作站：OC AgentSpace正式发布！]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr4GQsqbLmSfEibFZ2ac7fSUaSVZNR4C3Uv7qVibCSgAr5sorLicOYSJAlxSHFWVGlWaibObWR6aRIrSpyQO5IbSqej37mltJDpLWeM/640?wxtype=jpeg&amp;wxfrom=0"/><p>使用 AI Agent 处理长周期任务，或并发运行多个 Harness 时，很多开发者往往会遇到这样的难题：如果跑在本地电脑，GUI 操作与浏览器任务会持续占用键鼠焦点和系统资源，干扰日常开发；如果迁</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698414&amp;idx=2&amp;sn=4bb08afdf1fc5e2862629eb7c1c9c4db&amp;chksm=ebedae0d765e924d4c5540c7ff5bb2661e9206cdf1013f4ce1d1315ad48adf1f573ba06ac09f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 08:45:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Agent越来越能干，我反而更忙了？Super Agent的注意力解法]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr5dhgT36K6OeCxLUTGAA1TA8rgarp9RF8lhKaf6ATZec73wjzCwGfc5khaDcX18Q3AOwGPaTRlQfAWwGdB3h6FC3hbz1BYZd34/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告Agent 越来越多，人越来越忙，是否能有一个答案？01从一个忙碌的早晨说起每天早上抵达工位，我的第一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698403&amp;idx=1&amp;sn=35df1f98bff0cb7152262e3ed3817acf&amp;chksm=ebf4b792214fe0b2c66728036a84629b3f108933abdac311679391ee4fd35b966e096aea2298&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr5wx65q8TpsnTZdoCsEicN3lcPRxkyJF4oicvQ1L2ib5lwm2Bn0t856qSvicjPYiaiaDJWEvm10icElVicqIFhoRuictWbYcfic31JGLyfbI/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告随着业务场景和分类标准不断变化，越来越多的规则、边界和例外被写入 Prompt 或定制链路，反馈分类逐</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697102&amp;idx=1&amp;sn=c5f8e6c86d98caed81f32bf357be22a4&amp;chksm=ebd2c6aa2ad6f1785792c16c720a6b3987d0e59978d2a358cb42d93235d5e6a381c76e2c9a0b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 26 Aug 2026 08:46:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[一个Skill搞定服务重构：从链路分析到测试自动化]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr6uMuvYnj83H097cC38tArTXoAEs84VNIEEBBj3P3VSkTd38WYfh8XI8X30SnDEgpC2ia2swkgzsM64jntr5xov9X8kspyEKcZA/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告历史服务重构，主要难点不在于翻译代码，而在于先把多年迭代后散落在调用链里的业务逻辑（如状态机分支、隐式</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697075&amp;idx=1&amp;sn=0811fc825e510ea62db8152d453d6008&amp;chksm=eb2b235984def8821a9fa4fb085de77c659a097b0e83521341ab027cf1de30b381bc3ed24636&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 25 Aug 2026 08:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI时代不吐不快的12条判断]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr7EfQLSpic5Da62TCibC20mrHZiaDTVQePLFIK7Qz1peCaht8iaLqOIyhEjyLtt88rSWgQ6mVP2UWwl86Aaibj9hUd1ZDiaicczlXkRZg/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告 引言和 AI 一起干活有段时间了，有些想法不吐不快。笔者作为一名互联网后台研发，日常的编码、调试</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697030&amp;idx=1&amp;sn=961b696054ae4d9c0f9eda068564203e&amp;chksm=eb2e9c5b6b4729538f4eca597447ce23fa982650edb775f273a6042caa992f9f31e3e2b986ec&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 21 Aug 2026 08:45:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

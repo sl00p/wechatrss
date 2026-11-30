@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[暗网兜售One-Click谷歌账号劫持工具，多款Windows 0Day在售]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX39DvMRfWF6EEstZlSlYwM0EmR98E73diaAfDlaRyxQ36SzicAtYMtSzWCz7zXZtRCCFCe7piauvhsbaHicvcDEkpx3NDegngSLaGc/640?wxtype=jpeg&amp;wxfrom=0"/><p>一名地下卖家声称，用户只需点击托管在谷歌合法域名上的链接，即可劫持对应的谷歌账号。其他卖家则在兜售所谓的Windows 0Day，其中一款工具据称可以在保持微软Defender正常运行的同时，阻断其更</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352110&amp;idx=1&amp;sn=f142e25e7cbc4e422ac81bf566c4928a&amp;chksm=bc0f75f0e965571535e2840a54a14e0a01ab83ceec1c775f0b223b9e9bdfba22eb6f0fface97&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI辅助攻击关联服务器暴露，含73.7万张被盗支付卡]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1ibOjvmX4wVOkgDgpiaovCfr3rsWQvHN09F1V7SIsnljibdQNNefGaib1H22yavWCHtngvFu0NhfoiaTb97aaD06wic9Ib6ODYwqxbM/640?wxtype=jpeg&amp;wxfrom=0"/><p>SOCRadar披露一起AI辅助网络攻击活动，攻击者入侵多家支付处理商，共导致737793张支付卡数据泄露，部分卡片附带CVV码。Part01研究人员发现攻击者暴露服务器含73万余张被盗支付卡一台暴露</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352110&amp;idx=2&amp;sn=79cf88af0bdf451557f39a07473fcec3&amp;chksm=bcb8ae59af85705c47702e23623d3707e55f19b58f23128cb90d5732501869cbe9f825c8a995&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[RabbitMQ曝出严重权限绕过漏洞，攻击者可获取管理员权限读写消息]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3Wiax1XVI2xotPicJHjNY1JSy7rHqKArYLaGSQhYCpHic8Rahdiab7ib81dQRq4DoQO5qU6S8B5kcJ1q3hp4Un9Ext5UN8pQvqDNLg/640?wxtype=jpeg&amp;wxfrom=0"/><p>RabbitMQ存在一处严重漏洞，攻击者无需登录就可以获取管理员权限，进而读取、伪造或删除受影响Broker上的消息。该漏洞仅影响使用OAuth2为管理界面提供认证的特定部署场景。RabbitMQ项目</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352110&amp;idx=3&amp;sn=aa14b4a1a3fc66b0cb8eeb558a4ba2ec&amp;chksm=bc73d8549dd43aa2cb41b7756682f48ad82b166e47c1d4b4dd7cb3baf69bdbfbc5c42d772ade&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[新型Weight2Shell攻击可隐藏AI后门，仅在特定硬件上激活]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0IHnADwLjdcwdk62LUeHoHZiaRnsfnzGDaz23ZbQnBibcFwyp1jlL6p3Rul4mEI6zxOb4xPLv0AWBXAay0zy6SXmZYL7aGWqLso/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01新型Weight2Shell攻击披露网络安全研究人员公布了名为Weight2Shell的新型攻击技术细节，该技术可导致两台运行相同AI模型、加载完全一致权重的设备表现出不同行为。Certi</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352110&amp;idx=4&amp;sn=9420eb5e8542623b618d7f70521a6875&amp;chksm=bcb62d4f0a67a66fc81235b58954171e45d6d249cc479fb027d08de4512dfbae9af9c563e3f9&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[顶尖密码学家成立新审查组，回应AI破解加密传闻]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX26mE8e6WFgPh8cIMvgzazJCuPP8vqGqKqLWFq28naNEzXqngNkvVgLucjHnQvINiaHT7HRlFYUthzq9CcotPWep9j869h9wiaicM/640?wxtype=jpeg&amp;wxfrom=0"/><p>全球多位顶尖密码学家共同组建了一个新组织，计划梳理近期密码破解领域的研究进展，为相关人员提供安全漏洞披露的规范指引。近期外界不断猜测，前沿AI实验室可能已秘密取得技术突破，足以威胁部分应用最广泛的加密</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352025&amp;idx=1&amp;sn=7c0713e17a1abc2901158f8b08c6e2b8&amp;chksm=bc9baeaaadeaa9c7c72216a902992828891c35cb926444a71bc765c2d6fba80851b70079f3d5&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX32fDgwQIsJ8icWECzkEicJKPcjSMarqfbfDmyn2SwkQvuwhCTts7ajLc8srKiaXwd5dmJvllIzhFiaRLbZGJap7cicgMoOCFSnD05s/640?wxtype=jpeg&amp;wxfrom=0"/><p>攻击者在GitHub公开仓库中植入投毒文件，诱导AI编码助手运行隐藏恶意程序。这类恶意程序不仅会窃取开发者凭证，还会利用窃取到的凭证向其他项目扩散。此次攻击活动针对Claude Code、Cursor</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351221&amp;idx=2&amp;sn=66018bbb244cc718b3482e9d9f117746&amp;chksm=bca386ffa6743f4738909b3173f84719429b8555a8ed2d28fefb267e64e1417dce7d543a5a76&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 18 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[东南亚多国政府网络遭长期渗透，攻击者部署定制RAT窃取情报]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX31lEdCw4MuKnPOicc4GTay1Fb7gKTrLxXJCLYjqekAwrvvmsv1ev0WkyvvzsUPIt7bGHyQnibibpmcDIYm7qhnFXDDTztpp2Jvos/640?wxtype=jpeg&amp;wxfrom=0"/><p>攻击者正利用未打补丁的微软Exchange服务器和存在漏洞的Web服务器，入侵东南亚多国政府网络，投放定制远程访问木马（RAT）。这类木马专为隐蔽、长期的间谍活动设计，潜伏期间难以被检测。此次攻击活动</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351221&amp;idx=3&amp;sn=859ee91050ee34b243642bf08d5ba003&amp;chksm=bcb3b7495333e6894874cb2bf85675eb06ded975e7aa0df8ecf5abcce61fdf426b69de6ac794&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[麦当劳iOS应用遭大规模推送通知攻击，引发ARTEX安全担忧]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3qND1t12Puq8BiaS7DWvuRICaiaUWMzicrwibtE6H8SmqmdUAHQwh6KjYjaIbNcIOQZvLUPD13aaOx0icRICBMo8EicOTaYoSX21iayI/640?wxtype=jpeg&amp;wxfrom=0"/><p>据报道，2026年11月17日，麦当劳iOS应用收到大量异常推送通知，外界担忧其通知系统可能遭滥用。Blackorbird报告称，当天14点20分左右，许多用户收到这类提醒，受影响用户以iPhone用</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351221&amp;idx=4&amp;sn=cf496c39d26879e632afa5dd65333858&amp;chksm=bcc295c3121670325858d9c3f62c7a80e24d40de24964825eec4e64ee026ad75fd52b0b8333b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[日本10月网络事件创历史新高，1.85亿条个人记录面临泄露风险]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2yKnEY7aeorlG2jUf0aNfXWlpYJnmTIULHX2x7aZydlK14K45xicIzDFU5XTmPfX7Qk25YIwB7Z6kXXqdEeOWDr76GvJr9ZibZQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>据朝日电视台援引趋势科技数据，2026年10月日本公开披露的网络安全事件达233起，约为此前单月最高纪录的2.4倍。这波事件潮波及企业、服务商和公共机构，攻击者可快速挖掘存储客户信息的系统漏洞，引发广</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351138&amp;idx=1&amp;sn=48d6fa7023f5dfed4992afb91a82f58b&amp;chksm=bcbb04b96f88ff55ef9204a23c6112db104c1df3cb5762820a1f7291d2a87cf89fb6cc8ed487&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 17 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[谷歌披露AI框架可自动将补丁转为漏洞利用，全程无需人工干预]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX23ph8JiaSiaQOyEFtdsbaoiaE017eOQAeia7JCrae3MSGkowPulyPXWKhQqUlz4h0Y3HxsCOQnx3H2gUsY2Bppo5dmlIrEVibjZWm0/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01首次发现全自主AI攻击框架谷歌威胁情报小组（GTIG）今日发布最新报告，首次发现攻击者使用全程无需人工干预的AI框架，可直接将安全补丁转化为漏洞利用程序。这个名为exploit_agent</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351138&amp;idx=2&amp;sn=a87e0e0d06c058bbab1b4c660838919e&amp;chksm=bc19e7e29d601f304b3b29eadf908473fcc48c7817ca67b3e3f120d0c56d03228f73d464a44a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 17 Nov 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

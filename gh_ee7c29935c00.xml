@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[ext4维护者将4万行代码提交到内核，Linus骂完还是合并了]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBBbDA1Z9n1ouf4H1iagV7INzalKKzQsvCrFEW81E0n1lLUExZccSUKlVOg7ZLUbHxA6kgDJCKaeO5td4Gpmib2dKztY0IbroiaYTw/640?wxtype=jpeg&amp;wxfrom=0"/><p>Linus Torvalds 在邮件列表里骂人不是新闻，但这次他骂的对象和理由都值得看：ext4 维护者把 41197 行新增代码塞进了发布候选阶段，其中大头是验证 AI 生成补丁的 KUnit 测</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627428&amp;idx=1&amp;sn=3148fffc21cdb5b992a4d07687613706&amp;chksm=f5712e313f0be2324f08c47b825d1c34389659853e4d716e599682dd4d71405a1fb8b3558a1b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 01 Dec 2026 19:41:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[一个被遗漏的阈值，回补六个PostgreSQL版本：中国架构师如何把研发做进全球上游]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBCp15ejCoXqHXlBicjHMlXTZ0d6HtuAvD2yKtp2LGdMYyNP506C3gicJxuCWu8ic8hIpUFrhQLqws171hBp1rg3JlSxMEI2eJJNpU/640?wxtype=jpeg&amp;wxfrom=0"/><p>——对话瀚高数据库首席架构师厉超（Chao Li）2026年10月16日，PostgreSQL 开发者邮件列表中出现了一份关于内存管理的补丁。瀚高数据库首席架构师厉超（Chao Li）发现，Post</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627371&amp;idx=1&amp;sn=39398d92e007851e29039ccc64c4d07a&amp;chksm=f5d9667f87d33c2f911fd5faba36fed73d0f659ee7072ae21d8a010f5f9e61ca020d6fd731c7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBBzJrKmIPoU2xjNzEGU2RSEFicPCdZFcgIkdWSuwQvdpb4BszCd8kibItZIIn61fzPG7UOryQhOBmMfAfvibQqf44DwG10DGtzwUo/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，南芥智能与开源中国旗下 AI 基础设施平台模力方舟开展模型及数据集评测合作，首批评测覆盖 40 个模型与 50 个数据集，已在模力方舟部分资源详情页上线。可选的模型与数据集数以万计，开发者动手之</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623880&amp;idx=1&amp;sn=54710bc330a800fe8cda115b1955bdb5&amp;chksm=f57470e46b57911d6cd03e119dcd6f1fea42b0a4d2fece0e591923c56fb65a7056291d734833&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 08 Oct 2026 19:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Jev 有开源平替了：4 款决策模型上线模力方舟，不写代码就能试]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/2vLvuictM9ZHW82VcXyPTVSoialiaSYz0K3WnxoLSJ9bN7NkIAaIa7wMPHftMEbA7Qm3nAp6vsypAv0nE3qQKse38mrc2sh43ibib9gNO4pggk6o/640?wxtype=jpeg&amp;wxfrom=0"/><p>模力方舟现已上线 4 款开源 Jev 形态决策模型：DiffusionGemma-26B-A4B-it-Jev、SemIf-OpenJev-4B、APUS-OpenJev-v1（9B / 4B）和 N</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623855&amp;idx=1&amp;sn=044464d2d7067c2d5b998dc3fbfd4779&amp;chksm=f512d7e17b95d1c0603b51ca9918338ad4fbd3e768ce6f8651057490c1fd854aa4bc517e7998&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 29 Sep 2026 17:13:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
