@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从黑盒到可交互画面：极域 V6.0 连续投屏与远程操控协议逆向]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3v1s7WG95tgEaq46IuyC3V0hyFUvNEOpzKd3q68J88pwibhFwMAZakedNrzjd6ZVkuwQdl0fph48hUTCKPDAkUxVOfnfmnV5PI/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文记录 2026.07.31 研究预览版中连续屏幕观看与远程操控链路的逆向过程。结论来自 IDA Pro 静态分析、官方教师端/学生端真实流量对照、逐字节重放和运行日志验证。本文只讨论隔离实验环境中</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624964&amp;idx=1&amp;sn=158b70f275124aed2c0be193a2b41e29&amp;chksm=b0610b56f72ad7ab763f82b33284550d5385e17f7c8ae055b03ab268baed7c56b791f7e14b18&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[微软披露AI辅助攻击事件：Linux服务器遭入侵，用户数据面临泄露风险]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K06aWLFrukzV5oVmbLYnjhPiahxfTRKiaVCmyMas5hFGlmiaQyL3j8dtT7QtFe555cQOC8N9hLcSLHicTiapItMOia8xOSRUjwMgUuUw/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，微软披露一起利用AI辅助安全测试框架实施的网络入侵事件。攻击者通过PHP应用获取服务器访问权限，进一步窃取数据库凭据、查询ISP用户信息，并向其他服务器扩散恶意脚本。整个过程中，攻击者在短时间内</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624964&amp;idx=2&amp;sn=c4c9e53e772cace18f4e7d32718a145e&amp;chksm=b0d10101e7fbd7bb90c3e3f46d1fadeda899a2dab36e4b6cc824d353b515a401295cd5a9123d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[10节课学：Deepseek大模型安全应用开发]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/1UG7KPNHN8EEzlUx4bJpPEDMPMw4yTBwMpC34QVMiaIzMWodjmibhXxf9fNicY0R2OMyC6IH7rLelxPHESayVjnsA/640?wxtype=jpeg&amp;wxfrom=0"/><p>在攻防对抗不断升级的今天，传统安全工具已难以应对海量漏洞和新型攻击手法。而大语言模型正以惊人的推理和生成能力，为网络安全领域注入全新解题思路——但如何让AI真正落地安全实战？如何将ChatGPT变成你</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624964&amp;idx=3&amp;sn=9fbb4eaa22ad5568ac95beed8573a4fb&amp;chksm=b0624934522dfd1b00cd298cf5de31e2954069d08eec4c4172a739f4c6d21f7e269fab2a486d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[浅谈ios的风控检测与对抗]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1iaSLvtv0jYyMrLcVfs1XjZKPePjqd6LtcR8wmhns6DHBtrbWic45Bf6DOAGrRYemC663BE8kEFpOoPj1OdmiasNDX1Up4xxvNkw/640?wxtype=jpeg&amp;wxfrom=0"/><p>开始分析一个 iOS 应用时，最先遇到的往往不是复杂算法，而是几件很具体的事：进程能不能正常启动，Frida 能不能附加，脚本执行以后，业务还能不能继续。接着，问题会变得有些反直觉。越狱路径已经查不到</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=1&amp;sn=64b33a48636d071a11eea23b5c3c4564&amp;chksm=b02385e5e2729c0ab0450225d31c20980625b9b9c72cb7d105ba6b2c7e0751ae035bf124a0ac&amp;scene=0&amp;xtrack=1#rd</link>
@@ -290,24 +308,6 @@
       <title><![CDATA[SDC2026议题回顾 | AI Agent 攻防下的代码保护之道]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1caClZv0B5JZ5y1efVnjtIllNHOkWqxJMibrGczgzFpAVFjtLVYK5N60mUib2ibOLq5oN4IwAETlrE8QDhgK3wM6oXyyQr2IEY9Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>SDC2026议题回顾随着 AI Agent 能力不断提升，软件逆向分析正从依赖人工经验的逐步探索，向自动化、智能化的分析模式演进。当 AI 能够自主完成代码定位、逻辑还原、动态调试等工作，传统软件保</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624110&amp;idx=1&amp;sn=e2a48f798465227f432e24f6f816f166&amp;chksm=b0a8582151517b2acf96eaf7475668cbc58f6002431a1a3792f11d870c270982c1d34f35b1c1&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 12 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[​黑客兜售月费千美元 Gmail 窃密工具，声称修改密码后仍可持续访问]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1JZBbzoo4rZgWEds4FrgZzVGia5JeCVFK05Zukh1npeCzkOFVfOULAibiasygHpYafvthdN6dOs2p0SnwzOCXosThicFick1I9fpko/640?wxtype=jpeg&amp;wxfrom=0"/><p>一款名为 Remus Stealer 的信息窃取工具正在推广 Gmail 邮箱访问功能，开发者声称，即使用户修改密码、撤销登录会话，攻击者仍可能持续读取邮箱。目前，该能力尚未得到独立验证。近日，网络安</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624110&amp;idx=2&amp;sn=ce04bbc31a63e0825cedb29ab8aa6242&amp;chksm=b056b32a217118ecf533a46f811b03ea7937c5cb4bf23f1a8b741bd71496ac4ce6602fd6e855&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 12 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[已更新至第四章 | 检测大全：Android 检测对抗源码级实战（含试看）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ItbR3fcsibiaONcwgiaYvCOgtJXLR05MtfJwgmQYvUbamHPklcry0An8DP5yqxCbPZZabFnkfMFgrX5TMGwYsYib4CY2kRVjkacQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>-写得一手 Frida 脚本，却屡屡被加固检测拦截？-网上找来的绕过方案，没过多久直接失效；-遇到 DexProtect、Promon 这类企业级壳就束手无策；-只会打地鼠式修补，不知道检测究竟从何而</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624110&amp;idx=3&amp;sn=d6f2d1644bbfbe15e088306ee1dd3b6b&amp;chksm=b004cc79df771387a8519805ad63b3009ecb1145bc05acf638cf419f070abb5f95ffdc86a327&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 12 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[最后几小时！即将截止...看雪课程双十一限时满减]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1Dz2v8b8rW8LhrFXE1JbvQdnHHL9wmK0oodwiaicibobZYxFJfYicg8z4PwULl9RxKQAktCXovgI4qpMef204ejMAVxa2RYmSnU1k/640?wxtype=jpeg&amp;wxfrom=0"/><p>一年一度的双十一来了！对于网络安全从业者、技术开发者和安全研究人员来说，持续学习、精进技术，是保持竞争力的重要方式。无论你正在学习逆向工程、漏洞挖掘、二进制安全，还是希望深入探索 AI 安全与攻防技术</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624110&amp;idx=4&amp;sn=b6dfda9a1d9ef39804fca01593113103&amp;chksm=b0427c719ab5c4c0a6fb9e9c01ba40a832898186138583ca8bf79716d8ebc7b8ec9a1afd8d5d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 12 Nov 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[ty 1.0正式发布：Rust编写的Python类型检查器、已被OpenAI广泛部署使用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDaSlQQ8MUuBleXRUL76dLuyicwD8GQ1jl5kRXFTzXLGqicDRibrMSg8OsVFLHYx9JiaricVsjUU6hdiblxgvBa0geI9zibVY499611hU/640?wxtype=jpeg&amp;wxfrom=0"/><p>知名开源创企 Astral 宣布推出 ty 1.0 正式版，ty 是采用 Rust 编写的 Python 类型检查器兼语言服务器，定位是 mypy、Pyright、Pyrefly 的替代品。和 uv</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627440&amp;idx=1&amp;sn=638424cd1857d84a01109fa321f8b77f&amp;chksm=f5e3befffc7f25fabe676062e06fd01b9d8f77c5b1f0822dd03fe2a88fe4bf0cb94d8067979f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 16:49:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[ext4维护者将4万行代码提交到内核，Linus骂完还是合并了]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBBbDA1Z9n1ouf4H1iagV7INzalKKzQsvCrFEW81E0n1lLUExZccSUKlVOg7ZLUbHxA6kgDJCKaeO5td4Gpmib2dKztY0IbroiaYTw/640?wxtype=jpeg&amp;wxfrom=0"/><p>Linus Torvalds 在邮件列表里骂人不是新闻，但这次他骂的对象和理由都值得看：ext4 维护者把 41197 行新增代码塞进了发布候选阶段，其中大头是验证 AI 生成补丁的 KUnit 测</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627428&amp;idx=1&amp;sn=3148fffc21cdb5b992a4d07687613706&amp;chksm=f5712e313f0be2324f08c47b825d1c34389659853e4d716e599682dd4d71405a1fb8b3558a1b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDjD6O1hfx3RoNBcgp7AwblMNElMDdgRjcIVoYMI6epVHoCgaQ9UPkGE31JnZtkIMjxf2L9Y8MxribibcSGB90ZWfd0xZiaia3BZVU/640?wxtype=jpeg&amp;wxfrom=0"/><p>9 月 22 日，第四届开放原子大赛·2026 开源行业解决方案创新赛（下称北京开源创新赛）公布奖金方案。三个赛道独立评奖，基础奖项 30 个、特设奖项 22 个，合计 52 个获奖名额，总奖池 1</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623899&amp;idx=2&amp;sn=56d63be34d445cdfac3220e95bd62c4f&amp;chksm=f52a32b438ad5446fdaf4ab3c1dace2ad14080b2bd5c01c74880bfca0d9442ee6873f0bcb021&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 09 Oct 2026 18:26:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[开源中国 × 南芥智能：模型评测上线，选模型不再只看总分]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBBzJrKmIPoU2xjNzEGU2RSEFicPCdZFcgIkdWSuwQvdpb4BszCd8kibItZIIn61fzPG7UOryQhOBmMfAfvibQqf44DwG10DGtzwUo/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，南芥智能与开源中国旗下 AI 基础设施平台模力方舟开展模型及数据集评测合作，首批评测覆盖 40 个模型与 50 个数据集，已在模力方舟部分资源详情页上线。可选的模型与数据集数以万计，开发者动手之</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623880&amp;idx=1&amp;sn=54710bc330a800fe8cda115b1955bdb5&amp;chksm=f57470e46b57911d6cd03e119dcd6f1fea42b0a4d2fece0e591923c56fb65a7056291d734833&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 08 Oct 2026 19:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

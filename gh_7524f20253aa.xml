@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[扫地僧模型把漏洞利用练进DeepSeek，硬刚GPT-Cyber]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3NFgHlg6TCgfhUYYVPnCuKbHSM0vrzO6L5ySG5RAic0rjBm5sxKabeO1rTcicqWCkyia3W2KMwD9icib5MAlsjljclBPZOKYRYqZYw/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月2日，AWS re:Invent 现场，OpenAI正式发布GPT-6.2 Cyber，并将其划入受控安全计划“破晓（Daybreak）”。OpenAI在官方推文中直言，GPT-6.2 Cybe</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352198&amp;idx=1&amp;sn=e4cd7a94bc3f00b493e9b93373ab63f3&amp;chksm=bc2a702ecd1f36235ab2a0bf8e606db95228dba47c86a610f3ebcda9a1a608c0029468705d08&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:07 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[黑客在Hugging Face模型中植入窃密木马，诱导用户执行恶意命令]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2ovoTZl6280XY2MyDNoANt6qrwGJJuHfEso4Hhsl2ibUUhWTIrkN2OmUZN3hTmkqXRfvNfSpMRKkQF4ibyZicmHHGibPgib7x1K7Sc/640?wxtype=jpeg&amp;wxfrom=0"/><p>攻击者在两款上传至Hugging Face的AI模型中植入了Windows平台窃密程序，随后篡改模型文件，让模型主动诱导用户运行恶意代码。这些被篡改的模型仍可正常响应用户提问，暴露恶意行为的破绽是回复</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352198&amp;idx=2&amp;sn=b76dbb54a6d0e94f1d27de951f1a1431&amp;chksm=bcffd918af7616f2263528fcd3985f146e3bd5c6edd4dc857ca1b22c292136f4903436ba549c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:07 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Claude发现NIST后量子标准理论攻击，部署暂不受影响]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX35hBpwbTKrSX9BHmFjgRQksNxrW7mF5LwIvOlmSVENqj8l7yr8qBhCL5K2iax05ibiayo9BLUfc695EHfia2UUNfwB05CgfoiaaGrU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Anthropic发布了一项基于尚未正式发布的Claude模型的研究成果，识别出一种理论层面的量子攻击路径，针对NIST两项后量子密码标准底层的部分数学机制。该研究并未给出破解当前实际部署参数下任一标</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352198&amp;idx=3&amp;sn=4148778f9190be717d3a66ae949af335&amp;chksm=bcb732f9b760b3028307602a9e076873d170fd338800ec47dd340c3c79e5e6835e11245a8852&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:07 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[新型usb2shell漏洞披露，恶意USB可获取Linux root权限]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2Xk6rGcZaF1bub8M1o3eGHic3SXMBB3D1XQKGwhHr9NIgbbeQe7ib2hQIxURtNIicPC6WricwUaB1DcA7ibicDibof1vQcM38BzO9msg/640?wxtype=jpeg&amp;wxfrom=0"/><p>恶意USB设备可让未打补丁的Linux系统以root权限执行命令，root是操作系统的最高访问权限层级。该漏洞名为usb2shell，编号CVE-2026-98232，触发时机为Linux内核自动检测</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352198&amp;idx=4&amp;sn=2b4ea1d71a3bd211aef6182013199fc7&amp;chksm=bcb9853314dddab220073969c41288567cc20c98f09fd30a3bb1178ec780287796b7f0954911&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 20:10:07 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[暗网兜售One-Click谷歌账号劫持工具，多款Windows 0Day在售]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX39DvMRfWF6EEstZlSlYwM0EmR98E73diaAfDlaRyxQ36SzicAtYMtSzWCz7zXZtRCCFCe7piauvhsbaHicvcDEkpx3NDegngSLaGc/640?wxtype=jpeg&amp;wxfrom=0"/><p>一名地下卖家声称，用户只需点击托管在谷歌合法域名上的链接，即可劫持对应的谷歌账号。其他卖家则在兜售所谓的Windows 0Day，其中一款工具据称可以在保持微软Defender正常运行的同时，阻断其更</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352110&amp;idx=1&amp;sn=f142e25e7cbc4e422ac81bf566c4928a&amp;chksm=bc0f75f0e965571535e2840a54a14e0a01ab83ceec1c775f0b223b9e9bdfba22eb6f0fface97&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX12UqJeARibCRostibbFbsxfvWmR6qNibouibTGzxeibT6ricYDEh0EkMV1aFRtQwunyg2KTcjXkBCHWnU7RWvndw0Ybcl26qwDV7YnU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01Java4Shell存在预认证RCE风险安全研究公司Calif本周披露，名为Java4Shell的Java漏洞可让未授权攻击者在Jira、Jenkins、Keycloak及另外三款广泛使用</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351312&amp;idx=2&amp;sn=40bb281daf14154393bd18470ced1290&amp;chksm=bc5e34ab0c05a540da35ef5dc9ea6b379cc65fdc3b6eb9b90d2c00d87f5c14b7a6067369713d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 19 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Apache Roller RCE漏洞遭在野活跃利用，CVSS9.8分无需认证即可攻击]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0J3Mm5vjyx2MtEeB5XicDzQNoLtWwevG5EZ7cYxMLpdFMGtubSy3BV2QGLVz5rr8ooQAFVMOQMZrOtzu5eeqZoKBShKbBBrJYs/640?wxtype=jpeg&amp;wxfrom=0"/><p>攻击者正利用Apache Roller的一处严重漏洞发起攻击，该漏洞可导致未授权远程代码执行，Apache官方已紧急发布安全更新。Part01漏洞CVSS评分9.8反序列化缺陷触发未授权RCEApac</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351312&amp;idx=3&amp;sn=cbd58bd6c3becb54dcc856ea1815a105&amp;chksm=bc399b4d5ba4009f308cf9352e23cdf597d8d2c10e26bb7a79cb0f2eef8f90a370d0c68028e3&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI渗透框架CyberStrikeAI单会话执行221次工具操作，无人工审批]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX37L0jjHFibBndZfsRCnEnvY0MKrTa0czM0W0u5xHnVAXZU1XAAQrksHC6N1T9eM7c2DOCia5UUGUGjqUy9dTSM9qsSILB0sN7ek/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年11月16日，一个暴露在公网的CyberStrikeAI工作区在单轮会话中记录了221次工具执行操作。日志显示，框架的工具审批环节没有任何人工决策记录，后续留存的配置也证实审批校验功能已处于</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351312&amp;idx=4&amp;sn=81df5e887db7646f2dda20a35f4da546&amp;chksm=bc7a68f49afa7a2feb2b833a2c1ca930ccf6f816f315e498d6ca8874fc2681aff411edca9404&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Google披露俄罗斯黑客攻击路径，借单次云入侵攻破另一家美国机构]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0Sh0ak62cGGpcTyJV4O4Iyib5ay2vFKZryzGqeEcb1FNfkoOuKUz9tcOEJwyvESa1O71vpK6p3awtJxljyVnXfKxakwVnxpBvo/640?wxtype=jpeg&amp;wxfrom=0"/><p>2025年末，俄罗斯国家支持的黑客入侵了一家美国机构的Google Workspace环境，窃取员工目录与云文件，随后在2026年利用此次入侵获取的信息，攻击了第二家美国机构。Google与Mandi</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351221&amp;idx=1&amp;sn=b997b164abd4181702307140731f1d14&amp;chksm=bc3b4dffd4e9d92c2755d73992dabce3e2725087ba2273c0eda401a4d52078d53c19c6e38f21&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[攻击者投毒GitHub仓库劫持AI编码Agent，窃取开发者凭证]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX32fDgwQIsJ8icWECzkEicJKPcjSMarqfbfDmyn2SwkQvuwhCTts7ajLc8srKiaXwd5dmJvllIzhFiaRLbZGJap7cicgMoOCFSnD05s/640?wxtype=jpeg&amp;wxfrom=0"/><p>攻击者在GitHub公开仓库中植入投毒文件，诱导AI编码助手运行隐藏恶意程序。这类恶意程序不仅会窃取开发者凭证，还会利用窃取到的凭证向其他项目扩散。此次攻击活动针对Claude Code、Cursor</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351221&amp;idx=2&amp;sn=66018bbb244cc718b3482e9d9f117746&amp;chksm=bca386ffa6743f4738909b3173f84719429b8555a8ed2d28fefb267e64e1417dce7d543a5a76&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

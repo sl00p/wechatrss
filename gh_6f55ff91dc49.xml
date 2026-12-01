@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[外网热议的匿名模型揭晓了，阶跃 Step 5 模型用着不烧心。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU0Tlerrr9UYSxKsB1Bkty2hJNeIbmViaNdkgQEyicJEaFqfDdZVqEKKvIk6IiaBJQBhXjibED2xZZpNtSOiadicYibwgwXAIMCNAdOLOs/640?wxtype=jpeg&amp;wxfrom=0"/><p>前段时间，有一个叫 HungerG 的大模型出现在 Qoder 和 OpenCode里。大家不知道是哪家的模型。就先用了起来。最近外网就涌向出了很多 HungerG 的惊艳案例，在外网热议。比如下面</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247538939&amp;idx=1&amp;sn=48d7f0ef709db48c616ca5d7ebc0fb38&amp;chksm=f83ce3b5b265f61682a69daca02d9dc17a87fcf553b1fcc0895ffd0adad77d138d034984577f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 15:32:21 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[推荐 11 个本月火火火火的 GitHub 开源项目，尤其是第 9 个。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU1kRNArMUVJUZ4gHzT9jXv4sKHDhd1My3RBzPEYl99Uf3nFIvzB6rQElownJdc9tp4ZP0Etia1N3cG1IswAHXGMm22hjDqibQroE/640?wxtype=jpeg&amp;wxfrom=0"/><p>01rea-video：视频拆解刷到一条视频，想知道里面的镜头怎么拍、特效怎么做的。可以用用 rea-video。这个开源项目能把视频按镜头拆开，分析哪些画面是实拍、哪些可能是 AI 生成的、哪些是用</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247538925&amp;idx=1&amp;sn=94419586bfd335e3b4b341787692ea1b&amp;chksm=f89ea8f2f7d8dfb6ce3ba3bedbdc72033c282981651fe93fbbb0114118b87fb0b65a02481134&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU3ERlgqb6JmheXFpSMNc0dFFY4LEuLAMJWZpM0icdnjMUlsu7CMPX9wCJTkQ7eF6VXkI6IHicje7zRhHahIbKicm0ke4sOwzwYgBw/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近有一个清华开源的项目，经常登上 GitHub 热榜。我做热门开源项目周榜盘点时，总能看到它。OpenMAIC 开源项目来自清华大学团队，刚开源的时候是一个基于多 AI Agent 的交互式课堂生成</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247536751&amp;idx=1&amp;sn=e3541241f8bd5cf8f3a3883dad32ce69&amp;chksm=f8562bb20a34f0e056fa157e83c143874374662512fdc1dc9ac5c8ea4a8bd4b1c1730b3ebdf6&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 09 Sep 2026 10:59:43 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[把最新开源的 2B 端侧模型接入 DeepSeek Harness，有点子神奇。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU3GTmia0XXPbzA5oUbWic5s9ib5ucCIIxiaWGxhG4MjwzrvhlPAobYeg48sLOofKxMhbq0pvcnASa4uKRPpGCzoLjSw2B7Va1rSkEU/640?wxtype=jpeg&amp;wxfrom=0"/><p>刚刚，面壁智能小钢炮又上新了。新的端侧语言基础模型 MiniCPM5-2B 正式开源。之前介绍过 MiniCPM 系列的其他模型，截止 26 年 8 月，这个系列开源下载量现在已经突破 5000 万了</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247536728&amp;idx=1&amp;sn=da0f244952a905b6e1e6c2985564c58a&amp;chksm=f8536086a7bf9126486180e0fce9cb3ff02989f62a4909a86768f0d0e49c8bc57d733b679dee&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Sep 2026 12:11:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

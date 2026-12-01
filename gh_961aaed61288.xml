@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[“逐行手搓代码的时代已经过去！”微软高管：学习编程语法可能不再那么重要]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEyReXpvyTiaE0cQGIMXPl6gAOxYxlxdPmw3QRiaSBFrBeNKfEQfTGZ5bGkXcSg1UicMXJnEUdCgLp5ybIO9dZr5Bjs60ib7VwO2ukE/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译 | 苏宓出品 | CSDN（ID：CSDNnews）程序员以后还需要一行一行地手写代码吗？微软 Copilot、智能体与平台执行副总裁查尔斯·拉曼纳（Charles Lamanna），最近在一场</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839348&amp;idx=1&amp;sn=ed171c110f305f767a6fd9ced0835070&amp;chksm=c397d7fd0272b88628895e4091941abcf3113dbfffdc7739975c49eb0ac8d0d412b7828183e9&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 16:38:13 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[做了15年PHP框架，Laravel用两个月推出Rust版，性能暴涨18倍！创始人发问：2027年还有多少新项目会选择PHP？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjExqiaaicz7ZFYvJtuLZK8VwQEf4zPnczjHicGtyDampJe2GqZxibEsmhNLQGZaBrljlFx8UanSO9kJd7QN41SLo9YfONrAXZXqgVUI/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 屠敏出品 | CSDN（ID：CSDNnews）一个在 PHP 生态深耕了 15 年的框架，突然决定拥抱 Rust 了。当地时间 12 月 1 日，知名 PHP Web 应用框架 Larav</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839348&amp;idx=2&amp;sn=cc4d9d0400a82c2581a497ba1a868ee7&amp;chksm=c3f7a399bbec17166364d28b07275750e20b7834d9622732d4d1ae88202142263de4804c3cc4&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 16:38:13 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[一次对话上线：开源大模型 0-day 部署实践——华为云 ModelArts × 昇腾 NPU 上的 vLLM-Ascend 部署 Skill 工程落地]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEyTRRo7W98ibibrhZ833icLuSLokqKg0hHk4crH8LzN7hUYJelCtjsr06xYvMqibicb1LqriaGficX3tbicJpGBmtVd6SH4wBQl4wDP46I/640?wxtype=jpeg&amp;wxfrom=0"/><p>【CSDN 编者按】 点击底部阅读全文，查看完整项目实践文档。本文详解华为云 ModelArts 与昇腾 NPU 上的开源大模型 0-day 部署 Skill，通过四层架构、三种拓扑映射、28 项本地</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839291&amp;idx=1&amp;sn=5987604471191aa9cd822f14c57f3e9d&amp;chksm=c38690e10252a52c06b9604094feeb23e76321955e06c8bddf94ac18f5fdecf20469cef60339&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEzrtj5VYAzsOsGtvYnibicxYXpTYD6zbXibjibLoeQmtzv3Oe7Iz8ZfdOwwsdgCOOvoK83GkmmEJj7wJTWnZ6z7MxnBYBOSKibwL6ek/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 已经能快速写出代码、做出亮眼 Demo，为什么开发者依旧被困在电脑前？如今 AI Coding 已成行业发展的大趋势，Vibe Coding 被越来越多的开发者接受。根据 JetBrains 开</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247837555&amp;idx=2&amp;sn=f033b51396feac79f194bd0e13aef63d&amp;chksm=c3bf9608f216f219972ad570c0d5a7569514e1e71ad93d59e794321753c339617fcd9bf09be5&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 24 Oct 2026 09:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[openJiuwen 从双维度 RSI 到 InferRSI 推理自优化：首发昇腾NPU推理加速RSI，实现每个模型自己的推理引擎]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEw8g2UeIVZpUnlOaBT80plTdlZtRT6wo1ic3czafRkQphPTZwFSb52G3MibuQtr6G8iauzS8SnOZxXXQEqvVkw4bf1zotosQtmAWc/640?wxtype=jpeg&amp;wxfrom=0"/><p>openJiuwen 是由华为 2012 实验室联合各产品线团队、以及高校、企业等广大开发者构建的开源 AI Agent 平台，社区代码仓 Star 数已超过 100K。让智能体持续自我改进，是 op</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247837507&amp;idx=1&amp;sn=2ad8d0116922fc70022f83d8e4ce0294&amp;chksm=c398cc1f7f87a919ebd44a3f34289304c1ce48270ceaf8fd88cb5c597a621f3877fd7cd670a5&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 23 Oct 2026 14:15:35 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Linux内核多个高危漏洞疑似被误公开，最高评分达9.0！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEwOChLmtIEGWCNfEKWIhTJRYFAbEgju3dSnRibCfAg9R84Vq6VEza2Mexzfzsne7s1guaziaouuJqvFIsicYXCaFcZw7WZYibQIibHg/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 屠敏出品 | CSDN（ID：CSDNnews）Linux 内核又曝出一批高危安全漏洞，不过这次引发关注的，不只是漏洞本身，还有它们的公开方式。据外媒 Phoronix 报道，Trend M</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247837507&amp;idx=2&amp;sn=38a78e09b5360d443f5f47470d002759&amp;chksm=c3bc8d425f93ad4676c26d75a0de61ade1e6988d4524644818130fb47132ec4b2d4e3c7fa0da&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 23 Oct 2026 14:15:35 +0800</pubDate>
     </item>
   </channel>
 </rss>

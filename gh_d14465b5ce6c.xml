@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[三万字长文：大模型百万上下文难在哪里？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz906HE5cQU1Ejngjrw5gjXOhIf7BGuznj7PendvtmN2oEyXuE4Nb2YxuTgmKaHGDXbd5XuJyhe8OL4tIpT7n2yx0PjicMf6kiaSBG0/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：binnnliu最近Hy4-Flash和Hy4发布了，个人感觉相对于Hy3是质的飞跃，原生支持了多模态和1M上下文，尤其是Hy4以770B参数首次跻身最强开源模型之列，不过，如果我们把视角从模型</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649809928&amp;idx=1&amp;sn=d82cd9ff4350055ddd7e672b5382e876&amp;chksm=bf8d394a023fac4972a78b1f2b039eb3f8bfa21ebaef42dd6f40529c7108bdbc1b3c018a337c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 17:37:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz904PmcHynj3nQzKJh34Ph4hsPYTiaYSusGiczQqT58DODEnYXiclibtltz76T0cNIIIFcHCRxicBW7GDynILwibY7a1WVkYz48osDfhJY/640?wxtype=jpeg&amp;wxfrom=0"/><p>导 读用 AI 写代码已经很快了，但管住交付质量、推着仓库持续演进，依然件件耗人。LoopForge 是我们开源的一套团队 AI 研发工作台：不重造编程工具，而是给 Claude Code、Codex</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649808339&amp;idx=1&amp;sn=2e9c890bc411b1419bc589e93718e241&amp;chksm=bfd775663d3fcedbeb99cd7b18aae7364cb1b9c1348c40485bff70d818c8da73620c5fa54562&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907HgjStYTKCIG0m0whvd6lM0jacHRspic2icK5F1ibsh937NcrqjcDGGNf5b7GHV0R1JwDoBJ1yLAzdxje3UC0mTX9oMdo2FAmLgU/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：孔德远，WorkBuddy 产品经理这是一份 WorkBuddy 的「从入门到精通」完整指南，从下载安装到基础使用，再到进阶玩法与效率技巧，3 万字带你一步步摸清 WorkBuddy 的核心能</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803569&amp;idx=1&amp;sn=325170a0e2bd7117d51dfabbbd79539b&amp;chksm=bf00cb433ba7ba3f45e616d8c88279f976e59ce4b0d04d415e841c0a24de66a8652dd20aed45&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 12 Aug 2026 18:22:45 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[10万+Skill 背后：腾讯SkillHub如何帮用户找到真正好用的那20%]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907C1b7NtDOOrfLRnftYjcpULnLMNiaPz844uOu6U78SWK5NS8s42UUDglFCKb7huEDhQRicVCRm9qbelnyRbqSzib9MVhPdg3uMOI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：赵秀雯导语：AI 时代下，平台如何做内容治理与分发？SkillHub 作为国内最大的 Skill 社区之一，与小红书、知乎、App Store 这些传统内容社区做推广搜有什么不同？SkillHu</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803078&amp;idx=1&amp;sn=13cad02f15d9addef06e2a31fb3a3f93&amp;chksm=bf90ccf4d6f5be5e649781c24047fcb8cefca1451c848418564def57a09889b093375672e267&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 10 Aug 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

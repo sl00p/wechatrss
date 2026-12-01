@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[日志服务 TLS × 火山方舟：让模型调用可查、可复盘、可分析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fec2nZy0n9TP2CAyWkaXOpL9ySYicdZOaQZZDHibfia6gOwsic3kxe8jNgeuIx96GZbHwC7YZx0Z5OQOPvMVLzRFCc7gnmVicGSDGLJM/640?wxtype=jpeg&amp;wxfrom=0"/><p>01 | 从调用查询到任务复盘与使用分析模型调用报错，需找到具体请求、核对错误原因；调用正常返回，需对照实际输入输出，检查回答是否满足任务要求。当图片或视频理解出现偏差，或调整了 Prompt 与参数</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525062&amp;idx=1&amp;sn=b60072b4eaee93472e75df95e606d603&amp;chksm=e8826db9463e80354b5526654ce2497efd49cad02504473b8ada56c50d0a93e8becb0f6d5f4f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 19:04:04 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[OpenViking 在 DolphinBench 记忆评测上领先]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FeeYo2dY5Akkeibwu7WAT9lia7S7ynmWicRIDTBZecajSJTDA4JVxoQU7hf0YcRE9TFLEBZ1K7rgfe4BGNUsNlvmZbaKBk5Cqax61U/640?wxtype=jpeg&amp;wxfrom=0"/><p>📌 在社区 Mem0 团队发布的办公场景记忆评测 DolphinBench 上，OpenViking 600 道题通过了 475 道（79.2%），比第二位（424 道）多 51 道。3 位模拟用户</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525062&amp;idx=2&amp;sn=f9d64a043c3c3f1d7ed903313ca92a29&amp;chksm=e8506fc64c141891f0aaebc9468a53aa4032d3cee283fb45ea0e4fd8fe42b18d7510523da4bd&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 19:04:04 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AgentKit 实战：从 “能跑” 到 “可信”，让 Skill 经得起生产检验]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FefN54xdt1spMTiaaeAda0e4ZZgB12F8IkV2ickicxVcvMZo8U5sI11Rf3BicEvkLnR79IZA9jWB7769rytZOIcic3wVG955Zpn5ga70/640?wxtype=jpeg&amp;wxfrom=0"/><p>火山引擎 AgentKit是企业智能体开发与运行平台，连接模型、工具与运行环境，支持 Agent 的构建、运行与治理。技能（Skill）是其中一部分重要能力，用于将企业的业务规则和操作经验组织成可复用</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247524778&amp;idx=1&amp;sn=4a4780334578a8d6f020a5bf44bc034f&amp;chksm=e8b707ff0180e1b047b3fa40d31cd6ee383a9391e518c82a95c230cc266853b25f13a2b3547e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FeevVyYxKicyR2EEVQt3yzCa3WjaicYuibQ5R2vsicKQSibicy6cLCAibwcicrSo1kTqeKoxLS4PoI9uoSiaID5bxOReQNGXgYCG2zoVayKM/640?wxtype=jpeg&amp;wxfrom=0"/><p>走到一个陌生景点，举着手机让豆包带你逛，它看到路牌标识主动提醒方向，看到建筑开口介绍典故；旁边路人聊天、街边叫卖，豆包不会被带偏，依然只跟你对话。豆包视频通话功能升级后，AI 可以在连续变化的真实场景</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521377&amp;idx=1&amp;sn=3d2f9e30616aa074c8d574c568903ba8&amp;chksm=e874202c8402175cc8550e855088c1831bb754ac4074803ab2c0789fbb1b5c44b24c449bbbb6&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 20 Aug 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Agent Plan x DeepSeek Harness 实践指南]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FedE21KRBN22UUNY9SRcBjUWmXHo74W26xU8DgPvt2jH7ndlvZkKMToAVuFHU7rLNLJZYc7HLS7E3y6RJeuycdPgyWP8qFWW4E4/640?wxtype=jpeg&amp;wxfrom=0"/><p>最新的DeepSeek 智能体应用框架（DeepSeek Harness，简称DSH），Model、Tool、Memory、Sandbox 和 Agent 都是可组合、可替换、可扩展的插件。Harne</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521375&amp;idx=1&amp;sn=e11bc1ebfc05563e0d0ab2d5d47835b5&amp;chksm=e812a47014769c0d16b75493c4d651699273147630a60e54900d9c6b55fc22437ac39d1da4f7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 19 Aug 2026 18:02:29 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[ADrive 智能网盘：让 ArkClaw 的每一份产物，从「临时文件」变成「长期资产」]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FeezaxnAem2U0Mg5S309viarPkvcs8tyFvKdzQaZPBggyOzicp2IibL5W3niafCQ17tgbz2ibnib7yTNoy5lkZ92JYEBvjXXfcbt4DKiaM/640?wxtype=jpeg&amp;wxfrom=0"/><p>Agent 真正开始工作后，文件成为新的断点让 ArkClaw 完成一次调研类任务，交付结果往往不只是一段文字。报告、图表、原始数据，乃至后续可继续运行的脚本，都可能同步产出。对 Agent 来说，任</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521375&amp;idx=2&amp;sn=0f9e1f1fc0b9613c809dd6014c82e3ca&amp;chksm=e881194d57503c2b47364b9b3239d5a8ac381cb9ca8492d27959eaac843c37e79cb80f9209bd&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 19 Aug 2026 18:02:29 +0800</pubDate>
     </item>
   </channel>
 </rss>

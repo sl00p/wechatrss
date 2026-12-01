@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AI知识库自进化实践：从对话轨迹到领域资产]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1xM580YL4YaBHicAaemLbRNTFmYKv4EX9Ticor6VNjMlU5WhY5VTrP4t0uRpiaqC9ob1H6xRZOS9LQ7vhxL54ghtULyqd5sticoibCg/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。一、引言我们搭建了一套面向 AI 研发交付的工程体系，harness 套件 adkit（面向 harness 体系，提供</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562838&amp;idx=1&amp;sn=0394f40607de82abe2c6e201cd46b12d&amp;chksm=e8d1ddf92a067956e9e7be52513a87ac4ad441dcd8d80f43e76100e58c328e39134f4a385588&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 09:40:15 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1xIFOGXiaAwFRuVay2V4SiapZJGwm5cEiaOEMu1chY86kGrBDBzCYIdEIQ4X95MWXyx6Os86y4VwicAoYib89gqQdNOuQIicLSbxZvZk/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。写在前面Coding Agent 在复杂业务中的落地，既取决于模型的编程能力，也取决于业务知识能否被准确供给。需求背后的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562836&amp;idx=1&amp;sn=9c289f2b9b474076494fedd10272beb4&amp;chksm=e8eccbf80c47481fee4408b6f14a2a38ee0c2857e385bec7031cc39c465f0813595d961d272e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1wNDrAYQd3HzQIn8exv9hpMNr0JNKu7VTVIleRiaYUiamo5pgichu5ib3ibaRRuiaxdAnhmXBRoSdqk5yOWdpoibvQ7CUQjLonxolcyicQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读Agent Skills 是一种轻量、开放的能力扩展规范，用于为 AI Agent 扩展专业知识和工作流。本文从概念原理出发，结合真实的工程化项目 trade-ab-skill，系统性地讲解</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561307&amp;idx=1&amp;sn=db2094d35c1d7e91bee65acb69a3bbb9&amp;chksm=e8f3536cb55f9859bbf31ce6aa95b4f1ef778f7bdffa63c29092365dbbecb07c59f74e1b5ac6&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 01 Jul 2026 08:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[给野马套上缰绳：Agent Harness 工程实践 ——从范式理论到钉钉AI招聘的真实落地]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1xJqDIL1ftg8nZoBhcdicTgTwcwT27MNhSfNEHgEGp7HWy6RCNZicdr0OclcAU4kVklVZlRLV2q9SD1720K5DDSCAT3ANctwbdNc/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读写在前面：这不是一篇"概念科普文"。它是写给所有正在被 Agent 折磨、又离不开 Agent 的开发者——那些一边惊叹于一晚上跑出一个像样的 PR、一边在凌晨三点回滚生产事故的人。关于引用</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561292&amp;idx=1&amp;sn=2998894f7f2c9e845adc7bb4912b53b3&amp;chksm=e892e7065940d4533c057073815284fe254ab43e3bbc373837e91084de5a3c192e11563d5cf1&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 30 Jun 2026 08:50:07 +0800</pubDate>
     </item>
   </channel>
 </rss>

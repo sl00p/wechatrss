@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[云计算的客户，正在从人变成 Agent]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgnLSG78y85gmXsxbMzP8wsXwAMaJCibmMVEcl8UEk0KoSaheJ93kickSg56qBErfv8whFsS9ibxElicKds5xVGNiaFWmLiaWoZjWOts/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 凌敏、付秋伟“我们一直倾听客户的声音，而今天，客户是 Agent。”亚马逊云科技 CMO Julia White 在 re:Invent 2026 期间的一场新闻发布会上，用这句话概括了 A</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298437&amp;idx=1&amp;sn=dccb071aad929c7452fea24af0b71378&amp;chksm=bcac4d1fe201ee4cab02d8d3a1786e2695a431162fb5b3956ef7ecbb609f5f3e88ff6e9cf827&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 20:02:47 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI Infra 的下一场效率革命：从极致优化到自我进化]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjZkgOw7LgPBubZvMnmgicpk8y563T8YEz8wboDOb7UbQBa7Zx3Y19qfjo9NliceU67NS0jDyUtzmCy3qpgMzuCgQM0ectDxPRXA/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜冬梅一个 AI Agent，连续工作 40 个小时，最终把 GPU 算子的性能提升至原来的 1.55 倍。这不是传统意义上的 AI 编程演示。在这 40 个小时里，AI 需要反复编写代码、调用编</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298437&amp;idx=2&amp;sn=ef327426af178e20e9fec9c680e66cd5&amp;chksm=bc78656a63b9283e8651a4ec0c28d8fce166bd25d332d0e034aee1fb32d5f12df7fbb63b7b41&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 20:02:47 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[开源数据库 DocumentDB 正式发布 1.0 版本]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaEcS9NLKsvP3EupgxaHQoFzibiaVD6IibbCvrmg8wPs7XDUpoD7sJ6x9iab36hafmQkaUxAyiaTFdu6lNY4F3k5KmQJMib4uQcdH5w0/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Renato Losio 译者 ｜ 平川 DocumentDB 1.0 是首个正式发布的、基于 PostgreSQL 构建且采用 MIT 许可的开源文档数据库。它兼容 MongoDB 网络协</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298437&amp;idx=3&amp;sn=d58115d915a310c982ad54d5f052ef0f&amp;chksm=bcfb3842f4fde5f184106597c603b151edd3b284a5e8798b29d98382be1a5036b90c5409a294&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 02 Dec 2026 20:02:47 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[走出 IDE 窗口，JetBrains 把代码智能交给 Agent]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNia8bBO8Oo3yiauRKZdhLDrffqCn3biczwHXzt140SHM2qnT5oqq1cIvd06bqHYgkib7jInaEukZE6ne9ZYJl8DUZKHpxY0sUUHwQs/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 王玮2026 年 11 月，JetBrains 因为一张启动画面意外引发关注。Rider 2026.3 更新后，开发者打开 IDE，迎面看到一个戴着护目镜的男人（甚至左边镜片还能看到 3 只</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298281&amp;idx=1&amp;sn=9c01f06beb9284c46fc737d22d72495f&amp;chksm=bca93f3a391a1b3d4cc80b6564e2af306756e41955b858f3a0fdb9c62ce88b7daf68196acc5f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaiaE9StFtRLfyibDKsOicEL5CFSozxemDn2XP4zw2IOpoMX4rjzCOAnOSqP9ib8Q9GFjL5okfxRop7lekEpn5HEmkat0tX9IIBGgQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 褚杏娟 “所有 AI 生成的代码都应该开源。”11 月 15 日，开源开发者 Jakub T. Jankiewicz 公开呼吁将 AI 生成的代码全部开源，或者直接放入公共领域。他认为，AI</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297376&amp;idx=1&amp;sn=db7d5ae25399cfd31ed979fddf05742d&amp;chksm=bc47d2a5219eb7ae686b372b23b8216c7cb0cdb3eae8b7b1ebd099e9ae3226462c26505c240e&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 16 Nov 2026 12:27:24 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[星云 Redis 容器化资源降一半交付不用等]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgwLqxKnACvJia1sKnydNJ8YZZiabd0ghZM0gp4y87QzBAZ1qQxMByOafP2PAZWoXbwzqmuia6RXoC18UKLyVg1kPnWPVVjRLOMdY/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 星巴克中国平台工程 星云的 Redis 容器化从立项到上线，用了两个月；但从“能部署”到“敢上生产”，又花了将近一年的时间做专项优化。这一年里我们做的事情，说穿了就一件：把过去靠供应商、靠熟</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297376&amp;idx=2&amp;sn=5bdb5e16523a95269c62c12a3ed1321e&amp;chksm=bc987679be9ae8e1e161f3e1936e7370c4146a00d6f3688c4e434f73295857b60d9e5f077621&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Nov 2026 12:27:24 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI 写得快，谁来接住生产责任]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiaV8MTlicMkYQ5wg6lr7u1ql1b29LEmFRBNcfXLOuiagLT3ZkWc3kbbC49l57LmguYGeicvxYa6ZBoq7NyY2T81P6h3enFe4J4eQU/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 已经能在几分钟内把一个应用的 Demo 写出来，这件事早就不新鲜了。真正悬而未决的，是这些 Demo 能不能走到生产环境，并且一直活下去。近日在 DBTalk 数据库 AI 技术沙龙成都站上，腾</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297376&amp;idx=3&amp;sn=9ed52ff3b361ced8265d43322d22b785&amp;chksm=bc02477a69b7da903078b3c2678ca35895fffbfc124b1c6d65af956dbe41e5217b49d0c9a5d0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Nov 2026 12:27:24 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[谷歌 SRE 圣经被迫重写：AI 时代，硬技能在塌陷，第一性原理在升值]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiat00Y6vib0F7xicQJ1S7SXURtE3ccWw9dJSNYqmfgob8suDVRibjNskoeriagKSPRgofbBLzUA9345Rgj5nCjNjwX63CibJrLPclhQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜林绮蓓策划｜Tina2016 年，一本蓝色封面的书砸进了整个技术行业，把“运维”这两个字从地下室拽进了工程学科的殿堂。在它之前，运维在大多数组织里是一个成本中心，是一群被凌晨告警叫醒的人，是开发</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297307&amp;idx=1&amp;sn=75507e9f8044d11d995ef83167b1394a&amp;chksm=bce51ec09d395db66d29f83af84ab0df8a7c15b55777c0c2f5286b84592d771b5ced642eb370&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 15 Nov 2026 10:15:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
