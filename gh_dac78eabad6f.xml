@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从0到1，打造Agent记忆系统]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr6FDlhUficKbuMw4wTZicX7HVD5vwVd5UOyd6jj1wiaEDS9OlXOXjdicQpGp6vJAjgh5icya60xOBtjaRicJMsVFbpy5pYRvRr7aibXmA/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告问题建模、架构选型、设计取舍，最后落到不变式证明。案例是 我自己做的hur-memory，一个给 AI</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698446&amp;idx=1&amp;sn=6262b02d291f2f7572dade30c533c951&amp;chksm=ebc95510b388bef4c43d139015508b9796ecce0e6a5601d58e2b7613f261a9cc3b9100964ac5&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 08:45:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[一文读懂Agent Harness]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr4pJu4JLOGREibW5901qvffFC27p3ibC8VaGYja3V8vbHRJtUoqG1YclFCwsdPN8JqxSJzeeOvEibpyvNG7OKmSONIA7QFEro45bA/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告2026 年，Agent 从「会聊天」走向了「能干活」。但一个真正能干活的 Agent，远不只是一个大</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698432&amp;idx=1&amp;sn=dc2063d6e7f9c30bdecb7df817f4a5ee&amp;chksm=eb098277b80a24214a53e245f4ec05f442ef43105edd936732ac5cb8af45f25265352e2f9c26&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr6eMxUN7FQ1N9o1ZSu6drY6Hn4kQjqtkxTAQEdcQhEeUjSkibicSt16vQKjlRZlBPDsRJLoFPZaPXM7htPfpo7mNOQ4UrXXmg1ib8/640?wxtype=jpeg&amp;wxfrom=0"/><p>在 v0.6.0 中，我们把 CubeSandbox 送进了 Kubernetes，也交付了兼容 E2B 的 Volume 框架。控制面能以标准工作负载运行，计算节点作为可调度资源纳入集群，存储的选择</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697286&amp;idx=2&amp;sn=1a9c1d0d103007c9a7a352efe75176fd&amp;chksm=eb5dcf58f1618f28e6a8844a2d7c31ad79c37692f7b1a0c935dcdb6eef14bd101324659d51de&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 01 Sep 2026 08:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI工程范式的跃迁，一文讲透Context Engineering！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr6BV2LKLyAx48PJa398YFhTkzl569fMAD4ib3uRJBQvnu1u4MjuRmBw885mBrK2n9rkhsak2f36qbEu1lZVbrb81eiaqic6QIh9x4/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告上一篇《Agent全面爆发！一文搞懂背后的核心范式ReAct！》介绍了 ReAct 如何通过“思考→行</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697260&amp;idx=1&amp;sn=bbda847cb4e895e1ea99caf5acec9923&amp;chksm=eb02d8a7b2907cd39da29183dafe8d2ad34706c5ab126b4af6b73e79fc7af889d887b539e8a7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 28 Aug 2026 10:37:09 +0800</pubDate>
     </item>
   </channel>
 </rss>

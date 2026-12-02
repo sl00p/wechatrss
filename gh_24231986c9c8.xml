@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[「多模态 AI 应用论坛」议程公布]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefaibKstrLEZBkOE8PGuxwfrAiahVg96I6GfGQiafyxT9jk1Vln6PmpTYuUEgD7HaoDAXHiba0zHFn4dPLgicIrtbg1riak0HuVAlOrs/640?wxtype=jpeg&amp;wxfrom=0"/><p>[no content]</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525107&amp;idx=1&amp;sn=b2c55ad5b13dcd616f58f4896be292ba&amp;chksm=e8d9ea8914160b3160ab859b14c99a0673c0adc93b546b8c78fa6e68cfdd59b9619865869137&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[VikingDB：企业知识 Agent 复杂检索实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fefpkr3VSOyA6LEecjXYlb6ibWn20JoJ6P6J3YzxSEEzogffxmQO5wX9HY10rNRF8RUl1WreGv9VvehwiaNIJjiaTuTBFNFeicop1wQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>01 | 从知识检索的难点说起企业知识 Agent 的回答，很大程度上取决于检索结果。资料是否与问题相关、是否适用于当前设备，都会影响后续判断。我们来看一个同时生产和运营充电桩的企业问答知识库检索场景</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525107&amp;idx=2&amp;sn=a5e6428442fed3274603b1bbf85e24e7&amp;chksm=e896596d37927c5774896ab75aa977ede506a69e915463ca4659ff939e625ec4754d109488e3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[日志服务 TLS × 火山方舟：让模型调用可查、可复盘、可分析]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fec2nZy0n9TP2CAyWkaXOpL9ySYicdZOaQZZDHibfia6gOwsic3kxe8jNgeuIx96GZbHwC7YZx0Z5OQOPvMVLzRFCc7gnmVicGSDGLJM/640?wxtype=jpeg&amp;wxfrom=0"/><p>01 | 从调用查询到任务复盘与使用分析模型调用报错，需找到具体请求、核对错误原因；调用正常返回，需对照实际输入输出，检查回答是否满足任务要求。当图片或视频理解出现偏差，或调整了 Prompt 与参数</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525062&amp;idx=1&amp;sn=b60072b4eaee93472e75df95e606d603&amp;chksm=e8826db9463e80354b5526654ce2497efd49cad02504473b8ada56c50d0a93e8becb0f6d5f4f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/YrzTc98J7vAPibUxBXqnB8MTrCwbl0MB0x6sxuxdLd2tRO59a6BVEpItEUkicXOD6WKHKAY2obtN3bZI2wovNTGXfQRicU8KgypibeJeibksn9aE/640?wxtype=jpeg&amp;wxfrom=0"/><p>当前企业智能体部署已呈现规模化落地阶段，多元化、异构化的智能体已深度融入企业核心生产业务系统和办公开发场景。在很大程度重塑了企业现有的 IT 架构，导致安全风险激增，给传统安全防护体系带来了极大冲击与</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521412&amp;idx=2&amp;sn=13f3b66275413073d26d50f789829d7e&amp;chksm=e807b689d9faebad2a449a1a26251f26f4c8f7feed9f11361853c033d6abd2868a900dd61625&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 25 Aug 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[豆包大模型测评招募丨寻找行业资深AI实践者]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FeeySwovL421Ttcic0B1WHEE70qadgoibZQ5wLMdbmicpBYl4UkiaeFbxicibzCevyFcPhgEkxiamwic7K1Dewy1rhjC2Zay4qIyL4iaa9fw/640?wxtype=jpeg&amp;wxfrom=0"/><p>当大模型开始进入投研、研发、医疗、法律和工业生产，衡量它的标准不再只是答案对不对，而是结果能不能真正用于工作。现在，我们面向各行业招募各行业资深 AI 实践专家。我们希望把最难、最真实的专业任务交给模</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521383&amp;idx=1&amp;sn=abb9e4f892fdc334e752ca8c3c4483d1&amp;chksm=e854db132571d69603945e49d60e037dc0f54e82445191cce5a3596dfeea890356a893c9ff3a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 21 Aug 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[豆包视频通话升级，火山引擎多模态传输系统提供技术支撑]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FeevVyYxKicyR2EEVQt3yzCa3WjaicYuibQ5R2vsicKQSibicy6cLCAibwcicrSo1kTqeKoxLS4PoI9uoSiaID5bxOReQNGXgYCG2zoVayKM/640?wxtype=jpeg&amp;wxfrom=0"/><p>走到一个陌生景点，举着手机让豆包带你逛，它看到路牌标识主动提醒方向，看到建筑开口介绍典故；旁边路人聊天、街边叫卖，豆包不会被带偏，依然只跟你对话。豆包视频通话功能升级后，AI 可以在连续变化的真实场景</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521377&amp;idx=1&amp;sn=3d2f9e30616aa074c8d574c568903ba8&amp;chksm=e874202c8402175cc8550e855088c1831bb754ac4074803ab2c0789fbb1b5c44b24c449bbbb6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 20 Aug 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

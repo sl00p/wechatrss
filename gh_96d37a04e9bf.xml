@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/sz_mmecoa_jpg/V95GN2mm0Dxo9wj606pk9ibFxNecyIEqXlqPLTjUWz068GgVocJmVz7ZoFtXBLoJYfOwib3jWc7fzTmAVfjicL48wBgBfJDgGZoeiaibRgaXiabsk/640?wxtype=jpeg&amp;wxfrom=10000"/><p>点亮👆“☆”星标，不错过推送内容~全文速读美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&amp;mid=2651783815&amp;idx=1&amp;sn=e7d2e59a709c1cfd0cd38983f33c49e2&amp;chksm=bc6692ccc9af66a0d655b16adb1c75dae7f7aa6f7aa17e21ee1fd677f70432fdb7c0cc305212&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 10:29:38 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从模仿到自我纠错：Keeta客服模型的RSI实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/mmecoa_jpg/V95GN2mm0DxEvAaBKu8G9TJic4qQ6EVIGRM5Al0fuXYpBrZ88u75icwDjXZGmYQTjIKYVFlc5icevToMtynKMahITNLBLMdMkkJl8jhP1T4EW4/640?wxtype=jpeg&amp;wxfrom=10000"/><p>点亮👆“☆”星标，不错过推送内容~全文速读一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&amp;mid=2651783786&amp;idx=1&amp;sn=d28007c681b2973c8383caf5b9c71b61&amp;chksm=bc8e5ec81cff7ae943a37744eb341a0116c4987e8a74694925d9d42a1268ea577449bd13610d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/sz_mmecoa_jpg/V95GN2mm0DyTbUkuicrR9OOSiafPeAtyiaa0dfhVsJZtJ3qrjcIgJAicWrJhicmMg7s42GAk4J1qia9va3Nw3A5MlUjrheED6iaaJbkU648vBGabrg/640?wxtype=jpeg&amp;wxfrom=10000"/><p>点亮👆“☆”星标，不错过推送内容~ICLR（International Conference on Learning Representations）是机器学习和人工智能领域最具影响力的年度学术会议之</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&amp;mid=2651782413&amp;idx=2&amp;sn=ae930bc2de3edc4fae60d6540e2e71ed&amp;chksm=bc0e5f433ca0f8381d260304471645fad05e9462c399a882004ca617a580d49ecf2cbfcccfc2&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 26 Mar 2026 19:58:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[美团 BI 在指标平台和分析引擎上的探索和实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/mmecoa_jpg/V95GN2mm0Dz8BIwGLPr3ufKa2z6QxzzbhtAQH2jXngeyOSRibHVE2mtsnbh4fnGPWM6boQ0HlxEmeaks6KTO4uicuic68Td7iaOFX99Q8ic3u13s/640?wxtype=jpeg&amp;wxfrom=10000"/><p>点亮👆“☆”星标，不错过推送内容~全文速读在美团，我们构建了以指标平台为核心的新一代 BI 架构，通过自动语义和增强计算两种核心能力的建设，部分解决了传统 BI 平台在个性化数据集驱动下产生的数据口径</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&amp;mid=2651782375&amp;idx=1&amp;sn=9fa8942b14abb27fb85b9fe2ca0ae957&amp;chksm=bc501c6d392944cd62c53dc87d1708fb9e3792323fb6798379356cb936a42640f2639d07458e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Mar 2026 19:58:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

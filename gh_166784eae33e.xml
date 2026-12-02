@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Perplexity披露自主AI攻击：13分钟约4.8万次请求，目标是云端模型凭据]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq8ibia0dqbSWQelicv92skhhN4nTOCfMsibsA4S8QwqQ4gPIUibu8HZmNdjAtZjaYpCiaGgKZzvgN6ex58hY6FmbCeITycVTgiaibL2ibrE/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · AI 安全Perplexity 披露自主 AI 攻击13 分钟 4.8 万次请求，目标是云端模型凭据攻击者在 2026 年 10 月下旬至 11 月上旬持续探测 Perplexity 基</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521619&amp;idx=1&amp;sn=be057fb895c9ae269cfa811d689020bf&amp;chksm=eb51d073f17fd38e83f478840b854e60fc712f6017dedb8490f3777c8498efe6526f7a4ebc54&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 12:14:37 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[1Password 员工 GitHub 账号失陷：恶意代码进入后端，私有源码与 CI/CD 被触及]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9CicGTjRo00jCBygPNBAxZre7FPFILOYu3py5FDdXqQa9bGpkblrchsgGq7rHSO9PGFJVkpajIr0jJLIibYL6Ww3MngehVElOYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · 研发供应链安全1Password 员工 GitHub 账号失陷：恶意代码进入后端，私有源码与 CI/CD 被触及攻击者从研发账号一路触及源码、后端和 CI/CD，部分用户账户记录被下载；</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521608&amp;idx=1&amp;sn=52fd9295fa68f18ae2aa034ddc5b003d&amp;chksm=ebc0327eaaac24a5af82b715ea916beb36986716bb7aa1bfa96483963493c1489e71655538a5&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOq9D9bS9vYhKuQG3p8c0ZW6fFKlJEic4yzWjrXHpSDBGMzEhS0ic3Z06dvNS6Gib4Pp51naM55BsOX9b0DWG6A6eo0gZ68PLJF4eTc/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁复盘 · AI 驱动的全球攻击26秒攻陷11家机构：一场由数百个AI智能体编排的PaperCut全球攻击行动当攻击者把漏洞武器化、目标筛选、渗透执行全部交给AI智能体流水线，防御方剩下的反应窗口还</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520315&amp;idx=1&amp;sn=a3fdb128f4f336bd12525bb09f93e54a&amp;chksm=ebb08e0b0dd6c34dc04249c2198571d0ae43932100d8654f6e25aa3f88cbaf1064667d9c177e&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 10 Sep 2026 15:59:12 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[沙箱里的“共享剪贴板”：ChatGPT跨账号数据泄露通道深度复盘]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqibJ3R9h2H1E9o7Y5QeMjmDraJgulOlOic544uiakUp5lWhg39mtHOicoJmSibO2EHJJR9eiae7QaZH9pLOK1aovfiaaAhURAJHAXH5K4/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁深度分析 · AI安全沙箱里的“共享剪贴板”ChatGPT跨账号数据泄露通道深度复盘一段恶意指令、一次普通对话，你的Gmail邮件就可能在不知不觉中流向攻击者账号——而这一切发生时，你看到的只有一</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520299&amp;idx=1&amp;sn=47acee104fc76c8de22432d50f9fc567&amp;chksm=eb255838bc50d4bd7f8614ade1fe357e9fdd877ee7f1f93296bc4c99bdf83bfc8cfd86dc43e0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 09 Sep 2026 12:55:44 +0800</pubDate>
     </item>
   </channel>
 </rss>

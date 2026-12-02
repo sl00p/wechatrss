@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[独立开发者借助AI打造“开源PS”：兼容原生PSD格式、可接入Agent进行编辑]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBDTmcfjt0d9shlLia3xRXqhEdqyRsAyacxy3qe9klwIe6mJz1vbco3NaCDEXavtKyRsYptj5z6Ru97921ohBUBADqfV704RrhdQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Patchy 是一个独立开发者做的开源图像编辑器，支持在 Windows、macOS、Linux 和浏览器运行。定位很明确——冲着游戏美术和像素画去的，但核心卖点是兼容原生 PSD 格式：文本、矢量</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627538&amp;idx=1&amp;sn=6a69d4c79e4910b16ff007a338f3d036&amp;chksm=f58d633ab2dcdf6e731121b424f7d41a46e902ab8ac4e3e52a72801740abcdd6c7ba4714977f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 16:38:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[ty 1.0正式发布：Rust编写的Python类型检查器、已被OpenAI广泛部署使用]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDaSlQQ8MUuBleXRUL76dLuyicwD8GQ1jl5kRXFTzXLGqicDRibrMSg8OsVFLHYx9JiaricVsjUU6hdiblxgvBa0geI9zibVY499611hU/640?wxtype=jpeg&amp;wxfrom=0"/><p>知名开源创企 Astral 宣布推出 ty 1.0 正式版，ty 是采用 Rust 编写的 Python 类型检查器兼语言服务器，定位是 mypy、Pyright、Pyrefly 的替代品。和 uv</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627440&amp;idx=1&amp;sn=638424cd1857d84a01109fa321f8b77f&amp;chksm=f5e3befffc7f25fabe676062e06fd01b9d8f77c5b1f0822dd03fe2a88fe4bf0cb94d8067979f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <title><![CDATA[计算机科学家Margaret Hamilton去世，“软件工程”术语创造者]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBCQRZHH3BrfFRCwZ6ICknkXe6fHdyxATg4bibc3usHpGRouhxd2G7HK4uia2IH5gS9coGkHicDmY6FsxnhwiaGibicFNt6RiaMGpd4pzM/640?wxtype=jpeg&amp;wxfrom=0"/><p>Margaret Hamilton——那个站在一摞齐腰高的阿波罗代码打印纸旁边、让无数人第一次意识到『写代码』可以是什么的软件工程师——于 2026 年 9 月 30 日去世，享年 90 岁。MIT</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623899&amp;idx=1&amp;sn=cb0dd3c367ea557b266377a4479c7acd&amp;chksm=f51b630040454236baeaa3e47288e8601c65d74463b3670c921175aae8007e7d4930c2a0e34e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 09 Oct 2026 18:26:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[北京开源创新赛奖金公布，三个赛道共 52 个获奖名额]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDjD6O1hfx3RoNBcgp7AwblMNElMDdgRjcIVoYMI6epVHoCgaQ9UPkGE31JnZtkIMjxf2L9Y8MxribibcSGB90ZWfd0xZiaia3BZVU/640?wxtype=jpeg&amp;wxfrom=0"/><p>9 月 22 日，第四届开放原子大赛·2026 开源行业解决方案创新赛（下称北京开源创新赛）公布奖金方案。三个赛道独立评奖，基础奖项 30 个、特设奖项 22 个，合计 52 个获奖名额，总奖池 1</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623899&amp;idx=2&amp;sn=56d63be34d445cdfac3220e95bd62c4f&amp;chksm=f52a32b438ad5446fdaf4ab3c1dace2ad14080b2bd5c01c74880bfca0d9442ee6873f0bcb021&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 09 Oct 2026 18:26:00 +0800</pubDate>
     </item>
   </channel>

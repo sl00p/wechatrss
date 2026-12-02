@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz4j4ojDjDJZjicnuxrHiccYZaxibpmCiapQgbl81R4rKC8A73sXZ8DQFVBKhHhRMCkD5icGk5o4ABSOA7LkJ80oZyKicOQAmUOWcuibYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 87 篇文章（ 本文阅读时间：约 30 分钟 ）TL;DR 如何证明一次 Agent 改动，让故障现场的判断变好了？工具接入成功、单元测试通过、coding agent 宣布任务完</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247512998&amp;idx=1&amp;sn=cae5a3f85d54b8d7b6d8cbefa14e3eae&amp;chksm=cef62275bbdcbc01284341d6c0a14ee1ba466ff6373801e9e10fa8fc791cd6da991aeb99b1fb&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 03 Dec 2026 18:01:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz5zK8LClM3oB6SjPdBvoVS6cQIicalzkOR5TjS1Mr9Isue0heSpbGibWXrU4eG4IE6fNvwSF20TkzoofaZiaEsNOictYc6fR8BvScs/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 86 篇文章（ 本文阅读时间：约 20 分钟 ）过去几个月，Qoder Cloud Agents（简称 QCA）的日任务量从三个月前的十万级增长到 2000 多万，规模扩大了百倍。</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247512981&amp;idx=1&amp;sn=fb75c04d79ae41f39f89bc3443a9f9a8&amp;chksm=cedf50a4582bab4ee42ce1988e7ea28d0e6e5002267de39d3aa53df135828da14bc87ea266b0&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz7RVDvQ4unqAaO2InzfvzfVryNa1l4nt70oY3o8Uxz1ad4lI2FLzhxvdHLtfAtQ5G3kgiaGCa87334APZoG1V5dbnkHkvDnNuWM/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 49 篇文章（ 本文阅读时间：约 15 分钟 ）我们团队在两个月前开源了一个AI Code Review 工具，目前 20k star（项目地址：https://github.co</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511052&amp;idx=1&amp;sn=ec738e92d8018fb50fac9fa16e9d54fc&amp;chksm=cee64335c77525d4fe6769cd7bc8fce170cec547f07deceeaad115c05652928b19e07fa16857&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 11 Aug 2026 18:18:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[参数化 Memory 漫谈（纯干货）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz7M2ObSiaYVAcMYZuanTBr9fRiaQ4kDNVmSQqUNeXDCRiaDHiaNg5Yibs7CnmXdibd80wKekLodvtC7ibJbicgVbphGzibPzs0s3oBIibwtE/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 49 篇文章（ 本文阅读时间：约 100 分钟 ）前言的前言：本文的思路是什么？（和 LLM 相关的）Memory 是一个被广泛关注和讨论的话题，其中，参数化 Memory 是 M</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511041&amp;idx=1&amp;sn=037ffb3529df30ea5b8b30b966a526bf&amp;chksm=ce5162054dc67c0536b022e98b5a585ee0e2e021dacc752a9e7e85e78ce3e572748b45abd0d4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 07 Aug 2026 18:18:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
