@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[数据采集、AI Agent、系统安全如何协同演进？观测未来大会给出新答案]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhic6sribMPcSoHC6BXx6GGNmOYxIEBZBXpL6Viam054ic9B9WX3nRQ4WoAFdAblEKFz8iajhYA7ApWCIWju5x79gHCyEYTRII9Fz9Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 高梦霞 当 AI Agent 开始进入企业的研发、运维和安全流程，一个新的问题逐渐浮现：系统运行正常，不代表 Agent 完成了正确的任务；工具调用没有报错，也不意味着最终结果符合业务预期。</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298622&amp;idx=1&amp;sn=7cebfbc5e934c3c973243e32339b2b96&amp;chksm=bcba587ca9885ff01ac3440067c07ca9022884d97a1c6f09306edb862890d91c5851d2f143b6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 16:43:42 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[从微服务到智能体：分布式系统的下一次演进]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjyswe3ibfhRQm11PvibnY5CDuDjklvk0pNL5mpO5MsXLhpoxRS3Z6iaCjZOgllIP8UGpeGAxLgnchzPjIRLa8pmEc1jdOngpBlbQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Mallika Rao 译者 | 张卫滨 核心要点智能体 AI 系统把分布式系统的设计从编排服务转向在运行时编排决策。与微服务不同，智能体系统引入了由上下文、推理与工具选择驱动的非确定性（n</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298622&amp;idx=2&amp;sn=4bef932958abb2e6a47b519ea6c6490c&amp;chksm=bc7e2c29e559ddb1bb9869737c61b9e1bf30d3cbb30a6841b191096ec92ae78c2def6d9cdf6c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 16:43:42 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[WorkBuddy 应用生成背后的数据层：腾讯云 PG]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjZ3Yx6uJHuIkOhWJiapRIIRU31pgv0iasPZEjxREcCYykMwGMZWGY4L6rtPcLp8WSqsLZLt66MkFWuicmHicsCYmxSFiaRFPs0IjDs/640?wxtype=jpeg&amp;wxfrom=0"/><p>1 数据库的新用户，是 Agent 9 月 17 日，腾讯 WorkBuddy 发布 5.5.6 版本，上线全栈「应用」生成能力：用户用一句话描述需求，就能生成一个带云数据库、文件存储、注册登录的完整</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298622&amp;idx=3&amp;sn=4b36165dc35825592897497845f425bd&amp;chksm=bc773aabc6a52a2cbb2d670f78e7639736fec3a4d357f147c50ce7eec0e728e2d247cb81baa6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 16:43:42 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Agent潮起，重构算力！HAIC 2026 定档，Agent厂商可领取免费展位]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiarmVlYU7kzkiag0XbAgMkuOewsuD75XgsbQ3WVczv0613tTN6PGWyQPFSZlgqWHPliaboVp4NyUPKjBq0iaibpLkSAvEgPLaSMCcE/640?wxtype=jpeg&amp;wxfrom=0"/><p>当大模型迈入 Agent 时代，算力底座正面临前所未有的挑战：显存墙怎么破？集群并行通信有没有瓶颈？底层算子好不好迁移？围绕这些技术命题，国产算力厂商正在展开新一轮技术探索与实践。12 月 15 日，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298622&amp;idx=4&amp;sn=c0176d62e02f241421654316a854ef75&amp;chksm=bc899f3fbe190d024a7c42d92ac606427bc4282c61283e367e6a4aa084bab9b44dcf8ab9071b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 16:43:42 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[企业 AI 的下一场硬仗，在数据层]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgw0tpqsMENicX9oibjiaxZv9ckRA9sBjzz4G0cqRCLXwaxRicTkPBw0bRMbLkoUjksuzNIQTCExd7GUkp3tECJaONXZSt8JqCQHE8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜陈姚戈 编辑｜付秋伟 在计算机行业，处理企业数据大概是最考验耐心、毅力，甚至情商的工作之一。早在 2004 年，数据仓库领域的奠基者之一 Ralph Kimball 就指出，统一企业的数据定义和</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298550&amp;idx=1&amp;sn=0ff341f5f6791caa7dcb8375e725f05e&amp;chksm=bc718917ced72985f34a108fd905d853085c9a4f8cd98bf96d165ae1977f0f2b5b89df9caacb&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNj4PBvSmm0H4ObZdFMUlgOyWcMAeZkoXU5qmSOXP9sPXm9PNkTpbcBEziaTd6n1GibaEbvu5LlrY3ibMqibcDAtN1RXN1Yr0sWYKDo/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ 作业帮大数据平台架构部 审校 ｜ 蔡芳芳 实时作业的负载很少一成不变。并行度按高峰配置，低峰时会有较多资源闲置；按日常负载配置，突发流量又可能很快推高积压和延迟；瓶颈也不总在同一个计算环节，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297589&amp;idx=2&amp;sn=b16e87724a74bee353007a7872657757&amp;chksm=bc180a8368e66cd2e78789327eb1d2ad4bc8ab12deb1f3bf74621e313083c414cd340572179a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 19 Nov 2026 14:08:46 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[DIIS苏州 × 科沃斯 | 首届「八界杯」开源机器人创新挑战赛正式启动报名！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgp8btv9G3lgWCSwLD0ub1z6VHkcBMoZXfdA3vrwyp8qBlgmCNZ6HQKsnOLSqOfWL4WRqr1siatl6dibP2kGAlclznukx0UI58RE/640?wxtype=jpeg&amp;wxfrom=0"/><p>模力工场 OPC 合作社区 DIIS 苏州首届科沃斯「八界杯」开源机器人创新挑战赛——来了！此次赛事由科沃斯与苏州创新创意设计研究院（DIIS 苏州）联合主办，以八界开源机器人平台为技术底座，采用「先</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297589&amp;idx=3&amp;sn=daba4e7d9618d603a111881728c9f7f8&amp;chksm=bc41c3bd75ccb702a805eaf972a06dd32a3fb727006eff322484cf45bddf45ba7f11ccdc95db&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 14:08:46 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[黄仁勋走了，英伟达仍赚翻了：首份财报超预期，接班人稳住了？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgqf8JPM7ZK3NtrTDd8jcycb9RL1crcQxE202Bw4IjfEt1jI8MBl9icV00pqyndk6zl3g0Tg58Adp6okLG3sMIibyF2ib2KxXu1Po/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Tina 1 “后黄仁勋时代”的首次大考 随着 AI 不断发展，过去这些年，这家公司似乎一直势不可挡。但这次财报之前，黄仁勋辞职了。11 月 11 日，黄仁勋辞去英伟达总裁、CEO 和董事</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297460&amp;idx=1&amp;sn=2aaac9ccaa2bc4f7b06634e3b3c662f8&amp;chksm=bc25900f6a14899dcd5d0129ccfff8d5225777dc7334e0c29b8ab8731a29c5e1c7488c694ad9&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 06:15:57 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从“能写代码”到“能交付”：腾讯轻量云 LoopForge 云端 Loop 实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNia9ZjYuE4PXiaBr9ibK0Ep46ANx5InuEZnISmcJNu6RKDE3f2SiaqOB4ZL9qqNz3YzQRicx4lB1UnKA00d8iaYjFiaF07d1Ibjibe4rJk/640?wxtype=jpeg&amp;wxfrom=0"/><p>采访嘉宾 | 江露策划 | 康悦 RitaAI Coding 正在从辅助开发工具走向软件研发流程。代码生成本身已经不再是唯一问题，企业更关心的是：Agent 能否理解完整任务？能否协同完成多个研发环节</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297460&amp;idx=2&amp;sn=ec5e79ad5f1510040a5071b1a5e5336f&amp;chksm=bc0ee00a1df2f0ed545c796f31f9c3e5bfb38ef3b692788850a6fe813d7f6e348d43efdc3a36&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 06:15:57 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[突破 Kubernetes 的 CPU 抽象，Uber 为异构服务器重新定义“一核”]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhnsHXtBAtk30KNKD6k87kJuu7ibOvmZ3MzlN48zfPRlJVmKiczILUaNGv18WSxW3Oys4HlZc0FswkUTo26wNPt0k7SRUE0lLAvs/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Craig Risi 译者 ｜ 田橙 Uber 引入了 标准化计算单元（Normalized Compute Units，NCU），以便在高度异构的服务器集群中更一致地分配 CPU。这种方法</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297460&amp;idx=3&amp;sn=48a8a3d565512172f9f5c8bef6be45da&amp;chksm=bc8b3a60a2a44d2d56e767c83bd49e38a712b0764e77d1eb0ff0b9521cee76cae3540799337a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 06:15:57 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[阿里开源 Qwen4-35B-A3B]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz4KIWJB1dngPRF5qicrSEP2CKIu6pYO1N1CaBs5Tplva3p0KmMLgBtCbHVRRcUKh0IId05kIrjqia6aEMz2IicyBE59LCUviaXXC28/640?wxtype=jpeg&amp;wxfrom=0"/><p>今日，阿里开源 Qwen4 系列首款中小尺寸模型 Qwen4-35B-A3B 。新模型基于 Qwen4 新一代架构打造，原生支持多模态理解与百万上下文，在智能水平增强的同时进一步提升了推理速度，量化版</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513003&amp;idx=1&amp;sn=5646713f6266e8c7ab0f45302c80c17e&amp;chksm=ce8e4bf5362572a4a578bab180bfc4f40f79e7dd53de5ff4501876ab52579d7792ec7b868a7c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 11:21:46 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz4j4ojDjDJZjicnuxrHiccYZaxibpmCiapQgbl81R4rKC8A73sXZ8DQFVBKhHhRMCkD5icGk5o4ABSOA7LkJ80oZyKicOQAmUOWcuibYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 87 篇文章（ 本文阅读时间：约 30 分钟 ）TL;DR 如何证明一次 Agent 改动，让故障现场的判断变好了？工具接入成功、单元测试通过、coding agent 宣布任务完</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247512998&amp;idx=1&amp;sn=cae5a3f85d54b8d7b6d8cbefa14e3eae&amp;chksm=cef62275bbdcbc01284341d6c0a14ee1ba466ff6373801e9e10fa8fc791cd6da991aeb99b1fb&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz6H9uERTiaVB0O8ZSyMmoKhJ3LYnYUrpecZobMGMjS7F26VmTkc874kPjfh9wvqqOc8SxIZkkWsnPav3TMGmvhK7l6kyN7sDVEQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 50 篇文章（ 本文阅读时间：约 10 分钟 ）近日，Qwen3.8-Max 正式发布，Qoder 全家桶产品同步首发接入。自模型 Preview 阶段起，Qoder CLI 便深</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511066&amp;idx=1&amp;sn=2abf64c9e90df880bdf02446965b4a5e&amp;chksm=ce4fd0fe5e676195f9636321eaa9663d5a5f832adb80cbe6c7e8338b0203bee9b689a29ba4f0&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 12 Aug 2026 18:18:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[连续五天登上 GitHub Trending 首页的思考]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz7RVDvQ4unqAaO2InzfvzfVryNa1l4nt70oY3o8Uxz1ad4lI2FLzhxvdHLtfAtQ5G3kgiaGCa87334APZoG1V5dbnkHkvDnNuWM/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 49 篇文章（ 本文阅读时间：约 15 分钟 ）我们团队在两个月前开源了一个AI Code Review 工具，目前 20k star（项目地址：https://github.co</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511052&amp;idx=1&amp;sn=ec738e92d8018fb50fac9fa16e9d54fc&amp;chksm=cee64335c77525d4fe6769cd7bc8fce170cec547f07deceeaad115c05652928b19e07fa16857&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 11 Aug 2026 18:18:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

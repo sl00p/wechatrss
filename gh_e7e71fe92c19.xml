@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Android逆向实战：客户端逻辑分析与签名校验研究]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1iaEe5cbCIlMIAwbMWE3W3b4gDf6PB5yn5liaicWkY0Eia4LJxbeJFCUntX8g0J4BgeticuAvYcZ72PrPwR0h9XMYZsHysltD55GKg/640?wxtype=jpeg&amp;wxfrom=0"/><p>直接应用商场下载，MT看了下没加固：打开提示要更新，而且没有关闭键，是强制更新，这不得看看啥逻辑。绕过强制更新因为弹窗在app启动就检测了，通过了才加载主页，那基本上就是启动开始阶段就去调用了，现在看</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=1&amp;sn=db5de60f760c985820decfb770065b46&amp;chksm=b0cc76a6f9831510d0c5c1922124c8cf6ba7bf01e0478ee1f84c1296650dacf4450b9cf8effe&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[“产、学、研、用”四方共话抗量子密码迁移提速]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2zlBIYhfmUxy9wgh8FtRtYHpbWiaonbevZFVP6sLKLhDCPWW0OHSM9XEFAJjuSbqPiaJlpiacy9RNcFQNWSc2IGNWtJ4TxIgSjk8/640?wxtype=jpeg&amp;wxfrom=0"/><p>在量子计算对传统密码体系构成长期挑战的背景下，抗量子密码迁移正从学术讨论进入机构行动阶段。12月4日，由格尔软件股份有限公司组织的“量子威胁与AI加速：双重变量下的密码安全”研讨会，邀请华东师范大学密</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=2&amp;sn=cc56d35087b5025168177c08f534fb76&amp;chksm=b02aefb1336fd2f298bffbe947564d23823bbe14d54b41756942709da50454b2441926fc0465&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[本周五求职专栏！高薪岗位更新汇总]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K24c8IMk0kCh8LBV7SyUpMUeO2UqB36nWms1KdS4sPk6JN8KwxqFKHUvKBYvEVkvXHiaL98VjNCYuzGfHIOxMuILoPY8icfDLafk/640?wxtype=jpeg&amp;wxfrom=0"/><p>每周五招聘专场上线！扫码查看岗位，一键投递岗位状态实时变动，感兴趣尽快沟通✦上海弦盾未来信息科技有限公司✦小于15人 · 上海/广州Web2安全研究员薪资：面议工作地：上海·漕河泾应届毕业生 / 本科</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=3&amp;sn=f01b2b3f498620da387691afb5cbb6c0&amp;chksm=b0fbfa6b6ff332797eb5fb592c43bb7bc95d7c1086f1d230b1d242155139bf90c76d5cfcb6d2&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[基于 VMProtect授权锁架构的RSA算法另类Bypass思路]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2QrYeV3sOWt495S77g4e7aNV2uDLIichPsdK5IRGiaR6kyEdxibwrIyKtyPP0wxULTZu05Rw78q7FAHshMPgwu6ml0PiaqBTfHY7U/640?wxtype=jpeg&amp;wxfrom=0"/><p>VMProtect (下面简称VMP) 提供的授权锁机制，本质上是一种基于 RSA 算法的代码级授权绑定保护手段。具体而言：在未加壳的原始程序中，被打上授权锁标记（如 VMProtectBeginUl</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625160&amp;idx=1&amp;sn=ff73d608bbad11a2f6b631359da5eb05&amp;chksm=b0e0820d51e865b900a9ddf2429178c8c759dedf311375e6e97a4b2f96a5ef438d98c58c3ab8&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K10ibaxqUGvibpLS3awoQwcuAcP5VTQfZpaic5ygOrSGKwIrfknDHIicttTBrtIOtibK2p9BZg48ABwTicCHxzc9f3TZCnibxuv58oibicM/640?wxtype=jpeg&amp;wxfrom=0"/><p>源码已发布于：https://github.com/StylesFoundation/OpenZKM摘要本文以 Zelix KlassMaster（ZKM）自身为例，从反调试机制开始，逐层拆解 ZKM</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624224&amp;idx=1&amp;sn=34cf91f01b35defaf5eb80f5bfea1ab2&amp;chksm=b07273bc330911b8556ace222cd042b7d59f24336b439cc20ef72d06a4e9e4338f080ef423fa&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 14 Nov 2026 17:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[利用AI人工智能辅助逆向分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0dGo5xSFy2fj4vQpV51hfyibozIhn4NnFC43kHiaPmShDDWcZrvniaBYA4GcVWgoic5MW9Eq6kHJyGsCR0icHjxljfnPYbDvqe7XUA/640?wxtype=jpeg&amp;wxfrom=0"/><p>手动分析、逐行调试、重复排查……在攻防对抗中，效率就是生命线，可当恶意样本指数级增长，人力终究有极限。这时候，如果AI能成为你的“外脑”，把低效劳动交给机器，而你专注攻克核心难题，那效率是否直接翻倍？</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624224&amp;idx=2&amp;sn=e3b42d1f79c2b5195c45227de6f37c61&amp;chksm=b04b9b7da4ba8f43ca199154cf94e6148bb5b384761506a294b7e8f2f24352d1dd8ecb2a9f18&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 14 Nov 2026 17:31:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[学习某Desk远程，实现windows自动登录]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2GBd09YMibPibpghXFcTVh7AvkSqlib3m3U7sd4mYCPFzqBcpNIVsTXt8Fuf0pUFj31w8j03ibAxkRRB3XhrVpzm3NNmeqWbztiass/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近发现某Desk远程桌面产品有一个很不错的功能，在软件上保存好目标计算机的密码之后，下次远程可以实现自动激活锁屏界面-自动输入密码-实现自动化登录，用起来很是舒畅，于是学习了一下相关的资料，实现了关</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624223&amp;idx=1&amp;sn=06575bba37c7fa5795eea47f568914a2&amp;chksm=b0501d48c2564708862ceef092961c6d9c4425cee4da202bc35bc72e277c9118891af59d11ee&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[周五求职专栏 | 攻防、安全研发、数据安全，高薪岗位更新]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2AEtGkywnaesOqrZvVnqN60PyBhwtZzMJYb6fZ30XeicmbpRKzF8r6IBEKaYza3QsZGe6j8cibyloTpedOTeZ28hrwbt3cL8coI/640?wxtype=jpeg&amp;wxfrom=0"/><p>每周五招聘专场上线！扫码查看岗位，一键投递岗位状态实时变动，感兴趣尽快沟通✦上海弦盾未来信息科技有限公司✦小于15人 · 上海/广州Web2安全研究员薪资：面议工作地：上海·漕河泾应届毕业生 / 本科</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624223&amp;idx=2&amp;sn=09dc61f5da9a35ed19884ebbdba5f01a&amp;chksm=b026919aff150cd37e51a0f30ecddbefbc571cdea59beb03adf338bd92c49d29dfc1685e8ae7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

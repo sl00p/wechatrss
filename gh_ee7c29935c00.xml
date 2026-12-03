@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[开源中国D轮融资完成 开发者生态助推AI发展]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDPdibJsxeXjX4cTyIlJr7u7ibtm1hXhd5kpnjiaclhiaq9yx9RtWaibf7COeCSeFiaHMEseibKOou4AhkWlajww9tD6nxqx03saOVeHc/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，国内头部科技创新基础设施服务商开源中国完成D轮融资，学大教育、广投资本等多家机构联合投资。至此，公司累计融资规模突破25亿元，年内完成股份制改造，下一步将推进Pre-IPO融资、冲刺A股。据介绍</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627553&amp;idx=1&amp;sn=c75f22f374ae8aad68cf21356f013080&amp;chksm=f57d81350341343f7798ca961e2ad6f5639620c317fcf049bf3ba10661abfeac516ed87f8cac&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 09:35:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI 与开源，正在破圈]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBAWVo4iauzj3zkxib3KKSV4nKE7qhlGV7WCNvYNJNRK6cweqTcSBT8fFvicTQyiboiblekXHB8YbicwlviaMS423wYtCAW2CeJJjhtfYg/640?wxtype=jpeg&amp;wxfrom=0"/><p>过去至今很长一段时间里，开源和 AI 都局限在技术圈子内部。相关峰会大多闭门研讨，交流集中在邮件列表、代码仓库的 Issue 讨论里，满是专业术语，圈外人很难参与。在技术资源紧缺的阶段，这种模式无可</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627553&amp;idx=2&amp;sn=afbae6848c075017f94fa1879f7d24bb&amp;chksm=f51c2610109aa5c70260f02e59d1e65baacbb2b5323b0dc60349d21f8f0ea389f090cd326f47&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 04 Dec 2026 09:35:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[独立开发者借助AI打造“开源PS”：兼容原生PSD格式、可接入Agent进行编辑]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBDTmcfjt0d9shlLia3xRXqhEdqyRsAyacxy3qe9klwIe6mJz1vbco3NaCDEXavtKyRsYptj5z6Ru97921ohBUBADqfV704RrhdQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Patchy 是一个独立开发者做的开源图像编辑器，支持在 Windows、macOS、Linux 和浏览器运行。定位很明确——冲着游戏美术和像素画去的，但核心卖点是兼容原生 PSD 格式：文本、矢量</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627538&amp;idx=1&amp;sn=6a69d4c79e4910b16ff007a338f3d036&amp;chksm=f58d633ab2dcdf6e731121b424f7d41a46e902ab8ac4e3e52a72801740abcdd6c7ba4714977f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBCiaBECSn0rJgJnA04k7n6B6TI8QkPGKe0GFIn1ZkTNSztrqqgDXWxyXPE84SFlQSb3g1pFd9y5xb6iceIunibR0nvHAUKhStPqkg/640?wxtype=jpeg&amp;wxfrom=0"/><p>荷兰政府正在给自己造一套基于 Linux 的办公系统，替代 Windows 和 Office。这套系统叫 DAWO（Digitaal Autonome Werkomgeving Overheid，自治</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623939&amp;idx=1&amp;sn=119860dcd6ce8115e64bd426ec573aa7&amp;chksm=f5c2375b0cc1ec7a461d24aa6416dda0bfbda1b671ae43efe1217ca6e5d6d080a83cf2dd3dac&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 10 Oct 2026 18:09:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[代码改完，如何自动跑回归测试？Codex + CueCast MCP 实战方案]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BRnAtdI3dLfbUx2JYALVznItveqSq1UQv5XJNtpctBPrdpk0mf4X3Vqh9ciaF7t5Rtiaxw6cA8JsIQa8Kmeu0V0W9TsbysTOptTGohvAc0FnA/640?wxtype=jpeg&amp;wxfrom=0"/><p>现在 AI 写代码已经越来越强了，那么代码写完之后，能不能把 UI 自测和回归也一起做了？当然可以。AI Agent 能直接操控浏览器，复杂场景也能应对，比如验证新功能、做探索性测试。但回归测试不一样</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623939&amp;idx=2&amp;sn=ac2621e2e0d3a2154b4340a40c772d29&amp;chksm=f5e85c0e05643c8fb061a787f4f96b0bce96207a3e73eba835735ca8f2951861d944a67a5f54&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 10 Oct 2026 18:09:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[计算机科学家Margaret Hamilton去世，“软件工程”术语创造者]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBCQRZHH3BrfFRCwZ6ICknkXe6fHdyxATg4bibc3usHpGRouhxd2G7HK4uia2IH5gS9coGkHicDmY6FsxnhwiaGibicFNt6RiaMGpd4pzM/640?wxtype=jpeg&amp;wxfrom=0"/><p>Margaret Hamilton——那个站在一摞齐腰高的阿波罗代码打印纸旁边、让无数人第一次意识到『写代码』可以是什么的软件工程师——于 2026 年 9 月 30 日去世，享年 90 岁。MIT</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623899&amp;idx=1&amp;sn=cb0dd3c367ea557b266377a4479c7acd&amp;chksm=f51b630040454236baeaa3e47288e8601c65d74463b3670c921175aae8007e7d4930c2a0e34e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 09 Oct 2026 18:26:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
