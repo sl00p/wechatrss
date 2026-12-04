@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Super-agent 架构在企业级分布式场景下的实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/3Xrv1bwNrT4ibbA97rzas0dyZAmFSLTAjEn5I56wODkp0yvN6ia793DnIedDYxda3gXIKWZmpzL25yIjwHLfBoDzX5faQHx3d6ibibg22BKprXU/640?wxtype=jpeg&amp;wxfrom=0"/><p>使用 Coding Agent 编码过程中，我们往往会同时开多个会话：一个用来改代码、一个用来查文档、第三个会话做 Review 评审。如果评审会话发现最初的假设有误，开发者就得停下手里的事，找到改代</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517673&amp;idx=1&amp;sn=a7fcdadcf2f89809363a6fad912bec03&amp;chksm=f43fb30d2e14260075e0e53e745faaab5ff7def52e85da48f7ae79c263038cd82f48f6130a78&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 11:06:46 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[可读性 vs 准确性：深度解析 Agent 输出越来越“抽象”的成因、代价与解法]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/3Xrv1bwNrT5TE33VVetkreicxswtiajIwawMMRZDzpc8sTIux1wsc4uiaNV7LCWvEm1gqxQicib4Z4xkoKOFylEQEWcGNk5hGqywxhVrYNyxuPKs/640?wxtype=jpeg&amp;wxfrom=0"/><p>我自己最近在探索各种 Agent 的自进化调优，同时也在跟很多朋友交流效果。先不说效果本身提升如何，大家基本都发现了一个很有意思的现象：现在的 Agent 生成的内容似乎越来越“抽象”了。怎么定义“抽</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517659&amp;idx=1&amp;sn=7ece69ff79424c144af711c1864fd70f&amp;chksm=f4d3d4804b08d0f450c2d2704b71578b23d76082d79c3b2ff0075e601ba0a570492a80e79fe4&amp;scene=0&amp;xtrack=1#rd</link>

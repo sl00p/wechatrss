@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[扫地僧MopMonk下周开放闭源访问！从“发现Bug”到“漏洞利用”，国产安全大模型强势突围]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ft6csZH0gNUWdAyMMMU5gBt5Iro9QhenL9cU1stic6JwUTmfuiaLn6wpzGUABoRnLibiaibwAKhzuPHb9mHteCGK6HAmcSoRCnbSwquBuUtkwNkU/640?wxtype=jpeg&amp;wxfrom=0"/><p>前言用AI找漏洞，早已不再稀奇。真正难的，是从漏洞得到可验证的攻击结果——写出能稳定跑通、拿到代码执行的完整利用链。过去半年，Claude Mythos系列在高端攻防赛道持续领跑；OpenAI也把GP</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=1&amp;sn=32348d7801566466690c05ae1e451c3a&amp;chksm=bc90fdb8544167c501ad8e96b556ae5e139a5e902d06f568b9d083bc78c597279d758e109ae1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 18:15:56 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[黑客利用AI改造工具发起全球攻击，瞄准WordPress、cPanel等服务器]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0QZ5ktbh4IeJ9MQCjKH8XCPU9GiapxFicanBvA19pcCMVHe0TYMw4e0WX6GSibSM1ugPkOFCb9XpJicZTWGLHtQBRPVUSW59T7oEU/640?wxtype=jpeg&amp;wxfrom=0"/><p>被追踪为UAT-10147的黑客组织利用人工智能改造攻击工具，针对CyberPanel、cPanel和WordPress服务器发起全球攻击。研究人员从该组织暴露的基础设施中恢复的文件显示，其扫描活动覆</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=2&amp;sn=ba4565292181c1c733ab5b949cc55eea&amp;chksm=bcee8e5913f715879f74a4f9b12a2bad4bed41f69239072593417015ad26601703f3f1afa800&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 18:15:56 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[富士康确认发生数据泄露；顶尖密码学家成立新审查组 | FreeBuf周报]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/qq5rfBadR3ibqyrdrvYXibMZM7K7gQW9ymjN5AC57KhoGh2560gLib3vMgOmH431AZUh9TZwFaTjoh7Fq4HFvWSLg/640?wxtype=jpeg&amp;wxfrom=0"/><p>🦠 开源 AI 渗透测试框架 Cairn 频繁现身真实攻击，自主 Agent 可独立利用 0Day 入侵 🔐 1Password 披露安全事件，攻击者经员工 GitHub 账号复制客户记录 🚓 黑客疑</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=3&amp;sn=641d5c801e73388ea39c11925ecd94fe&amp;chksm=bc67fdcf62a353f1ac2e4c1684441513a01db74005e1065eb7e59530b5df114dda4b1eb6d1ee&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 18:15:56 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI密码学突破预警，后量子密码迁移关键时间线]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0I7B7gwJIicoINKfibllZiaUjbttJeOEZukCqc8dT4vpicaomh7mHNrP3RwU30FXDZYTIOItRgXHx34LQfVXYic9Fwj4ia6OV9Y7EDI/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI在数学和密码学领域的研究进展，正在改变全球网络安全行业对现有加密体系的风险判断。12月2日，美国国家安全局（NSA）发布紧急公告，要求国家安全系统的所有者、运营方及供应商立即加快向后量子密码（PQ</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352324&amp;idx=1&amp;sn=acdf46c2e5ab088d1dd92b745e4d89a9&amp;chksm=bcd0841989f6b450aa0ffdb7c26259982ddbe8e7e3ac9a49535f727a2c97321d35a91c544be7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0VocthBEfq2VaKXSfWr77sGuWBSxiazzsTdmsfYQiaiaeQuCG1H8GpNxTJgBUSg5pe47eiaSd6ZBJkWfM91fVxes35HJ3xUM6hAeE/640?wxtype=jpeg&amp;wxfrom=0"/><p>CrowdStrike正洽谈收购Zscaler，交易规模有望跻身网络安全史上最大交易之列。彭博社于11月20日周五率先援引两名知情人士的消息报道了本次洽谈，称相关谈判仍在进行中。本次谈判仍有可能最终无</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351526&amp;idx=1&amp;sn=9a508969631af85b9579d6b1cc80dc21&amp;chksm=bc71618917fd0e3b5f193df1aec46e979f8550192e80bf7a0b42c17c2d00e93ea52b5ec9329f&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 22 Nov 2026 18:46:30 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Upload2Shell漏洞曝光，WordPress、邮件及打印服务器均受影响]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0Zec3OHTz8ciagKMAa8ZSRNibsE8JHDyUzSOGER2EFFoIsQdIxPvIfzpQT7xQVFDICPIZMCH7tSM40oPaKVMjcaRz7sSnohSAcQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Ghostscript存在一处安全漏洞，研究人员可通过常规文件处理流程，在WordPress、Roundcube网页邮件、Linux打印服务器上执行命令。该漏洞名为Upload2Shell，编号CVE</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351526&amp;idx=2&amp;sn=21d708cbb824568f480ad95d2aedf2cb&amp;chksm=bc09be4669dd597aa4f0cdc66c7d812ecd104fc3031cd627900c91fe7d39f7b87e7e172a394c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 22 Nov 2026 18:46:30 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[每周PDF资源：一种验证码爆破漏洞的全新思路；证书站的漏洞报告；渗透逆向利器]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0x8GnXuaXH5iaX1ggmpcInXuX9AJHtJaKX8oN7G4LPmxTodnVVNopwnCIib9rKOswbbibV44gRpKL4CaHWHgn3NvIUJa24QtbpRE/640?wxtype=jpeg&amp;wxfrom=0"/><p>推荐阅读电报讨论</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351526&amp;idx=3&amp;sn=0a7c7f309fc3f6f0e8297936cfd2f770&amp;chksm=bc4c4e83cca36f06e025fa28bc9622f59f0e50157f8288014a58d138ae789d6d547e7759f591&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 22 Nov 2026 18:46:30 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI生成补丁成黑客攻击重点，漏洞修复时间差持续拉大]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX35E8ucnjXuuibWpOmXqnQOia3S6lVEaPGsdEhiabL9fSiaxH16Z3aicicKRpL9CT9Y2enEaLAZW8zFibnHicG1DtKQMoZwxicA5w7yGFHs/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI正在加速漏洞发现、重塑漏洞修复模式，但AI辅助生成的补丁往往存在缺陷，反而让攻击者开展变体分析的效率大幅提升。Part01AI补丁普遍存在缺陷成攻击者变体分析蓝本今年夏天，每周下载量达100万次的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351452&amp;idx=1&amp;sn=fa3c1f0f74cd366e87dc8aa98a966bdf&amp;chksm=bc80c23542323ad02e2aad9834f785a40cbe6ce755ef62e9f70a0536577cc98aa304d57a9fb4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 21 Nov 2026 19:05:39 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[七神分析之还原篇]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0LM27KpWProWyvgxibq310YDvL8dTXaTvuRMGsdBQDqsqyiaqLGCE61WRf9fmyDcmlyfw1pBujytianiaTHRwaqaGFReoibEl7I4rE/640?wxtype=jpeg&amp;wxfrom=0"/><p>上文：七神VMP真正的分析与还原https://bbs.kanxue.com/thread-292925.htm从上篇来看，结构可以看出来了，但是还是没还原到程序，得到的是去虚拟化的 trace 日志</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=1&amp;sn=ed82d01c5e3d7d745cd8223f37aa7edb&amp;chksm=b0796808b0de09471aa489764f3aa084ac6afe2fabb8f6951baa298ef425beb192e6d31deb49&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 18:10:36 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[30小时玩转 CTF！名校冠军讲师带队，多校多企业采购]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0gr5Gy0AEXgffYI9KIDQuibonTv2WQTI0k18FB07rIoHLTOia3ZBUwKR1mkn9GIbM8g3Y9ia7UXfUeRU6R38LyaiaaxOjdx8IQuE4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作为CTF初学者，在学习的过程中你是否遇到过以下问题：下定决心想要学习CTF，不知道如何入门从哪开始；知识点太过零散，没有一个明确的学习路径感到非常困惑；学完理论知识后，却找不到一个适合的实操环境来巩</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=2&amp;sn=aee56d52df26b0c7fc341316479967be&amp;chksm=b0ee1f27c1960a161b98045528587f4a557b59689501d38c1ba82b6f0b9df6d1cfad65b1d6bb&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 05 Dec 2026 18:10:36 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Android逆向实战：客户端逻辑分析与签名校验研究]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1iaEe5cbCIlMIAwbMWE3W3b4gDf6PB5yn5liaicWkY0Eia4LJxbeJFCUntX8g0J4BgeticuAvYcZ72PrPwR0h9XMYZsHysltD55GKg/640?wxtype=jpeg&amp;wxfrom=0"/><p>直接应用商场下载，MT看了下没加固：打开提示要更新，而且没有关闭键，是强制更新，这不得看看啥逻辑。绕过强制更新因为弹窗在app启动就检测了，通过了才加载主页，那基本上就是启动开始阶段就去调用了，现在看</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=1&amp;sn=db5de60f760c985820decfb770065b46&amp;chksm=b0cc76a6f9831510d0c5c1922124c8cf6ba7bf01e0478ee1f84c1296650dacf4450b9cf8effe&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1glh0RP8xhw1ItwBgWX6q23iaFEt0I0j10SiceYAxdXlHYlFQ1ibZ9IqHQu8mq4PIKqbk8nqr9xBMvuRqem0q1iaRo4ARulNHmZUQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Google旗下安全研究团队 Project Zero 宣布调整漏洞披露政策。根据新规则，团队向软件厂商提交漏洞报告后，将在规定期限届满时公开漏洞技术细节，不再以厂商是否完成修复作为公开条件。新政策名</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624294&amp;idx=2&amp;sn=02afbf48a83a48430131aa1ed3cb32c9&amp;chksm=b00777d840be72cf71ca802ffe5e6cabf6f7dd96c3d923630f5fd913e245cabbdd8755e7ce53&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 16 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[【招生中】AI驱动的Windows内核漏洞挖掘与Fuzzing实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0AGRUIZw5yaRTv129o0ETDicrDciaItOic4rH7xJlibZIeofC7uzu4F72AEAR55tf5icsFWbeUNxXXLKnL10sun3ylY8rFqS2kP7xw/640?wxtype=jpeg&amp;wxfrom=0"/><p>做Windows内核漏洞研究，你是不是还停留在：一个人、一套WinDbg，靠经验、靠运气挖洞？一周的审计工作量全凭人肉硬啃；AI给出漏洞假设，但分不清哪些是真相，哪些是幻觉；Fuzz跑了无数崩溃，却很</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624294&amp;idx=3&amp;sn=91d5ae0cc6ea846b1d5760952a73552b&amp;chksm=b026ceb5b94146f53b28cf200bc07e40f8493593d6aba3dfc362d638ba666b09d7f36eb6e268&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[记一次完整的 Zelix KlassMaster 本体逆向与源码级反混淆实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K10ibaxqUGvibpLS3awoQwcuAcP5VTQfZpaic5ygOrSGKwIrfknDHIicttTBrtIOtibK2p9BZg48ABwTicCHxzc9f3TZCnibxuv58oibicM/640?wxtype=jpeg&amp;wxfrom=0"/><p>源码已发布于：https://github.com/StylesFoundation/OpenZKM摘要本文以 Zelix KlassMaster（ZKM）自身为例，从反调试机制开始，逐层拆解 ZKM</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624224&amp;idx=1&amp;sn=34cf91f01b35defaf5eb80f5bfea1ab2&amp;chksm=b07273bc330911b8556ace222cd042b7d59f24336b439cc20ef72d06a4e9e4338f080ef423fa&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 14 Nov 2026 17:31:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
