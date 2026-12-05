@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Linux内核存在21年历史漏洞，攻击者无需登录即可绕过防火墙]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2C4oBPoZvaqWuXMic7jDTCUTiaU8A8oKNjWA30K5Mk7DckBbibopg18dhGP4gzcicW8icR16QI8WL25ZGnKDo8ic30Byib2t5YwW1hzs/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01漏洞影响Netfilter组件无需登录即可绕过防火墙规则Linux内核存在一个严重漏洞，远程攻击者可利用该漏洞绕过部分有状态防火墙规则，向本应无法访问的服务发送流量。该漏洞编号为CVE-2</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352439&amp;idx=1&amp;sn=e98450f689fb27262d6896e524cf8e69&amp;chksm=bcb26d89e48e4088626861df7f36d18593147647b4a9bb6754a870dd95160493bb36a92a1bc6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI与Anthropic证实AI发现互联网加密弱点，美政府预警迁移]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2O8JuzZgp83zYlnWTbiavhjYJf5guSGibyNZA90vPwnKLwGBQkj3AbhEVBTiaxric4kicJrnqUDBGeyibceQvryTzPmvXArwRZUMFSk/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01两机构发现加密底层弱点无即时公众风险OpenAI与Anthropic今日共同宣布，两家机构的研究人员分别发现了近期美国政府预警中提到的加密体系弱点。这些弱点是研究人员近几个月测试未发布AI</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352439&amp;idx=2&amp;sn=978f9a3f670b6977240ff42bb7899229&amp;chksm=bcbd9f917241676eee7a319a7a9b0a656441daf2a571cfb4c0f7eab138eda857a598319fb67f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[每周PDF资源：SSH免密登录与堡垒机集成的最佳实践；1700 star的开源神器]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1DxvCPIwiby0ia4Q8QNkiaIaxiadANiaU3bc5Oia3OVGiaPpEkTicje5xgib7icKJvDj9EjcDmaWV0tdVHoPS0vuKfEqpKJja2EZqPmWIIw/640?wxtype=jpeg&amp;wxfrom=0"/><p>推荐阅读电报讨论</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352439&amp;idx=3&amp;sn=c2c22b8c1138822266288beec0891e54&amp;chksm=bccc2b8cbb0d00e5ca68880ea7e94ef40316d2a5575a351ff5f4c3a214e91aa7f69b7d7e88f5&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[扫地僧MopMonk下周开放闭源访问！从“发现Bug”到“漏洞利用”，国产安全大模型强势突围]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ft6csZH0gNUWdAyMMMU5gBt5Iro9QhenL9cU1stic6JwUTmfuiaLn6wpzGUABoRnLibiaibwAKhzuPHb9mHteCGK6HAmcSoRCnbSwquBuUtkwNkU/640?wxtype=jpeg&amp;wxfrom=0"/><p>前言用AI找漏洞，早已不再稀奇。真正难的，是从漏洞得到可验证的攻击结果——写出能稳定跑通、拿到代码执行的完整利用链。过去半年，Claude Mythos系列在高端攻防赛道持续领跑；OpenAI也把GP</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=1&amp;sn=32348d7801566466690c05ae1e451c3a&amp;chksm=bc90fdb8544167c501ad8e96b556ae5e139a5e902d06f568b9d083bc78c597279d758e109ae1&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2D2diclrY3Y0LDUkSTSl8WkibSeWrWicQHBzlNmchKEb8vkqeIzZvOUJAeicLFm9mToTR2Ron1Kh2iclqa5XhiaEm5S1xtl2AXSlQNA/640?wxtype=jpeg&amp;wxfrom=0"/><p>Xalgorix是一款开源AI渗透测试工具，在输出任何报告前都会先对结果进行自检。当主Agent发现潜在漏洞后，系统会调度第二个Agent再次对该漏洞进行利用验证。如果第二个Agent无法证实漏洞真实</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351594&amp;idx=2&amp;sn=093d13c34b662807ce85e89fd34371e5&amp;chksm=bcc9d60ddc5c11697c8f9c6e3904d5f83331f37d2264995971fae12893a0d8c81826af499fe3&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 23 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[研究人员通过蓝牙入侵大众汽车，可窃听对话追踪GPS位置]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2srMXZAzuicSYTZnqvzuhx0QduTFS6VfzAFDowgwhXiaeEGPvrHlcmu8QtnJSOhdTUxXbudWSJ3oic5yvH7dURN2NGdcw08D8bEo/640?wxtype=jpeg&amp;wxfrom=0"/><p>大众汽车存在的蓝牙漏洞可导致车内私密对话泄露、GPS位置暴露，还可能让攻击者未经授权控制座舱功能。本次研究发现，相关漏洞的补丁推送周期极长，部分车辆在漏洞公开约16个月后仍处于风险暴露状态。据heis</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351594&amp;idx=3&amp;sn=a351a3c7576c624a96659f5e77ff3d7d&amp;chksm=bcb39e57c9d9270169f41c437506096c7c057675a0242b4a3a2d9b23a96b7318bd7a0ff0879e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 23 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[论坛卖家叫卖VMware vCenter 0Day利用工具，售价3万美元未经验证]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0dXX0rnuH5ekm3wet5ibJTnaXMFAPrO6N1myfThUymxl2LwOWTib5FjGOG24Ggbr7SHFcicaibwc9DTlPv8mNjjyfp53ua8pzt628/640?wxtype=jpeg&amp;wxfrom=0"/><p>网名为Matilda的论坛卖家正以3万美元的价格，出售一款针对VMware vCenter Server严重漏洞CVE-2026-123890的漏洞利用工具。Dark Web Informer分享的截</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351594&amp;idx=4&amp;sn=f5c557a52b7d55b16d39dabb897349c4&amp;chksm=bcde0edca5800b147b6dce748c06a5b890341845973025e148c5b2bca7b88dce4a05c9fef555&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 23 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[CrowdStrike洽谈收购Zscaler，望跻身史上最大网络安全交易]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0VocthBEfq2VaKXSfWr77sGuWBSxiazzsTdmsfYQiaiaeQuCG1H8GpNxTJgBUSg5pe47eiaSd6ZBJkWfM91fVxes35HJ3xUM6hAeE/640?wxtype=jpeg&amp;wxfrom=0"/><p>CrowdStrike正洽谈收购Zscaler，交易规模有望跻身网络安全史上最大交易之列。彭博社于11月20日周五率先援引两名知情人士的消息报道了本次洽谈，称相关谈判仍在进行中。本次谈判仍有可能最终无</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351526&amp;idx=1&amp;sn=9a508969631af85b9579d6b1cc80dc21&amp;chksm=bc71618917fd0e3b5f193df1aec46e979f8550192e80bf7a0b42c17c2d00e93ea52b5ec9329f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 22 Nov 2026 18:46:30 +0800</pubDate>
     </item>
   </channel>
 </rss>

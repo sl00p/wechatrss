@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[不是，AI怎么先过上我想要的人生了？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz905iaRqyXSLj0AYIiccLf17WYZibiaiaAnkY2s15rw5QFsW4hxLJhw5QbveqvdjtrO9k1AGNYgbMVtljKYZAkWmibOrLUk0Xuhvjo2QII/640?wxtype=jpeg&amp;wxfrom=0"/><p>[no content]</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810005&amp;idx=1&amp;sn=5f8514d30a43cd01eba5be402aba38ad&amp;chksm=bfc648d5926cd2a94703f87c71a26859d46265bc122247908d7505c449e676a03354709e56db&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 06 Dec 2026 19:32:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[最高提速4.2倍！腾讯混元开源新一代草稿模型DFly2]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz906msEKaicjENf4KDV1McZSjfe8iaPK2ZMy6qu6AhBlbeOqZGGicWibNibpzOUnuXWYHicCG2R6Ca0uoY9143XMtWjCickjb7GYPSED7XA/640?wxtype=jpeg&amp;wxfrom=0"/><p>我们把让 Hy4 flash 模型变得更快的秘密武器，开源了。不久前发布的混元旗舰系列模型 Hy4 flash 把上下文拉到了百万级——整份长文档、整个代码库、几十轮的 Agent 轨迹，都能一次读进</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810004&amp;idx=1&amp;sn=b35ba02a3ba02c7204c12a483b58e9a8&amp;chksm=bf64d22bf197fb589c9186211f23ca36fc6761206a1d041470a0d27b1847174abae8e01ee904&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz907iaOibrtgDkren3dUJPIR04jYk2IzFEECRfebo0AQ5NQtrlamPaF5RyicCr2ZlOpricBshugusoqa2GgTfcRRTUeOy0hpsymfRcss/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：danteyang当 Agent 成为团队一线生产力，知识供给的问题随之暴露：检索不准、注入低效、过时内容越堆越多。本文记录安全中心团队从定目标、搭体系到跑通知识飞轮的完整过程，包括关键决策背后</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803612&amp;idx=1&amp;sn=13be122cb61484933486e146d5724e37&amp;chksm=bf05d02e23db28ae7d4b463cf39c429827fa471fab84a2fd39b475eb857e428bf60564a73ae7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 17 Aug 2026 17:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[DeepSeek Harness 实测｜模型之外的那一半，到底带来了什么]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz907LNkjbAsJJH6xum27KEtFdibbXBcvibuyz6sutyia2YAuOtR2Gcq7lhvUfQubeb3sXjJicn5uGKq3iayRm83iaWTbHpgvmQP1eaHWeM/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：osli元宝产品经理；相关团队：元宝产品中心、元宝模型工程中心、元宝大模型应用算法中心DeepSeek-V4-Pro 正式版上线当天，DeepSeek Harness 也开源了。之前注册Deep</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803588&amp;idx=1&amp;sn=36499841c1cc38ba9ccae6380a90aec9&amp;chksm=bf9dfe7f721442f239dc94726e32781264a3af039a6426c7a7775eac4b2b456c1d479cb93411&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 15 Aug 2026 09:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
