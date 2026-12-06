@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[揭秘 MiniMax 大模型 Agentic RL 训练背后的沙箱底座]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/6FZLmrnGCLtFeiaDToQcUl9AdpZTLviaAdX12TwmDyWrBxNlJj7pxTdplq3ibuygeibicez5jr2sDYhhsSxlouOibIIPzhfRBxEfUpcVI2Oia8zIQ8/640?wxtype=jpeg&amp;wxfrom=0"/><p>简介：MiniMax 联合腾讯云打造 AI Agent 与强化学习基础设施：基于腾讯云 Agent Runtime 沙箱服务，实现毫秒级沙箱启动、百万级大规模沙箱吞吐、复杂环境模拟与安全隔离，对接 M</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5NjA1MjkxNw==&amp;mid=2247528047&amp;idx=1&amp;sn=a8fc2c7994e43d5eceee913b3bde9aae&amp;chksm=c117e92d40956ebf7fdee7bd64db5494a077c51db0459bdb2ac1adf563c8a0ba67b16fc46985&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 10:17:12 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[腾讯云AgentRuntime集群服务，把Kubernetes带到Agent时代]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/6FZLmrnGCLvnAv4H3YWn82DVaKVGdQH7qibAQM0N33UYA2zPGgVE504femwMYtCurbhicn8gUc7UFu8jnfNqykso1vmiaITZB3twWPBaiakpGH0/640?wxtype=jpeg&amp;wxfrom=0"/><p>引言当前基础设施面对 Agent过去十年，微服务、大数据、AI训练与推理业务已经在Kubernetes上实现规模化落地。Kubernetes从一套容器编排系统，发展成为云时代承载各类工作负载的统一底座</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5NjA1MjkxNw==&amp;mid=2247528029&amp;idx=1&amp;sn=e40ed45b716afe1274db99457308626f&amp;chksm=c19f31a0153011dfcfe16e253ae99b006935b06b8fc5e33de3ac9fba65dab74d23a37f32a6c6&amp;scene=0&amp;xtrack=1#rd</link>

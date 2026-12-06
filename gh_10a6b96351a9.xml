@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[mini-agent的四次系列分享，来到了最后一讲。四次分享，经历了mini-agent的四次演进。 【v1版本】 1. 配置读取，大模型连接； 2. 一重循环，用户输入，系统输出； 3. 二重循环，大模型输入，大模型输出； 4. 系统提示词； 5. 全量记忆； 【v2版本】 1. sdd业务实现； 2. 按需注入提示词； 3. 上下文压缩； 【v3版本】 1. 内层循环实现：感知，规划，行动，观察； 2. 实现工具； 3. 实现skill； 4. 实现外部记忆； 【v4版本】 1. 权限控制； 2. 命令白名单； 3. 防提示词注入； 4. 成本控制； 很多同学问我各个版本的提示词，分享如下。 ## 提示词 1：从零生成 v1（对话骨架） 用 Python 帮我写一个命令行对话 Agent 的最小骨架，要求如下： 【技术栈与依赖】 - 语言：Python 3.10+ - 只允许两个第三方库：openai（调模型）、pyyaml（读配置） - 不使用任何 Agent 框架，模型调用走 OpenAI 兼容协议的 chat.completions 接口，方便切换不同厂商 - openai 库用 lazy import（在函数内部 import），让没装依赖的人也能读代码 【文件结构】 - agent.py：外层 REPL 循环外壳 + 调模型的函数 - loop.py：单轮对话处理（把消息发给模型，把回答收进历史） - prompts/system.md：系统提示词单独存成文件，启动时读取，不硬编码在代码里 - config.example.yaml：配置样例（base_url / api_key / model），代码启动时读 config.yaml，不存在就提示用户"复制 example 并填入自己的 key" 【核心行为】 1. 启动：读 config.yaml + prompts/system.md，初始化 messages = [system 消息] 2. 外层循环：打印提示符读用户输入；输入 exit 或 quit 退出 3. 每轮：用户输入 append 到 messages，然后把【完整 messages 历史】发给模型——每轮全量重发，不要滑动窗口、不要截断；模型的回复也 append 进历史，然后打印出来 4. 调模型失败时，给用户可操作的提示（检查配置和网络），不要甩 traceback 【代码风格】 - 每个文件开头写 docstring，说明这个文件的职责和设计思想 - 关键行写注释，解释"为什么这么做"，而不只是"做了什么" ## 提示词 2：v1 → v2 ## 提示词 3：v2 → v3 ## 提示词 4：v3 → v4 受1000字限制，直播和大家细聊，欢迎对AI编程，对Agent感兴趣的童鞋参与。 预约直播，一起来玩。]]></title>
+      <description><![CDATA[<p>mini-agent的四次系列分享，来到了最后一讲。四次分享，经历了mini-agent的四次演进。 【v1版本】 1. 配置读取，大模型连接； 2. 一重循环，用户输入，系统输出； 3. 二重循环</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982238&amp;idx=1&amp;sn=ee253bc6f18ca4f8951c09fe87f709a3&amp;chksm=bcd9d2b9bac6860bdd032248ab1248d4f1829cf629751a1b01a3df98f8116741279095c36e4d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 19:33:11 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[DSH必装的10个插件，你不会还在用通用Agent开发代码吧？（第一讲，长文，收藏）]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXdxKHUv8iaNp5wSrWM1kkAD6LzKzMyBHG8BRp3r3ywNia8de4kCoPj5MwBJDXuU0miaNkUBNYIQZp0ibzthu207uf4gNPSvypOgn70/640?wxtype=jpeg&amp;wxfrom=0"/><p>60天企业级AI编程，第一讲《用DeepSeek Harness 搭建研发工作台》，纪要请查收。【0】企业级AI编程，研发工作台包含哪些内容？1. 研发工作台，底座；2. 研发工作台，插件体系；3.</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982236&amp;idx=1&amp;sn=711f552ba87333647cf1f8e1b327cbf5&amp;chksm=bc28d2f8c2c02118a3e6da833a20bea953c2b9bab6bc461d5b14c8bde9ba2be236572986faff&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<p>对于skill里的description，大伙是怎么写的？ name: weekly-report-helper（周报驻守） description: XXX（？） 周报助手的desc，你会怎么写</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981709&amp;idx=1&amp;sn=fe34796a8f60bed59a6f9cf1c268e2e4&amp;chksm=bc896608a05e433dc18e55513ee4e41f941587a8996fdd9844bcf37b99f17d1045d2f93ddbc0&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 07 Oct 2026 08:49:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[想30分钟写出一个好skill？先学会“挑刺”：我拿Anthropic官方示例开了刀]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXfg6TwOnUNGOtZUsB5bQuDmTQpibaONeUiazHRkNFIe1QrPfQrXYQPbvibGozXibxkzCT18VytCTibVYcRyp1nqvLN7ETXK2Z2gAK8w/640?wxtype=jpeg&amp;wxfrom=0"/><p>你用过很多很多 skill 吧？它能大幅提升 AI 在专项任务上的表现。但真自己动手写 skill 的时候，发现它经常不触发，即使触发，也不按“想象中”的执行。写好 skill 的前提，要先看懂什么是</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981708&amp;idx=1&amp;sn=02d64f352330c48434bf30754dc38828&amp;chksm=bc8ed6839afc5ccfcad304f559e2a93562389d931ae0dbff3ce76e3d411e143c7ee7d2940b21&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 05 Oct 2026 11:46:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

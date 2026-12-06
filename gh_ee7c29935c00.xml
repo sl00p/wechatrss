@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[我们开源了 MDSS：让 AI 连续写几十个界面也不走样]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/sz_mmecoa_jpg/qbRYjxFb7dfnIP4gnTkicTvn8YXbJxUicNat3WQNribibxmboo8BZqXRnnK40GtTKiaW17a2F4g39CF4NSEqqibrjfgWtNYBcYIK4qCvYBcrRtSaM/640?wxtype=jpeg&amp;wxfrom=0"/><p>现在用 AI 写前端页面，单看效果其实已经挺好了，版面工整、配色现代，搭个新项目原型很快。可一旦要在已经跑起来的线上产品里加新页面，事情就变了：AI 写好一个独立页面不难，难的是严格对齐已上线的产品。</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627580&amp;idx=1&amp;sn=65b15999896c43aaa6d372d70dacc138&amp;chksm=f5af131b0e351a3479244ea50b8db316d8ad4905d82a333405161ffe6019fd116cafc1c0ac68&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 16:12:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[开源中国D轮融资完成 开发者生态助推AI发展]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDPdibJsxeXjX4cTyIlJr7u7ibtm1hXhd5kpnjiaclhiaq9yx9RtWaibf7COeCSeFiaHMEseibKOou4AhkWlajww9tD6nxqx03saOVeHc/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，国内头部科技创新基础设施服务商开源中国完成D轮融资，学大教育、广投资本等多家机构联合投资。至此，公司累计融资规模突破25亿元，年内完成股份制改造，下一步将推进Pre-IPO融资、冲刺A股。据介绍</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627553&amp;idx=1&amp;sn=c75f22f374ae8aad68cf21356f013080&amp;chksm=f57d81350341343f7798ca961e2ad6f5639620c317fcf049bf3ba10661abfeac516ed87f8cac&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDPiaJbRLbc9ZwpfqvxsiaBQZ6fY39aibc78Y07PvYweWyB6Trs9EibwcqUHg7Om2qFn97Pib998svvFdABpZkwS5d3kS85EJCRHMhM/640?wxtype=jpeg&amp;wxfrom=0"/><p>去年，GOTC 2025 在北京落幕：3,000+ 人次现场参会，600 万+ 线上观看，4 亿+ 媒体曝光。今年，我们把镜头推得更近——GOTC 2026 全球开源技术峰会全面升级：从「主论坛 +</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623945&amp;idx=1&amp;sn=7306a63e5308439be9eaed8324d94ada&amp;chksm=f564b21aed95751379181587ba3c92ef04e170362f5a514aa532967dfecc5fbc6cac2f65d1f6&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 12 Oct 2026 16:33:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[荷兰政府基于NixOS打造替代Windows的办公系统]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBCiaBECSn0rJgJnA04k7n6B6TI8QkPGKe0GFIn1ZkTNSztrqqgDXWxyXPE84SFlQSb3g1pFd9y5xb6iceIunibR0nvHAUKhStPqkg/640?wxtype=jpeg&amp;wxfrom=0"/><p>荷兰政府正在给自己造一套基于 Linux 的办公系统，替代 Windows 和 Office。这套系统叫 DAWO（Digitaal Autonome Werkomgeving Overheid，自治</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623939&amp;idx=1&amp;sn=119860dcd6ce8115e64bd426ec573aa7&amp;chksm=f5c2375b0cc1ec7a461d24aa6416dda0bfbda1b671ae43efe1217ca6e5d6d080a83cf2dd3dac&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 10 Oct 2026 18:09:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

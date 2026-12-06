@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[CVE-2010-2883漏洞分析报告]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0ElFWRPTUVCljFvJWWibVO4rDwbDFKLOyVAM5CQdWhJicgTSNgg4yzdia6cwmAEdAxseQvkWZ4YysO9AaETqiaPv4tc0QsbQ3wSeY/640?wxtype=jpeg&amp;wxfrom=0"/><p>分析这个漏洞的过程中发现，网上大部分相关文章对其栈结构的理解都有偏差——把 strcat 的写入起点当成了上一帧的 saved ebp。实际上漏洞函数是 FPO 变体帧：写入起点是本帧局部变量区，往上</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625172&amp;idx=1&amp;sn=de3a2b55be131e711ec1c93d34560b1b&amp;chksm=b009aad9cea9e92f6a8d84c3a653f8370f5a03eddd784f948da50aa90b44cbb447c88b54255f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[利用AI人工智能辅助逆向分析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0dGo5xSFy2fj4vQpV51hfyibozIhn4NnFC43kHiaPmShDDWcZrvniaBYA4GcVWgoic5MW9Eq6kHJyGsCR0icHjxljfnPYbDvqe7XUA/640?wxtype=jpeg&amp;wxfrom=0"/><p>手动分析、逐行调试、重复排查……在攻防对抗中，效率就是生命线，可当恶意样本指数级增长，人力终究有极限。这时候，如果AI能成为你的“外脑”，把低效劳动交给机器，而你专注攻克核心难题，那效率是否直接翻倍？</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625172&amp;idx=2&amp;sn=7dc471d313a719ac91ed09a25241f25d&amp;chksm=b04ad8ab39edf87b80826ee05b89e24495ac0564d8731f027089c6cec9bd4a58de617a81df85&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[七神分析之还原篇]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0LM27KpWProWyvgxibq310YDvL8dTXaTvuRMGsdBQDqsqyiaqLGCE61WRf9fmyDcmlyfw1pBujytianiaTHRwaqaGFReoibEl7I4rE/640?wxtype=jpeg&amp;wxfrom=0"/><p>上文：七神VMP真正的分析与还原https://bbs.kanxue.com/thread-292925.htm从上篇来看，结构可以看出来了，但是还是没还原到程序，得到的是去虚拟化的 trace 日志</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=1&amp;sn=ed82d01c5e3d7d745cd8223f37aa7edb&amp;chksm=b0796808b0de09471aa489764f3aa084ac6afe2fabb8f6951baa298ef425beb192e6d31deb49&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0YbujPnu9sg9oyiaXRJWeKSvNVCW4ljDg56S7hgPVvibw49jNvoL1ngg5zVLdjVOARxfVzsibFbDP5IQB7dgwkibicwdwOKOkibu3MA/640?wxtype=jpeg&amp;wxfrom=0"/><p>彩蛋课堂：通过‘消息’实现shellcode注入在技术迭代如潮的今天，Windows内核依旧是系统安全与开发领域的“兵家必争之地”。它深藏于系统最底层，掌控着内存管理、进程调度、硬件交互的核心权限——</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624317&amp;idx=3&amp;sn=09bf01d598dcb2b9e37e1cdc12406134&amp;chksm=b0e61b728ca8425b225a1aa106626e8ba7e203c39f9c29c8057f032bf8e8657a59423d31bde3&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 17 Nov 2026 18:03:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SDC2026议题回顾 | 物理世界的自动化攻防：Agent 小队无人值守 IoT 漏洞挖掘实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2keJ99TK5ZTRO5lg3ic4LRTta0LT5KL95Iq9dicbKRLwCyLSOH781ENKAzX2Obp3Qq77ORuhib1CSswjianiaRz6ib5SBNCB1bMLffU/640?wxtype=jpeg&amp;wxfrom=0"/><p>SDC2026议题回顾随着 AI 硬件、智能汽车、具身机器人等新型终端不断出现，IoT 设备的安全边界正在发生变化。设备不再只是一个独立的硬件，还涉及芯片、固件、无线通信、移动应用、云端服务和账号体系</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624294&amp;idx=1&amp;sn=c4bab0d9112149dbeb84c57d820af858&amp;chksm=b05602f78c646ea0ef47bc766ff0f450dda02fcc064c868dc733582f483a69e7c19a2b00ef2f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Google Project Zero调整漏洞披露政策：报告后90天公开，不论厂商是否完成修复]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1glh0RP8xhw1ItwBgWX6q23iaFEt0I0j10SiceYAxdXlHYlFQ1ibZ9IqHQu8mq4PIKqbk8nqr9xBMvuRqem0q1iaRo4ARulNHmZUQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Google旗下安全研究团队 Project Zero 宣布调整漏洞披露政策。根据新规则，团队向软件厂商提交漏洞报告后，将在规定期限届满时公开漏洞技术细节，不再以厂商是否完成修复作为公开条件。新政策名</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624294&amp;idx=2&amp;sn=02afbf48a83a48430131aa1ed3cb32c9&amp;chksm=b00777d840be72cf71ca802ffe5e6cabf6f7dd96c3d923630f5fd913e245cabbdd8755e7ce53&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Nov 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

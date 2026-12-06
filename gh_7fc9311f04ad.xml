@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[【淘宝闪购语义平台】面向AI的强契约取数与语义资产自迭代]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1xiaSUovbzC2jQkyGXiaqZPJhbxO9ke66SPiarviadibXPkss4gbD4k2TWQ1lTZjFQcqmuacWTavWhasmCvnxZQnsricFs6ZPic9UnWgo/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。引言企业数据体系的一类常见问题，不是没有数据，而是缺少一致的业务解释。同一个指标在不同报表中可能采用不同口径，业务语义散</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562855&amp;idx=1&amp;sn=bacbf98a37d8ccfd8c5420ad5becb30c&amp;chksm=e8997bbf91586dee82cf67c88da6168c7639cad56cbe472b2cecaf3851b824792b314115446d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 07 Dec 2026 10:33:41 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI知识库自进化实践：从对话轨迹到领域资产]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1xM580YL4YaBHicAaemLbRNTFmYKv4EX9Ticor6VNjMlU5WhY5VTrP4t0uRpiaqC9ob1H6xRZOS9LQ7vhxL54ghtULyqd5sticoibCg/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。一、引言我们搭建了一套面向 AI 研发交付的工程体系，harness 套件 adkit（面向 harness 体系，提供</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562838&amp;idx=1&amp;sn=0394f40607de82abe2c6e201cd46b12d&amp;chksm=e8d1ddf92a067956e9e7be52513a87ac4ad441dcd8d80f43e76100e58c328e39134f4a385588&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1wHLiaCQf1YaMicibWxCZZHzKSMIy4ygibcFRPmdQ1OGLzteQCkYn1b8Z6Hl65uagQ8ePR2vEOxTWtEK3HmW2TKibc86q0fbmyEtoH4/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。Agent 框架层出不穷，到底哪个值得长期投入？LangGraph 讲Checkpoint，OpenAI 讲Thread</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561317&amp;idx=1&amp;sn=cfeecd649d2312d5331e2b5ffb03a8d0&amp;chksm=e819164c0861a26a314fb795a0c3ce43b8de9720e3cf7bab3b2b35483d439c66f9f069c705b2&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 02 Jul 2026 11:04:16 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Harness 工程之道：Skill 原理与最佳实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1wNDrAYQd3HzQIn8exv9hpMNr0JNKu7VTVIleRiaYUiamo5pgichu5ib3ibaRRuiaxdAnhmXBRoSdqk5yOWdpoibvQ7CUQjLonxolcyicQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读Agent Skills 是一种轻量、开放的能力扩展规范，用于为 AI Agent 扩展专业知识和工作流。本文从概念原理出发，结合真实的工程化项目 trade-ab-skill，系统性地讲解</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561307&amp;idx=1&amp;sn=db2094d35c1d7e91bee65acb69a3bbb9&amp;chksm=e8f3536cb55f9859bbf31ce6aa95b4f1ef778f7bdffa63c29092365dbbecb07c59f74e1b5ac6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 01 Jul 2026 08:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
