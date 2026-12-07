@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[SQLite最后一个“纯人类手搓”版本]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBC1fFibLLzjm9h1GIZ3iceW5kTN5qBM5vJ6sRHZnGxkxbSbfJsZnpIqU2icXK3QibGpcicENDRD8ZKup6mBPHKhvK84mQPTciayaicBUQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>SQLite 数据库创始人 D. Richard Hipp 在 12 月 3 日接受采访那天，聊到一半报出了一个数字：那天早上他已经收到 13 份 bug 报告。有些日子十份，有些日子二十份，今年秋</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627613&amp;idx=1&amp;sn=ce5cdfe56c5224cf323b76d8c8f8fbd9&amp;chksm=f55716379467f40fc0b632969e23503c56c74383e69b02f07ae7cefd9c627f4bef2ab6bafbf1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 08 Dec 2026 19:37:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[我们开源了 MDSS：让 AI 连续写几十个界面也不走样]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/sz_mmecoa_jpg/qbRYjxFb7dfnIP4gnTkicTvn8YXbJxUicNat3WQNribibxmboo8BZqXRnnK40GtTKiaW17a2F4g39CF4NSEqqibrjfgWtNYBcYIK4qCvYBcrRtSaM/640?wxtype=jpeg&amp;wxfrom=0"/><p>现在用 AI 写前端页面，单看效果其实已经挺好了，版面工整、配色现代，搭个新项目原型很快。可一旦要在已经跑起来的线上产品里加新页面，事情就变了：AI 写好一个独立页面不难，难的是严格对齐已上线的产品。</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627580&amp;idx=1&amp;sn=65b15999896c43aaa6d372d70dacc138&amp;chksm=f5af131b0e351a3479244ea50b8db316d8ad4905d82a333405161ffe6019fd116cafc1c0ac68&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBCPBXtyOuyW6oLLPzQ87AQrm9HEAtAoMicypjgBoUM7nE6rMqL0vuVvHV8wDZMaKFMYjhI7u4l8AwV8ndz3Lnub7r35b8D3SD6U/640?wxtype=jpeg&amp;wxfrom=0"/><p>如果硬盘里正好躺着一部做完的超现实题材片子，或者你一直想用 AI 拍一段扣人心弦的冒险，现在有一场大赛正在等你的作品。第四届开放原子大赛·2026 开源行业解决方案创新赛（下称北京开源创新赛）的赛道</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623959&amp;idx=1&amp;sn=f93af72c43ba0fb0ed9f7b11cbb95052&amp;chksm=f58a7aba673859b5c0adb04207db0328fbff6c4051f0f52be75a0abfa46876c37ad7a6a32206&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 13 Oct 2026 17:11:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[11月北京·亦庄，GOTC 2026全球招募生态合作伙伴：1主舞台·4大街区·16模块·等你来]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBDPiaJbRLbc9ZwpfqvxsiaBQZ6fY39aibc78Y07PvYweWyB6Trs9EibwcqUHg7Om2qFn97Pib998svvFdABpZkwS5d3kS85EJCRHMhM/640?wxtype=jpeg&amp;wxfrom=0"/><p>去年，GOTC 2025 在北京落幕：3,000+ 人次现场参会，600 万+ 线上观看，4 亿+ 媒体曝光。今年，我们把镜头推得更近——GOTC 2026 全球开源技术峰会全面升级：从「主论坛 +</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247623945&amp;idx=1&amp;sn=7306a63e5308439be9eaed8324d94ada&amp;chksm=f564b21aed95751379181587ba3c92ef04e170362f5a514aa532967dfecc5fbc6cac2f65d1f6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 12 Oct 2026 16:33:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

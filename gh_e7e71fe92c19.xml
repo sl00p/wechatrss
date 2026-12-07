@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[WinAFL 实战：从 0 到 crash]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0SKaQibVSypbLhVTZkZDQl7OiagW7ibd091gRcQEoWsUsMVcmGjLlBy79y4VQadNR3Jn7sXKhq2vMUFfiaf8M1bdprdm1pthl0SCQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文记录一次完整的 WinAFL 模糊测试流程：从源码编译 WinAFL，到用 IDA 选取目标函数、计算偏移，再到正式 fuzz，最后用 WinDbg 分析两个不同类型的 crash。整个过程在 W</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625175&amp;idx=1&amp;sn=e554880c1e748513f827a79ba399c425&amp;chksm=b0dcf9c05b0c259b6808d20212c42070a6eb668df523f378d7be1e638a9a8997a3ee172429ce&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 08 Dec 2026 17:59:40 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[四大阶段体系教学！安卓软件开发与逆向分析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1wFGPibkwHkXaShKd3lGiaeSibicGbZxdBKP6BSYaHoTMyR8lBJeoVAkQGBq2PLwdmbts6FoxodFQSwdScLdiakambZCFwrFq1O2Ok/640?wxtype=jpeg&amp;wxfrom=0"/><p>很多学安卓逆向的人，都会卡在同一个地方。Frida 会用了，抓包也会了，Xposed 也能写几个简单 Hook 了。可一旦遇上：抓到的请求包 body 是一串看不懂的密文，sign 字段死活拼不出来；</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625175&amp;idx=2&amp;sn=74dc7d2d5354b7a811bc4551d9ed8566&amp;chksm=b07270e88f4f535d3ba2bc28372217f381fbfc23c1d9cfe750119701e098f514a171c3b9c158&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 08 Dec 2026 17:59:40 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[CVE-2010-2883漏洞分析报告]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0ElFWRPTUVCljFvJWWibVO4rDwbDFKLOyVAM5CQdWhJicgTSNgg4yzdia6cwmAEdAxseQvkWZ4YysO9AaETqiaPv4tc0QsbQ3wSeY/640?wxtype=jpeg&amp;wxfrom=0"/><p>分析这个漏洞的过程中发现，网上大部分相关文章对其栈结构的理解都有偏差——把 strcat 的写入起点当成了上一帧的 saved ebp。实际上漏洞函数是 FPO 变体帧：写入起点是本帧局部变量区，往上</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625172&amp;idx=1&amp;sn=de3a2b55be131e711ec1c93d34560b1b&amp;chksm=b009aad9cea9e92f6a8d84c3a653f8370f5a03eddd784f948da50aa90b44cbb447c88b54255f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -296,18 +308,6 @@
       <title><![CDATA[勒索病毒样本分析]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2oibnxn06HqnuMfz4n4ua8LkITamoKqpBBTCqABpwGsyyaxsUiaTvfTaLtiaDtEeJWSUtbpQFrgbS1DQ4geUDRukUoEypcUKV2W0/640?wxtype=jpeg&amp;wxfrom=0"/><p>真实病毒样本，结合沙箱、Process Monitor 和 x32dbg，重点分析了副本释放、持久化、文件感染及勒索窗口相关行为，并定位了宿主文件的核心解密循环，当前报告侧重行为链和关键代码验证，尚未</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624317&amp;idx=1&amp;sn=5c5a4a7d1ef0a413fe971d096d0b459f&amp;chksm=b0ffc73ccc0ee1e6af816b072bc9ed4154cf467c95d17d9b5d33888f6861fd1428d845e0e0ad&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 17 Nov 2026 18:03:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[178家知名网站沦陷！黑客利用第三方脚本窃取支付信息，iPhone用户也遭殃]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K19ByQDugRr3MiciaCf1llU92XuYIoYZBEOtgZdqpk7eFLdVvicFAdTwprxrl3qj9YUia90OUj72tuFCHkG8HSiamEfIOgkYogOib7Vs/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年11月16日，攻击者利用第三方网站实验平台 Optimizely Web 的 JavaScript 注入机制，向178家机构的网站植入恶意代码，涉及 Zoom、BBC、CNN、Salesfo</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624317&amp;idx=2&amp;sn=8ed00bb0c3faa51c0dc56e6845750e89&amp;chksm=b0c776795d1289e652c6271ddda0ac1e6fe6b11a201897b46c1ca218c6625ec328d8b726f8df&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 17 Nov 2026 18:03:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[『热卖中』冰与火的战歌：Windows内核攻防实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0YbujPnu9sg9oyiaXRJWeKSvNVCW4ljDg56S7hgPVvibw49jNvoL1ngg5zVLdjVOARxfVzsibFbDP5IQB7dgwkibicwdwOKOkibu3MA/640?wxtype=jpeg&amp;wxfrom=0"/><p>彩蛋课堂：通过‘消息’实现shellcode注入在技术迭代如潮的今天，Windows内核依旧是系统安全与开发领域的“兵家必争之地”。它深藏于系统最底层，掌控着内存管理、进程调度、硬件交互的核心权限——</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624317&amp;idx=3&amp;sn=09bf01d598dcb2b9e37e1cdc12406134&amp;chksm=b0e61b728ca8425b225a1aa106626e8ba7e203c39f9c29c8057f032bf8e8657a59423d31bde3&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 17 Nov 2026 18:03:21 +0800</pubDate>
     </item>
   </channel>

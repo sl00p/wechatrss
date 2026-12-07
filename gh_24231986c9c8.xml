@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从 Interoperable Context 看 AI Agent 演进：跨工具上下文底座该如何落地？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FedJeFEPjfuEqHlokxZO0Do1hGuGicAqwzsRul43evcGWqGcmCibyNGwwYgNe8WehxSDlhc7QibQiaSybpfnYJ5J1IXJUMgZHpG1xIw/640?wxtype=jpeg&amp;wxfrom=0"/><p>12 月 7 日，OpenAI、微软、英伟达和 Notion 四家公司联合发布了一封公开信——Interoperable Context（可互操作的上下文）（https://interoperable</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525158&amp;idx=1&amp;sn=34fbd4652701d4389eac7587c9457c47&amp;chksm=e88bb0d71750e99cfd74019754d04cd1309420cbb81bfb23009c636a3153b7e6c5fe5b86554d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 08 Dec 2026 18:28:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[任务一多，就得排队等？Agent Plan × CUA，让多件事同时推进]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FecpibYFzOuCxuYfrUJNmRTictmQlYcsZBItNCcPicianr4VVnrvibIGuO2FvbNfRU3CcyoDqqPcgAYHkFHqUHSvbreMjyGBUibiaJgF6I/640?wxtype=jpeg&amp;wxfrom=0"/><p>产品图还在渲染，上一版草图也等着修改；通知正在编辑，文件夹还没整理；做一份市场简报，又要分别查美股、A 股和科技新闻……这些工作往往互不依赖，却因为共用一台电脑、同一套键鼠操作，只能一件接着一件做。如</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525158&amp;idx=2&amp;sn=2788ea54ac370c3f867b378bad595492&amp;chksm=e810a0a1fba714b72f13852fa36ff69e15ae7425a9593ab25f4a22a7d9f2e800d14d8537ac7d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 08 Dec 2026 18:28:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[「多模态 AI 应用论坛」议程公布]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefaibKstrLEZBkOE8PGuxwfrAiahVg96I6GfGQiafyxT9jk1Vln6PmpTYuUEgD7HaoDAXHiba0zHFn4dPLgicIrtbg1riak0HuVAlOrs/640?wxtype=jpeg&amp;wxfrom=0"/><p>[no content]</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525107&amp;idx=1&amp;sn=b2c55ad5b13dcd616f58f4896be292ba&amp;chksm=e8d9ea8914160b3160ab859b14c99a0673c0adc93b546b8c78fa6e68cfdd59b9619865869137&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FedengPjwEBwT1jT43icVFYwSHsD7G8q6azlX3KWrK8CFOSlSx2WZuLWNZ9CbfaT5X2Z10sh509FAsNgjPPCzrkPPzqHw4ibR15sc/640?wxtype=jpeg&amp;wxfrom=0"/><p>基于字节内部 AI 安全治理最佳实践，火山引擎近日发布《智能体安全能力图谱》，系统梳理了智能体安全建设的 10 大能力维度，60 项核心技术要素。本篇为技术实践篇，分享针对 Agent 提示词注入攻击</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521453&amp;idx=1&amp;sn=a43b95ca00458d532f29d70e80f0d118&amp;chksm=e8d80e2f0d78a250bab52986e0bbe3629a320a03461c4b196aacd9026a3a77fb9241814ff9be&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 26 Aug 2026 19:14:12 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[用 AgentKit，5 分钟搭建云端安全隔离的 DeepSeek Harness]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fed1O9COp9auqSXOXfnfB9Z9ib5CnxEyibq4sXfadQTkm6WHibhsPZsfog0Udwj0hq4q0q8jlTTT8LOWBqxPRK3hVNCeYqibFjnibxp8/640?wxtype=jpeg&amp;wxfrom=0"/><p>近期，DeepSeek Harness 热度持续走高。尤其在 Coding Agent 场景中，它能够围绕代码库，快速完成代码理解、文件编辑、命令执行等多步开发任务，并提供 Web 界面和基础沙箱，帮</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521412&amp;idx=1&amp;sn=b79fcd45e0a22de4d6476280555b6354&amp;chksm=e81cf754a61a41ff5fb8f3da99c422c48e83426b5e69d183cee0aa0cf79f2007da716822b202&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 25 Aug 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[行业首发｜智能体安全能力图谱发布：企业可落地的建设路径]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/YrzTc98J7vAPibUxBXqnB8MTrCwbl0MB0x6sxuxdLd2tRO59a6BVEpItEUkicXOD6WKHKAY2obtN3bZI2wovNTGXfQRicU8KgypibeJeibksn9aE/640?wxtype=jpeg&amp;wxfrom=0"/><p>当前企业智能体部署已呈现规模化落地阶段，多元化、异构化的智能体已深度融入企业核心生产业务系统和办公开发场景。在很大程度重塑了企业现有的 IT 架构，导致安全风险激增，给传统安全防护体系带来了极大冲击与</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521412&amp;idx=2&amp;sn=13f3b66275413073d26d50f789829d7e&amp;chksm=e807b689d9faebad2a449a1a26251f26f4c8f7feed9f11361853c033d6abd2868a900dd61625&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 25 Aug 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

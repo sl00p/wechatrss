@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[80分钟六次变招：复盘HashiCorp CI入侵与发布凭据泄露风险]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOqibqV2Keic2BiaXVOq9ED80GSDxibmEOJFgnloaFZxZU0KvrLVrktFLjr6329IhiccMyxcFCG7hxmMYQKJYdtJ9OyqC4b7bwdHwC2YU/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · CI/CD 供应链安全80 分钟六次变招：复盘 HashiCorp CI 入侵与发布凭据泄露风险两个自动化账号、12 个 GitHub 仓库、约 80 分钟内六次调整窃密路径——从恶意分</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521693&amp;idx=1&amp;sn=8d59f867e56378d900910bff6d8ad6a2&amp;chksm=eb2f45f55c8c9a9e7aa5143d3612f69222fccb546816d3105f9bc732f798fcdc05c5cb7530cc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 08 Dec 2026 16:06:55 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[没有模型的"MIT AI API"：1.5k Star 仓库瞄准编码代理的 shell]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOq8EwAfNbW4ic4EBebhD0zKKjurV8gUD21TDsczpdZRBZp3JsUmn966NBEz90lpwkN9GNXDC6dl2gibRTEscZzuyNJ4Xyuz9W6q7k/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · AI 供应链安全没有模型的“MIT AI API”：1.5k Star 仓库瞄准编码代理的 shell仿冒 MIT 的 GitHub 仓库宣称通过单一 OpenAI 兼容端点永久免费开放</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521685&amp;idx=1&amp;sn=d34e0c09abdea55882051c667f0e32a2&amp;chksm=eba3ea21f7dceb4b84d93f15f7fca308bb6e1da70bd3ac8b8986ec578cc6a65b422b2cf3b306&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqibiccQLmIOuBOphrXaI1FGCzETDXXicFmuBRf6EBf6pQ914jV55ic1n6vrJJdZ2NaxOLqLgBSMNhHiczibx7kNSxyiaANp0dKMibK4WJQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>事件预警通报 · 供应链安全 · 恶意软件分析npm 供应链攻防进入"运行时时代"200 万周下载的恶意包如何绕开 npm v12 防线Checkmarx Zero 披露活跃中的 npm 供应链攻击：</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520685&amp;idx=1&amp;sn=49425e3c022de8f0bd17158478041f28&amp;chksm=eb49de3431cd25468fae11c5f397f13ebef6322a25e634193dfe87c7e058140df60131db8b72&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 22 Sep 2026 17:15:35 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[当 Telegram 变成 C2：拆解监控后门 HEAVYGRAM 与 Handala Hack 的"马甲"游戏]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqictLCePQrDp80nYMdpx7lwfXibOAPsicS12tvib53NPZERQI9XibsccWvgeuvpxzjrR8Txk7XaGdtbdHtyhGXiaF86mYu3Z0Dia4mYGo/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · 后门解析当 Telegram 变成 C2拆解监控后门 HEAVYGRAM 与 Handala Hack 的"马甲"游戏Group-IB 披露的新型监控后门：以 Telegram Bot</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520675&amp;idx=1&amp;sn=63212e269c0244c2d144e2bce19d4be5&amp;chksm=eb2e602e3aacac41a5ac94ee26cea8d7bb68a821faa6303ffb4ce1ee7bf6f229baab67461616&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 21 Sep 2026 16:19:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

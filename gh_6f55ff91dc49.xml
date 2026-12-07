@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[12 个最近 GitHub 上涨得挺快的开源项目，挑了些不太一样的。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU0wvZ8aEdXLeKFdmiauC6OyicPGvJQMHQGgoc1mbMF4b7Mf8V0xib94kty0VgEeRsAj0QN0JzQZwicSFBVmwjiaQBxpQLFfQNud8pmU/640?wxtype=jpeg&amp;wxfrom=0"/><p>我每周都会盘点一波最近 Star 盘点比较多的爆火开源项目。不过，我发现榜单上经常还是那几个熟悉的开源项目。如果我的每周推荐来回就那么几个，确实没啥新意。所以我这次调整一下找项目的方式：除了本周 st</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539078&amp;idx=1&amp;sn=41685ba055c2807b5798379232466dd1&amp;chksm=f8967b8b5045c544ef6b4bfbb5bead7dad82e9df86525cf3f157cd7fa0073cdcbdba139f2352&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 08 Dec 2026 13:19:09 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[逛 GitHub 发现一个 4000+ 人点赞的实时翻译工具，实用性很高。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU37oFPvmLpVVO4WbB3CHXS5FmGqmzjia64mzH29kSAcCgImsR6QfBaXMbtZjfOpr8N8nZXmicFJ8tz0sPTh2ZEsU6kfbp4qAOprg/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近逛 GitHub 的时候，找到一个开源同传工具，叫 Luna 同传。你一边说，它一边翻译。可以在听英文讲座或出国旅游的时候用，打开麦克风让这个开源项目听主讲人的声音。主讲人用英文往下讲，屏幕上就会</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539074&amp;idx=1&amp;sn=be13ae3e763e22ede13c55ba398ea23f&amp;chksm=f8e59ba40663d79f408e0cc7c3ba5d1cb255d44b16488b154730608712df802f548616ac2c10&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU1yqlh03udCRHq7IQzMAkZDPTIHPJDm1Ticz2QicgibbKWeHWkFs7ic9lXfzHoDdg3iaaNsVXOmZReayRSd0B4yxE6Ont71X2nMTicss/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近这个叫 Hypit 的开源项目挺火。它能把你的 Codex、Claude Code 变成视频制作工具。你给它一条参考视频，它可以照着原片的结构重新组织画面、台词、字幕和动效，再换上新的人物、产品、</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537296&amp;idx=1&amp;sn=ede9fbcd7b585e64367911f0b637d86d&amp;chksm=f8dc8e6eb114930ff462a869d901c321de8fd2197f8b6e66bf0e019c18902b0473a2275daf0c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 23 Sep 2026 10:57:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[用了一整天 Step 5 Preview， 我觉得它杀回 AI 模型第一梯队了。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2QYylKUKKvOvBNiacko8BPEUYibXqQAw2UI74hYBk5BlEicLtk7drF0qiayF2UqD8kS3upjVria78Avg6WTzyyju95uib8tl2mjzDG4/640?wxtype=jpeg&amp;wxfrom=0"/><p>阶跃星辰发布了新一代旗舰模型： Step 5 Preview。向前一步，智能效率的新一代帕累托前沿。这一代模型能力确实很强，模型代号直接从 Step 3.7 跳到 Step 5 Preview 了。下</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537278&amp;idx=1&amp;sn=83bf2b85e97b614d9b4885567f1aef46&amp;chksm=f8e5f047ea1a09a8b3f6ed5c8761a38160ae76d245d8d10ea2cd74752218441b1b5f690c6321&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 21 Sep 2026 12:24:47 +0800</pubDate>
     </item>
   </channel>
 </rss>
