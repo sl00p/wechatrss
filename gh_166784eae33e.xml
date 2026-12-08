@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AI密码分析触发迁移警报：Anthropic、OpenAI确认发现密码学弱点]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOqibT3MzziaE3IyiaibYhLQu5eoOIo4xcIPuamwKTmfqkUPib39TXE16cUfIOoDXpMjDWvoBjLhwBsKgZcO7ibICham98eibkRbB8iagGFU/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · 后量子密码迁移AI 密码分析触发迁移警报：Anthropic、OpenAI 确认发现密码学弱点两家公司的研究人员在测试未发布模型时，分别发现部分在用密码系统的底层数学弱点。NSA 要求国</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521703&amp;idx=1&amp;sn=a26527005410cfd62bd2302800ab78ec&amp;chksm=ebb74f9b3513918c92411f3efde24f02840a425e456da57b2ad22521deb7c4b73ce1021b2933&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 14:24:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[80分钟六次变招：复盘HashiCorp CI入侵与发布凭据泄露风险]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOqibqV2Keic2BiaXVOq9ED80GSDxibmEOJFgnloaFZxZU0KvrLVrktFLjr6329IhiccMyxcFCG7hxmMYQKJYdtJ9OyqC4b7bwdHwC2YU/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · CI/CD 供应链安全80 分钟六次变招：复盘 HashiCorp CI 入侵与发布凭据泄露风险两个自动化账号、12 个 GitHub 仓库、约 80 分钟内六次调整窃密路径——从恶意分</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521693&amp;idx=1&amp;sn=8d59f867e56378d900910bff6d8ad6a2&amp;chksm=eb2f45f55c8c9a9e7aa5143d3612f69222fccb546816d3105f9bc732f798fcdc05c5cb7530cc&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9lYXM9oQeTwiaBdF0MZfRflIZ7Riaq5YtP84av5IZicHzjsq9SFKyeXiaecr15o4ombFicUg7qicQJLRWysUGlvHSlVPSK8f05tEr0U/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · 钓鱼即服务（PhaaS）· 身份攻击钓鱼不用假网站了？拆解 EvilTokens把"盗号"做成订阅制的设备码钓鱼平台受害者访问的是微软官网，完成的是真实的多因素认证，账号却照样沦陷——2</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520699&amp;idx=1&amp;sn=b4a8db679a8cbb6193e926d72fbe3c4a&amp;chksm=ebdd99b675c4ea02ab1f61f139130d33a8613859941df6b2f394473ff3f62d25f0c6823dab94&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 23 Sep 2026 15:50:59 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[npm 供应链攻防进入"运行时时代"：200 万周下载的恶意包如何绕开 npm v12 防线]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqibiccQLmIOuBOphrXaI1FGCzETDXXicFmuBRf6EBf6pQ914jV55ic1n6vrJJdZ2NaxOLqLgBSMNhHiczibx7kNSxyiaANp0dKMibK4WJQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>事件预警通报 · 供应链安全 · 恶意软件分析npm 供应链攻防进入"运行时时代"200 万周下载的恶意包如何绕开 npm v12 防线Checkmarx Zero 披露活跃中的 npm 供应链攻击：</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520685&amp;idx=1&amp;sn=49425e3c022de8f0bd17158478041f28&amp;chksm=eb49de3431cd25468fae11c5f397f13ebef6322a25e634193dfe87c7e058140df60131db8b72&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 22 Sep 2026 17:15:35 +0800</pubDate>
     </item>
   </channel>
 </rss>

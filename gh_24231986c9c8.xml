@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[酷开科技 × AgentKit：2 亿终端背后的 Agent 观测评测一体化实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fee3fwXW9GYw96xaPvRuMWFhPDWjYhS0sgXmBQ3OicOWCWfR8PGIuUgGgV8IJTmu4icIDnI9JRXSoJNic0ib2EyUP2gJKW95GwdV2U4/640?wxtype=jpeg&amp;wxfrom=0"/><p>从找一部电影，到查询出行信息、控制家中设备，电视上的一句语音指令，正连接起越来越多的家庭服务。对累计覆盖超过 2 亿智能终端、终端日活约 2500 万的酷开科技而言，每天数千万次语音请求带来的挑战是：</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525329&amp;idx=1&amp;sn=0ee7b26f929f79d5530400cea24628d4&amp;chksm=e8fb46bf2a4f178c1daebc76a24977332c3a905e98cdf51696ac29ca6cdc5d8259235eec5e4c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 21:49:20 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[EUCC认证背后：字节跳动服务器的安全建设之路]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Feco6Jrjc1ric0svkerGcYk0pCkFnIQadYxWdahB1JwF4VybqnuOaL62sLyWX8wk6pTiazuciaVtS2z425IhIiaHAsodOiaNqB9n5iblw/640?wxtype=jpeg&amp;wxfrom=0"/><p>近期，字节服务器管理系统（ByteDance Server Management System）获得欧盟网络安全认证（EUCC），认证等级为 Substantial，评估保证级为 EAL2 增强 AL</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525329&amp;idx=2&amp;sn=9e7fdf32ad2c26d93c758b7173927caa&amp;chksm=e8f1393da7530850c3db1968eca8d8fa3bf241fdb87539664830d7f8365c1b6676baefa1e3a4&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 21:49:20 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从 Interoperable Context 看 AI Agent 演进：跨工具上下文底座该如何落地？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FedJeFEPjfuEqHlokxZO0Do1hGuGicAqwzsRul43evcGWqGcmCibyNGwwYgNe8WehxSDlhc7QibQiaSybpfnYJ5J1IXJUMgZHpG1xIw/640?wxtype=jpeg&amp;wxfrom=0"/><p>12 月 7 日，OpenAI、微软、英伟达和 Notion 四家公司联合发布了一封公开信——Interoperable Context（可互操作的上下文）（https://interoperable</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525158&amp;idx=1&amp;sn=34fbd4652701d4389eac7587c9457c47&amp;chksm=e88bb0d71750e99cfd74019754d04cd1309420cbb81bfb23009c636a3153b7e6c5fe5b86554d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fee7xkcoPUFasGqEqe82d5LiaoAmGlvW5ITJicBFiakhjDeOosxDGHOM3pic8yNYcbZJqjEfFdy9fOdjiaMl4pDJGu5icKwtfKY2KvVeM/640?wxtype=jpeg&amp;wxfrom=0"/><p>从“存得下”到“看得清”对象存储 TOS 正在承载日志归档、音视频素材、备份文件、数据湖和 AI 数据集等越来越多的核心数据。随着存储桶（Bucket）数量、对象规模和目录层级持续增长，团队面对的问题</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521877&amp;idx=1&amp;sn=0a0633b5daac6e93db59009212cb3e93&amp;chksm=e8df37e4b3b2963c7c005a9ba6aa614058eb1b1300dcf9a18d36e7c27096e0aa341fabc3b87d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 31 Aug 2026 19:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[ADrive 跨产品协作实践：文件通了，Agent 就通了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FeeasVU27bEqy4s2zHSic4XVpxDQW76Yk5UDDvtmfmrwwsd9Aqpk7HC1hZeSZzhX8zQ40VnAPf2xB7xDnRXTG7ib6iaJnl91ZicQVgA/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文基于 ve-adrive-cli v1.0.2。文中的品牌、项目和文件名均为演示示例。Agent 已经进入内容策划、素材制作和发布检查的工作流程，但文件仍主要靠人工搬运：资料散落在本地目录、聊天附</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521712&amp;idx=1&amp;sn=584ee46d8b9021b56004a8a7e318e2d0&amp;chksm=e8fe12061bfc53edfbee024ad2563c1482681f1044a4f0147a8b3b61a426567c4977767138c4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 27 Aug 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[字节实践 | Agent 提示词注入攻击：一场需要长期应对的安全挑战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FedengPjwEBwT1jT43icVFYwSHsD7G8q6azlX3KWrK8CFOSlSx2WZuLWNZ9CbfaT5X2Z10sh509FAsNgjPPCzrkPPzqHw4ibR15sc/640?wxtype=jpeg&amp;wxfrom=0"/><p>基于字节内部 AI 安全治理最佳实践，火山引擎近日发布《智能体安全能力图谱》，系统梳理了智能体安全建设的 10 大能力维度，60 项核心技术要素。本篇为技术实践篇，分享针对 Agent 提示词注入攻击</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247521453&amp;idx=1&amp;sn=a43b95ca00458d532f29d70e80f0d118&amp;chksm=e8d80e2f0d78a250bab52986e0bbe3629a320a03461c4b196aacd9026a3a77fb9241814ff9be&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 26 Aug 2026 19:14:12 +0800</pubDate>
     </item>
   </channel>
 </rss>

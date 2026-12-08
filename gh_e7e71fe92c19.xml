@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[外挂进化之后，游戏安全如何夺回攻防主动权？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K23B27y3UxAxewkxrQ1Qia7lUUfKst7icja1MVNR7HzqqfmT68y46zrGSoFJvPvib0otxPZbVQvBP7bUmDjgpuzAbsFVasZMImZBA/640?wxtype=jpeg&amp;wxfrom=0"/><p>每分钟540KB的数据上报量，降到了约650B；原本需要1～2天完成的双端可见性核查，缩短至约30分钟。游戏安全攻防的变化，正在体现在技术防护、风险检测、日常运营和行业协作等多个层面。上述数据来自手游</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625193&amp;idx=1&amp;sn=3644cde4f3d708355bd3cac1e69a89aa&amp;chksm=b00c59c6390e4e2568bb14dae693f7ba2422fab66f605ac330878cda45724316f4e1f3646033&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[银狐木马深度剖析：动调追踪 C2 通信链，拆解杀软对抗的“四种命”]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2obPIH7mJcKDa2BjAUqjIpiasQrd6HbnPt91mynOxIIZxs9vE9CAeEoZzgdsWN9icMRcN9TleLORHKiccbajrIVehUH9sac9oIjk/640?wxtype=jpeg&amp;wxfrom=0"/><p>动调重新加载了一下这个程序，x64dbg的基址变了（不影响），所以我们在继续往下执行，F8进入jmp。这个时候需要对照着payload_C2_v2.bin这个文件看汇编，用ida打开。函数D47D是U</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625193&amp;idx=2&amp;sn=93c422cd0cd703e94faf4d97403a1c4e&amp;chksm=b05f1d5e53d12e67f3368a9df46dc5f80f29f404cb6374097b7793ec0a15ba1450314e033699&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Linux 两周披露2300余条CVE，近9年前的TCP漏洞仍可被利用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1PlIXUaXYT22Dj4WxRy7lFvHtwjcDYiaxAq1ibnUowJrTflxd7G921vU8afsgARXJlFfaoXo0g6rqoHz77Ng9oDwQAaV4BKW2H8/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，Linux 内核披露了一项存在近9年的安全漏洞。该漏洞允许本地低权限用户劫持其他用户正在监听的 TCP 端口，使原本发送给合法服务的新连接被攻击者接管。该漏洞编号为 CVE-2026-14353</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625193&amp;idx=3&amp;sn=b83b24518bbcba8c34a92601e3b41101&amp;chksm=b00c10c45b16ceea207e2ee0571ea7b9ad948d2af335e915694e0db702b46afadca03a44311e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[WinAFL 实战：从 0 到 crash]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0SKaQibVSypbLhVTZkZDQl7OiagW7ibd091gRcQEoWsUsMVcmGjLlBy79y4VQadNR3Jn7sXKhq2vMUFfiaf8M1bdprdm1pthl0SCQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文记录一次完整的 WinAFL 模糊测试流程：从源码编译 WinAFL，到用 IDA 选取目标函数、计算偏移，再到正式 fuzz，最后用 WinDbg 分析两个不同类型的 crash。整个过程在 W</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625175&amp;idx=1&amp;sn=e554880c1e748513f827a79ba399c425&amp;chksm=b0dcf9c05b0c259b6808d20212c42070a6eb668df523f378d7be1e638a9a8997a3ee172429ce&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3hyMvUPuKePueDsibNogibmNFSbfVMSeRk3adsPPfibAeLzwAkuqCsoZlFvFFb5zJickRLcmtickynTt8DO3JbQyZYA0XH1C2pOf58/640?wxtype=jpeg&amp;wxfrom=0"/><p>目标很明确：拿到某小程序的请求构造规则，脱离微信环境，用纯协议完成「登录 + 搜索航班」。手头有一份 wmpf-trace 抓出来的 trace 日志（traceOut/run-...），里面有完整的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624328&amp;idx=1&amp;sn=260982b214ea0b826f953f93a6fa8727&amp;chksm=b0c7f49cd7dddc6ea4e695d38bdd10420215c66ad19c13b395ddba4f874e31d8bd5e8de2f6be&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 18 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[OpenJDK曝出Java4Shell高危漏洞：特定条件下可实现未授权远程代码执行]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1SkbWsDsW2kUM9VCaz5AiaUILmUJDtciaLOdRiazCzx5G3MlsNaNciaK5tWFZDtzzRIFKXiaicN2JTEW1tvRkicCiaKyicEJeTDHGfuiabU/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，OpenJDK被披露存在一处高危漏洞，编号为CVE-2026-114938，研究人员将其命名为Java4Shell。该漏洞存在于HotSpot虚拟机的Base64解码器中，攻击者在满足特定条件时</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624328&amp;idx=2&amp;sn=1563433e45143fefb5f8b120f464e601&amp;chksm=b0087d3dfb0200e80ef1712ffbf2ec136b321aecf4ee0336a8ec91f5cd1cd4ffdad2f4dba4da&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[天才程序员上线：AI 逆向与安全开发全栈实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/zxuXxbLaCLBf3ibKCiaxxviaBIu7szBz8NM84x3HxsDvU2p3Ypod0QQVlLHoun1236TYZ0lMzDEm35ePyzCwftQhKzxOZzfziaibSEISzJssX2Bc/640?wxtype=jpeg&amp;wxfrom=0"/><p>“天才程序员”上线：AI 逆向与安全开发全栈实战—— 告别体力劳动，实现安全工程生产力的质变提升逆向工程正在进入一个新的阶段。过去，逆向工程师的核心竞争力更多来自于工具熟练度、经验积累和长时间的手工</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624328&amp;idx=3&amp;sn=549e0aa788c2ffb8d3ceed7b9489c801&amp;chksm=b0e90c70ed366cea145f19cbf1dafd273d901884f83c9c43c827915036fe54120e54f63f7df2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[勒索病毒样本分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2oibnxn06HqnuMfz4n4ua8LkITamoKqpBBTCqABpwGsyyaxsUiaTvfTaLtiaDtEeJWSUtbpQFrgbS1DQ4geUDRukUoEypcUKV2W0/640?wxtype=jpeg&amp;wxfrom=0"/><p>真实病毒样本，结合沙箱、Process Monitor 和 x32dbg，重点分析了副本释放、持久化、文件感染及勒索窗口相关行为，并定位了宿主文件的核心解密循环，当前报告侧重行为链和关键代码验证，尚未</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624317&amp;idx=1&amp;sn=5c5a4a7d1ef0a413fe971d096d0b459f&amp;chksm=b0ffc73ccc0ee1e6af816b072bc9ed4154cf467c95d17d9b5d33888f6861fd1428d845e0e0ad&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 17 Nov 2026 18:03:21 +0800</pubDate>
     </item>
   </channel>
 </rss>

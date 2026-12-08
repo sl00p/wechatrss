@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[2026 OpenCloudOS 生态大会召开，面向 AI 时代重构操作系统能力]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/rrQxZjzcwoHTxSdg5GOCm9hjW46NMyp1h3CeDlXS8RaUvicM0BWZIG9Gzs85Cbicc8sYCtJnv0vfwkfyu6W0MicfHfWT7RCbtsUHbIib3KLAYlk/640?wxtype=jpeg&amp;wxfrom=0"/><p>截至2026年，OpenCloudOS装机量已突破2000万，上下游合作伙伴超过1500家，累计完成9.8万款软硬件兼容性认证。经过多年的技术创新与生态共建，OpenCloudOS已在政企、泛金融及海</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkyNTI1MjA3NQ==&amp;mid=2247499261&amp;idx=1&amp;sn=dfc3b00f37a6385a80a3b76fee3df944&amp;chksm=c0f77de5d24214d614e5481c2758eebb12735a2d0dcefbf3cbe0985ffd2cae4b5b924ca2448d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 09 Dec 2026 20:04:25 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[CubeSandbox v0.8.0 发布：跨机流动再进化，调度可定制，运行可观测]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/rrQxZjzcwoEMLzJ5egicM6FThIq8Qib2NGDJSxd6qh4Uzo8k7vHa5Ozc0eMaUrZs4jfhDnszLGYmbGUfiaYju0K5RDw3Q6Iu7JsYsmkqlR5FdQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>在 v0.7.0 中，我们让沙箱跨机流动：基于 S3vol 后端，沙箱可以在 A 节点暂停、B 节点恢复；组件多版本共存让升级不再打断存量资产。但当集群规模继续扩大、真正逼近生产时，更深层的问题会浮出</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkyNTI1MjA3NQ==&amp;mid=2247499250&amp;idx=1&amp;sn=098aa5db419042ed1ddb64ee1cccf13c&amp;chksm=c07117b0b9da409835c4e65eb2b5a8c79e8dda434ad0a84f0314f782deef81e9ceab0bd7d878&amp;scene=0&amp;xtrack=1#rd</link>
