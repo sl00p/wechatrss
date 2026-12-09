@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[微软NemesIIS高危漏洞补丁发布数小时，即遭大规模利用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3vrlHLJyUor1LL85KtLJUhFVs1m4wVcNxV1mTmRJTKQEoC5SIibuPSgEY4v1BbzpMOgMHdZKloc72oOqgVGnht0fAzMUrxpiaJQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>微软IIS Web服务器平台存在一处已修复的逻辑漏洞，目前攻击者已利用该漏洞窃取凭证，部署webshell、挖矿程序与提权工具。Part01NemesIIS利用门槛极低补丁发布数小时即遭大规模利用微软</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=1&amp;sn=6c3e68bbfaa0c983beca2c7fe589cdff&amp;chksm=bc97c750c9ae06c57f8aa8b300737082d0311b7ad9f3dd3d00909f3ab67c487826c81046e4e4&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Kubernetes披露两个高危漏洞，可执行代码并窃取集群Secrets]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0oVR0Iib5E3IZwNgKagYibKtCF2pDKX5fvtnG8MOuL3ia1VHvz0F9SoMVsXVvBm3ubWp7ewM2toictNKh3tBsLiaRVH9n6XUyXP218/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年12月8日，Kubernetes披露两个高危漏洞。已认证攻击者可利用漏洞在kube-apiserver内执行代码，或窃取服务账号令牌，获得全集群Secrets的访问权限。两个漏洞分别影响不同</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=2&amp;sn=1f89369cbb813e07fef2b96bd296e1f7&amp;chksm=bc2e88e4dd51e8d26d9362536c843b8dad6fca42ca72136ddfbbe7bdab57e6f56db649153725&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[黑客囤积数百GitHub账号数月，集中散播Mops Stealer窃密程序]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1uzZjlQv0AGmSjSLW0gnZibPj3srTmEQaK2wQia7Dd1qBhiaAhA0icJBTeuPhfYMEp117FnncSUd9f1drWe0TibHJ12StR83WS6U3k/640?wxtype=jpeg&amp;wxfrom=0"/><p>软件供应链安全企业Socket发布报告称，攻击者利用休眠数月的GitHub账号，通过虚假游戏作弊器、破解软件传播近期出现的窃密程序Mops Stealer。本次分析作者、Socket研究员Brian</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=3&amp;sn=f87725d4040a776c15d7d0aa963a8a9f&amp;chksm=bc167db66a17fdddf16fd7b3acf6482733b7fd80734afe6a1693d4112bfc77443b4a4dd6befe&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[联想USB-C扩展坞可被篡改伪装为隐藏键盘，攻击多台接入笔记本]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1rgzUhPwvnRxEOhzpphJawuSWDr9TwCkKNibzib1GcGE8f2yvvZoicIRse9VCIX5tJ2aXyibrhplcQaR533DddkNKXXagjLvbVibRs/640?wxtype=jpeg&amp;wxfrom=0"/><p>联想USB-C扩展坞存在安全缺陷，可被攻击者伪装成隐藏键盘设备。无需外接实体键盘，就能向接连接入的多台笔记本发送按键指令。InfoGuard Labs研究员Marc Bollhalder在联想Thin</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=4&amp;sn=cea9e7c103caa427f73508b5a7e0f72e&amp;chksm=bc07cbb23580a7f876b06e0c44afd02acecf55be7e47d502a71a443379f6ad0db7d320e958a6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[汇丰银行暂停所有非紧急技术开发，全力应对AI网络攻击风险]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0g5ldwM7aO5xLQaGfhAZibeyXZ8SQ75HjMcntPKVCSbm50MTRcuBY9OutrOCklic260Hcib6ydTgD02XMFeFibnmnjibPmkvqtjQPw/640?wxtype=jpeg&amp;wxfrom=0"/><p>汇丰技术部门负责人已要求全行IT团队暂停所有非强制技术变更，将工作重心转向客户安全防护。当前，AI驱动的网络攻击正持续在金融领域引发恐慌。每年圣诞节前后暂停技术变更属于行业常规，但这可能是银行业可能迎</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352754&amp;idx=1&amp;sn=85ad49b07a59acccedb8277f41e01c67&amp;chksm=bcb83dfb7cb6246fb2ab1c67bdda9bc773bce8f1a4212c8facf96c2c96bd05710777e64b570c&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX3uclLcgeJAxwEsbK2cYo9FcwWSrN0s0HBkBlLP8AliajwF8erymew6AqvQoLibMRIl6JfKSgrwBPibicw7yBelcJAsITlEjlgynV8/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01GeoServer两漏洞遭在野利用据安全厂商watchTowr监测，威胁行为者正在积极利用GeoServer中两个近期刚发布补丁的安全漏洞。涉及的漏洞编号为CVE-2026-120705和</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351857&amp;idx=2&amp;sn=26764d7de11a9d5e2d88001006447a4a&amp;chksm=bc25116428b0ce5060157d7401bafac9c9e94919f262c022d2df8d45917c13e606ccdf5df27b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 27 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI网络攻击末日预警不断，实际威胁仍来自传统渠道]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3PlczVDO6HQicbgmiaiccZkJAo2uNG4sQyMZXhzyaFrUlGMiarbJS28z30C7QtJOcSQib4EWCFtBicgHIsyIYKnQyE2Rt9QvlF5ziaV4/640?wxtype=jpeg&amp;wxfrom=0"/><p>关于AI驱动网络攻击的末日级警告或许从未停歇，但目前最大的网络威胁仍然来自公众熟悉的传统攻击渠道。Anthropic发布Mythos AI模型时，官方宣称该模型的网络攻防能力极强，因此仅向少数机构开放</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351857&amp;idx=3&amp;sn=f6e03a5a48a1fde59ae1166fa4ce1edf&amp;chksm=bcd9a5660f1bc35ea624746f76ffd95320c9517e3a9dd0f84b794d2d96bfbc704b5895666893&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 27 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[微软商店恶意应用关联Vinci RAT，黑客可远程控制Windows PC]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1ibNShUM406ZDLnQBu23XLQj1lrKZSJarlvicB1Fj53XmblSHNvDTr6KXw9DNULxQKYev4rvrbZy2aI7n4Bt0Fg1H6mKZOT8aSg/640?wxtype=jpeg&amp;wxfrom=0"/><p>一名Windows用户搜索截图工具时被重定向到虚假下载站点，获取了一份带有微软签名的安装程序。该安装程序并未安装官方截图工具，反而引导用户安装微软商店中一款名为Setup Assistant的应用。这</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351857&amp;idx=4&amp;sn=d1ff0214d28cde530ec22300eb70dcd1&amp;chksm=bc8b699e250616bb49558d453291c81f189d6f1e5b77738418ee525a5c0b3f8e01a6b9d46a58&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 27 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[超4000台运行黑客Agent的服务器暴露公网，正主动发起攻击]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1D3qewAchppC2gSxj4IDjMbY57Tc1TwfbCSiaMBVcMgsPq3B6Ukj2COjFiaYE1E37mcibxXWiay1Pic4ibTviaDOqfrbT9l7Ow8uyPCI/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01全网暴露AI攻击框架超4000个2026年11月23日，Shadowserver基金会发现公网上暴露的AI攻击框架实例约有4200个，而前一天这一数字还不到3700个。该机构11月25日发</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351809&amp;idx=1&amp;sn=1ecb0b0d948bb94c5bb7210853b9e2fa&amp;chksm=bc7cc1b284bba04e80dd0a617860f52d943bc3cd237e7df69f0ad412411ce57a9b54cefb1e5b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 18:01:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[1Password客户记录遭窃，员工GitHub账号成黑客突破口]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1DibUakVM4DiconbIicYRusyTNOdBgqkiaa3Y5vxQIhsfo1UsTYmnBUZq3uAj4xyeTpQrNWicISZXSG4FNyCsNyAIQlib0N6mwicyIPQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01员工GitHub账号失陷身份安全厂商1Password近日披露一起安全事件，攻击者通过一名员工的企业GitHub账号，复制了部分客户的账户记录。公司于11月19日发现该事件，当时监测到账号</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351809&amp;idx=2&amp;sn=7d19257f744ef9c21e888c266ac5b9dd&amp;chksm=bcf4898be199eff14c5797df10bbbb5c5b8638aa4a283ef48da59fb4e8322187af063f858c37&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 18:01:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

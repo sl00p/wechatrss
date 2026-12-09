@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[mini-agent系列，终章完结！（长文，收藏）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXdXPSCQn2k0DI3t39Fhn5VehHpxX5I405ib2ImzVcFWK35bxkaHPvtT6h8uD6du3Gu1gibBgLIDU6bWPOuOOzLXtR25fndLqanib0/640?wxtype=jpeg&amp;wxfrom=0"/><p>mini-agent系列，四次内容，至此全部完结，前三次链接如下：mini-agent原理与实践（1）mini-agent原理与实践（2）mini-agent原理与实践（3）今天，咱们来对mini-a</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982316&amp;idx=1&amp;sn=b095f9422b3059972402e2105c3715b8&amp;chksm=bc22729ad6992081029eda228cab98938f66e0c46fe3f52cfc724ed8c5a69e1db70b7064bbf3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 12:11:21 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[月薪35-50k*16薪，中国又一行业新兴岗位在崛起！这将是程序员未来5年最好的就业方向！]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXc7EiaKCU3ibUZzgicN5BdkbebZtsesCF1ZAYCbT3OCjLYFtQbU5pYHSkk89XpicibvmuiaWJueN2uDxPYVFkNb1qplhibNvRJvP5HuuA/640?wxtype=jpeg&amp;wxfrom=0"/><p>不知不觉时间已来到26年的末尾，每年这个时候，大小厂都会放出大量hc，大厂补录+人才扩招提前批同步开闸，算是应届生最后一波集中上岸机会，而且也是我们很多在职朋友最好的跳槽、就业时机。最近整理了一下大厂</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982272&amp;idx=1&amp;sn=b7efa8aa350244d54d5859c6013b6b11&amp;chksm=bce54f3eef15ba0e8f4a2dff00ab94f9047518e79c22a76e2a0e0fb40b35d4c6d5009bd0f5dc&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<p>身边的朋友，无数的同事，对我印象最深的评价，大部分都是：我观察到哈，沈剑这个童鞋，似乎有超强的执行力！而我，通常也没有否认。 关于执行力这个话题，我们不妨花几分钟想一想： 人生维度：我们的人生里，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981725&amp;idx=1&amp;sn=1de2b9c22766e26f33d80aa0762191a8&amp;chksm=bcec0e8585d4aee70c3698dc22b3c375ac5b5875b1499854ad4e159427e9c30e5c93a58c95af&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 10 Oct 2026 08:16:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[十一假期，我在星球开了一个新的直播系列：《一起玩AI》，昨天是第一讲：《30分钟写好skill》，这个系列，分享我自己玩AI，学AI的收获。 直播开场，我回答大家提的三个问题。 第一个问题，需不需要写skill？ 我的答案是：需要。 skill这东西，本质上是把我们的经验、方法、流程，沉淀成AI能理解、能复用的资产。写skill，是我跟AI之间建立共同语言的过程，是我个人能力的外置化，是我从"用AI干活"到"让AI替我干活"的关键一步。 第二个问题，需不需要学写skill？ 我的答案是：也需要。 核心不是我要亲手写，而是我要对AI写出来的skill具备判断力。AI写出来的skill，它真的解决我的问题吗？真的符合我的标准吗？有没有遗漏我业务里最特殊的那条路径？这些问题，AI不会告诉我，只能我自己判断。AI时代，岗位的核心价值，就是审美、判断、兜底的能力。 第三个问题，需不需要手搓skill？ 我的答案是：不一定。 手搓，一行一行亲自写，确实不是必须的。但"不用手搓"不等于"不需要懂"。我们至少要看懂它写了什么，知道哪里不对，知道怎么测试和迭代。一个好的架构师，也不一定每行代码都自己写，但他一定能review代码，能判断好坏。这，是同一件事。 所以，我们用AI，但我们自己要成为那个定义标准和判断质量的人。这，也是这个系列的缘起。 两个小时的直播，干货总结如下： skill不是提示词，而是文件夹。整个文件系统本身就是上下文工程，信息分三层按需加载，写得"全"，不如放得"对"。 description是触发器，不是摘要。它是写给模型看的匹配规则，公式只有三个：具体能力清单+触发场景+用户关键词。 正文是路由器，不是仓库。官方推荐的骨架五段：一句话定位、分步流程、边界与禁忌、Gotchas、快速参考表。其中Gotchas信息密度最高：agent的默认行为已经覆盖了常识，skill的价值在于"不写就会错"的点。 Gotchas是跑出来的，不是想出来的。skill从"能跑"到"好用"的分水岭，是拿真实材料去跑，收集翻车现场，反复迭代。 直播绝大部分内容，都来自权威官网，我不确定的翻译，都带了英文原文。受1000字限制，更多细节，图文、直播回放和PPT都分享在星球里了。 这个系列，我会继续把官方材料里高价值的内容，翻译成中文的、可落地的实践。欢迎星球同学参与。 AI时代，咱们一起进步。下一期，大伙想了解什么？]]></title>
-      <description><![CDATA[<p>十一假期，我在星球开了一个新的直播系列：《一起玩AI》，昨天是第一讲：《30分钟写好skill》，这个系列，分享我自己玩AI，学AI的收获。 直播开场，我回答大家提的三个问题。 第一个问题，需不需</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981723&amp;idx=1&amp;sn=d9b4c001b8651e3d26b9087323461e59&amp;chksm=bc985af02544ba4437187f2508e09656d5ec102ae9e94ea2fbaf54ce62d6c1a136552faaba65&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 09 Oct 2026 12:14:47 +0800</pubDate>
     </item>
   </channel>
 </rss>

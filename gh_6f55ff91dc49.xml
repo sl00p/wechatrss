@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[这个开源模型登上热榜 No.1，我用 16GB 的 Mac 跑起来了。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU0wBnHIuB5BUQO6YUkHt27BCd7W5heAXwpD9Vm3KXwiaHuBHMVLI7x3jiaG9POCNzqJsnicicCg6Fx1n7XndPsDbYy2rKQMZhE8iar8/640?wxtype=jpeg&amp;wxfrom=0"/><p>先看这两个效果。都是我在 Mac 上本地部署 Qwen4-35B-A3B 后生成的。这个是粒子宇宙，有吸引粒子、触发脉冲的效果。下面这个是液态光场，也很炫酷，有丝绸、熔岩和极光三种场景。最近逛 Hug</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539083&amp;idx=1&amp;sn=0c01fe87b3c4b33fde77dc727cbff30b&amp;chksm=f84dc06e1f55804fdf6f4245b36f282c9ef636b28e85e0f506b90d1e71f32af9b56b1bf4e040&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 11:04:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[豆包工作这个功能有点东西，读财报、研究公司就靠她了。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU3v67IVvRBJx8sSA7Ay1pZbxOMQsrNZsfuZtzV9tUB0iaW838DfwGQuX44RUrNUf1vML072Ic0dNj406Wu0fGgqH0a45xWOvKKE/640?wxtype=jpeg&amp;wxfrom=0"/><p>国产 Agent ，尤其是豆包工作近期还是很多更新的。今天登上去一看，有一个工作台的功能。第一个叫金融投研的工作台用了一下，雀食不错。你可以理解为一个帮你查公司行业资料、看投资数据、做分析的 AI 研</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539082&amp;idx=1&amp;sn=363ad7e17073b152a171011cfaa5ec21&amp;chksm=f862b452bc5e7f92f271f8ae67d7e1fec28e1f98cb74d2170ed834fbfd301e9ecca8410d804e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2vBfX3miaNiahFtxuiazYxA76Dia2Qf0Zs9q6SxG3StqesaOTx2Iotsg7WTDHSbV1LYw5ECQn1KCg5QTmk744z4MshdIbGSOia44VY/640?wxtype=jpeg&amp;wxfrom=0"/><p>Jev 模型国外火完国内火，最近到处都在聊它。这是 TypeSafe AI 推出的一个决策模型。这个模型不能聊天、不会写文章、不会写代码，只下判断。你给它一段文本和几个问题，它几十毫秒就能返回结构化的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537349&amp;idx=1&amp;sn=bfedd504e5736caa5c5e3ce449cc15b7&amp;chksm=f8f1d440fb27861bfdbb71e2bceccfea7e052f1fa9d1b004c8e46bb4df8322af571c07cf98ff&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 26 Sep 2026 11:18:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[让 AI 帮你操作手机，这个 GitHub 开源项目支持安卓和 iPhone。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU1Q6etyYJt7zx5mF1mmEGiaibziavvh2bicszOFFC68mvDsJiaP8TqzeUjwLBgbaBshVkXSOf8m6no9L7ibItCicWicL8VVuN0CmaR4fWw/640?wxtype=jpeg&amp;wxfrom=0"/><p>Mobile MCP 是一个让 Agent 操作手机的开源项目。现在在 GitHub 上有接近 7K 的 Star。接好设备后，AI 可以读取屏幕上的内容，点击按钮，滑动页面，也可以往输入框里填写文字</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537318&amp;idx=1&amp;sn=c968c54a4558a9a05087a3892296f698&amp;chksm=f83dd0f2fcfa64b5cdb69e0f47f382ed0b632f33cbaa522c590eb394ce47217b760d29377745&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 25 Sep 2026 11:31:29 +0800</pubDate>
     </item>
   </channel>
 </rss>

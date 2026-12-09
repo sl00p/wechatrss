@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[可规模化的 Verifier 是 RSI 的核心：通过实战讲述如何使用形式化验证与 Critic Model 驾驭 Agent Swarm（纯干货）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz55zJeXCx68cfAlibVB7GZqWT6O9XliarqSHYaibo1Iq732XGjGscSLqKSprWgzbW103kc74icjjMiaLajsCaibJ2jBXufrRG4ELbt70/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 88 篇文章（ 本文阅读时间：约 35 分钟 ）过去三个月里，与大语言模型（LLM）相关的技术演进速度极快，当真有“天上一天，地上一年”的感觉。在这段时间里，作者将早期关于系统自迭</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513085&amp;idx=1&amp;sn=acd5d6c73c3f82b7c5191a9ab3b4fe75&amp;chksm=ce859eee5b597100751dbea461af91d1e272922c5f4b326fc1c1e1ee9dbd3036ec238b88e286&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:01:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[阿里发布新一代视频生成大模型 HappyWan]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz4aia4gXF75Td3SUDPJ5KSPePzorjS2b85icH7OYJ8HnFvzfjiafL6FqMXGlTIhMMD9lWjxIaG0lPWj6pJCbZOVCkMnb4OvkXzVRo/640?wxtype=jpeg&amp;wxfrom=0"/><p>今天，阿里巴巴新一代视频生成大模型HappyWan正式发布。HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级： 单次直出45秒视频，为全球最长； 支持70组全模态参</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513020&amp;idx=1&amp;sn=8da448fe8c5b13c2a6082ab76319b7f9&amp;chksm=ce5096b0445f411ff0d0420d81dd44ee90595f1cbe1aa00126a0548547953c364ec8b54eda1b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz4ib47TRPdbz9yRdqsg9WoHJPNQFXDgUlJGpFWKRassfjFDX8Z8yzj4F8kGXOXQb7k6XlNzUGycdGZtLSfo0wqLgXlRc11Iiciavc/640?wxtype=jpeg&amp;wxfrom=0"/><p>今天，我们正式开源Qwen3.8系列模型，所有开发者、科研机构和企业均可自由下载、部署和使用。全新开源的Qwen3.8-27B，是原生多模态稠密（Dense）模型，仅270亿参数规模，整体水平便超越了</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511110&amp;idx=1&amp;sn=6c53830215ef70752c8abdb8982b297d&amp;chksm=ce801b25ddf16f948cd023b1e23a5d6a9bc4096d9a622771f5b18cf5733ac0b94028112eba48&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 14 Aug 2026 23:38:55 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Agent 越改越乱之后，我用评测和轨迹把它拉回来了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz70cLBJicmbaKxNbuVYMob1UF7NN4apJuAogT7DM0gicgFdN15fBcMgbxNxJ6RnJySAicjHC7RGRAB1yVM7po8WUa92q5rymU9iaPI/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 51 篇文章（ 本文阅读时间：约 25 分钟 ）01解决什么问题现在很多人都在用 AI agent 干活：写一份 skill（也就是 SKILL.md 这份「工作手册」）告诉它一类</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511106&amp;idx=1&amp;sn=e3e481953f140ab1a9afb73f7c40221f&amp;chksm=ce946017fe0dc719714c38a77c26b9882556f1f25be80a3be8ecd56f91cbb48b8f5864f42bd2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 13 Aug 2026 19:20:42 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[应对Agent自主攻击， 云上AI原生全流量检测与响应实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/iczOE5KEJun6mbibJUpwSazoN6JEX406t8icuVbqZyVuIb0pAOP1ibs2Aoh9ic6wM0aKHFHafYE3XnRWRP8mJTHSmmribsCh9nRpasQMuJRCH5qSk/640?wxtype=jpeg&amp;wxfrom=0"/><p>Agent攻击来势汹汹，对于一些仅部署了传统安全措施的企业常常手足无措。当攻击的决策主体从「人」变成了「Agent+模型」，也带来了整个攻防局面的变化。网络流量是这类攻击绕不开的现场。下面我们从实战视</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531506&amp;idx=1&amp;sn=65eda6e917626b3169bef010544ad3e5&amp;chksm=c12f45b871c6556469351941c93519d3561759b06327453cf877dfd531df2198760ca3b7e965&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 14:38:42 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[一杯咖啡的钱挖出一个内核漏洞：CodeBuddy Security的Linux内核审计实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun7Zstn5VeHgIqvAeHQ0XNLkHkAu41xgZtth7GWWBC6Kd0m0Gax1ZXTDKiaoQMf4u7hQc3bKzfgxbDYBceO74LXvaOfMN64KfQVc/640?wxtype=jpeg&amp;wxfrom=0"/><p>Linux Kernel是连接硬件与上层应用的核心枢纽，其安全性直接影响操作系统及运行其上的各类平台。尤其是本地提权漏洞，攻击者可利用其突破系统权限控制，从普通用户权限提升至root，进而控制系统资源</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531491&amp;idx=1&amp;sn=b6e2dc24de0b34e931430a3166e0f75d&amp;chksm=c1d15e1b6a846a4c7caf41b51a90c920b027b25b975ea7ace193193231d63c1588954d866904&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun54UY6W9G6rjia7lOZokZtKxZCaTs4dNia85VE6KwQsdoqH76gicUefhUP7D3bATb4LjibNQVP0V6Zxf4ib8w0OgjGNKdzTdiaTGQ10o/640?wxtype=jpeg&amp;wxfrom=0"/><p>用龙虾“蒸馏”一个替身去上班？你想过蒸馏自己吗？或者是…蒸馏你的老板？4月18日，你不该错过这场活动。企鹅虾友线下赛·广州站「万物皆可蒸馏」开启，选手席位虚位以待。我们需要—脑洞清奇、想用AI“搞点事</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529320&amp;idx=2&amp;sn=d0dc5c6169f791b237eb7b9ad599c50f&amp;chksm=c147ab4739d96164a32d90758786c0f47a20bdd3fe44b1346f9e82ee5593917bd589cec1463a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 14 Apr 2026 18:13:03 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[恭喜！腾讯云的这些客户获奖了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/iczOE5KEJun6RxOhSJWyJZ8Q6D0wKKMWNKMkk9bnhlRcsoLxAeNKKrVzKMk9Am5iccCbdra6HZhujXU1Qto5ImV9uEzVPl8jZULbzDXlzVT6Y/640?wxtype=jpeg&amp;wxfrom=0"/><p>和大家分享一个好消息！前两天，腾讯云的客户们——中国建筑国际集团有限公司、天津经纬恒润科技有限公司、顺丰科技有限公司在第九届CSA大中华区大会暨前沿人工智能安全峰会上，荣获安全革新奖；腾讯天御业务风控</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529279&amp;idx=1&amp;sn=1d689163520356b8ed538f3f61f5e0dc&amp;chksm=c1503f0aebf9d88754d8db727feeb441f019a1e698b1fe6be6217c69a6bc24bed2bcf6d72f06&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 13 Apr 2026 11:51:04 +0800</pubDate>
     </item>
   </channel>
 </rss>

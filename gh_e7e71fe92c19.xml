@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[海外电商app白盒 AES 识别与密钥恢复]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0yYuGIqLMKKibTbLUlRfUCSia0syzOxanQb065uUMMDc5NfWxHicEfwnLMZ8wlgHickHZnOogSgKeU6dia9tSib7V4SUeS749YiajQvM/640?wxtype=jpeg&amp;wxfrom=0"/><p>1.前言本文记录如何从 ARM64 指令 trace D:\tome\tome_u2_new4.trace 出发，定位 extra 字段的数据处理路径，识别其中的白盒 AES-128-CTR，并从 l</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625202&amp;idx=1&amp;sn=bbc6cc720e0c25abca96757cd01dc85e&amp;chksm=b0f1bbc028cca3902579b9f65df6ecbd38b3686a1ac2aad3c3957d8c80d98c28cb09d12b5815&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:04:32 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[F5 确认 BIG‑IP APM 漏洞已在野利用，未认证远程代码执行风险]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K202Qx8WySHbjDAaFFibKWVjXELicYbz4mJwqTWPxK0q1IBUG7yVd5u2qsWgYYK6XmeoktGt891OvDyc2FaEQxvofTH9jkI1rbz8/640?wxtype=jpeg&amp;wxfrom=0"/><p>漏洞编号：CVE‑2026‑145717近日，F5 官方发布安全公告，确认 BIG‑IP Access Policy Manager（APM）存在一处临界级别远程代码执行漏洞，且已经监测到攻击者在真实</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625202&amp;idx=2&amp;sn=2f5a4f8678242a399b8993aa4d807ad2&amp;chksm=b00b15739542562771cee896ccb460974026c7b300b4e4a23b5515e42140c78bb35340487e5a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:04:32 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[第9章内容更新 | 企业Al Agent安全异常行为监控实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3oqhn1BGnJo8GicRkY8MsjLWHPIvMwth1dx3c0etVRxd52iaocsugWZ9mYpuPFvVJCJdS4hZF4NfZeYBcluTVw8wIia6YF304VzU/640?wxtype=jpeg&amp;wxfrom=0"/><p>随着大语言模型在企业中的快速普及，AI 调用行为已成为安全管理的新盲区。员工将 API密钥、数据库凭证、客户隐私数据直接粘贴至对话窗口，攻击者通过 Prompt 注入绕过 Agent 安全策略，Tok</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625202&amp;idx=3&amp;sn=aa23fffd76236487a3a1c5067bd4c2c0&amp;chksm=b0c7043a526854d4a0166ccd6732b84b2f4e93fc594c18383f3a497cc0928de99e54dc84898a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 18:04:32 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[外挂进化之后，游戏安全如何夺回攻防主动权？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K23B27y3UxAxewkxrQ1Qia7lUUfKst7icja1MVNR7HzqqfmT68y46zrGSoFJvPvib0otxPZbVQvBP7bUmDjgpuzAbsFVasZMImZBA/640?wxtype=jpeg&amp;wxfrom=0"/><p>每分钟540KB的数据上报量，降到了约650B；原本需要1～2天完成的双端可见性核查，缩短至约30分钟。游戏安全攻防的变化，正在体现在技术防护、风险检测、日常运营和行业协作等多个层面。上述数据来自手游</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625193&amp;idx=1&amp;sn=3644cde4f3d708355bd3cac1e69a89aa&amp;chksm=b00c59c6390e4e2568bb14dae693f7ba2422fab66f605ac330878cda45724316f4e1f3646033&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3hb8FTOBZ1icZX6CrICHQ96ERNFDxLVN26e3iaBZIIO8bY3D4QD8n9eg5ib2qY7VhiajiaCq6eAbPmacT0uTg3MXTYBsLOU7e0ibDOA/640?wxtype=jpeg&amp;wxfrom=0"/><p>几年前在CodinGame上遇到过一道没解出的题。最近再看到，思路阔然开朗，感慨颇多。题目是一段简单代码，核心只有一行表达式（原题见附件）：READ SizeREAD size / 16 intege</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624349&amp;idx=1&amp;sn=4dbe93b7e43cf95bbefc041b48e79663&amp;chksm=b056a0a4b88efdb9043b4bbfc58f11644a1ee8404155ddee4c58ca1883f52f89afce1171233b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 19 Nov 2026 17:58:41 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI挖出Nginx潜伏十余年的RCE漏洞：无需认证，数千万服务器面临风险]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K21eggVZk2Nf4GBLTtrHykfflmx7uazrXQNfguXLMtJH25ZQxDk0hgqwcoiaONUhPs3icXicQmkwDoUErC6ZyTDG8SibicXlnXyLPEs/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI辅助安全研究再次取得突破。 多家安全团队利用AI Agent独立发现了Nginx HTTP/2实现中的多个安全漏洞，其中一个严重的远程代码执行（RCE）漏洞已在代码中潜伏超过10年。攻击者无需身份</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624349&amp;idx=2&amp;sn=5c135b90ad62216dc12ad4487b582ba3&amp;chksm=b0210f606192e5b4608e2f90cc6a328f75bcfbb8fc70431c675a58fe409a29b2f40e7844f439&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 17:58:41 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[30小时玩转 CTF！名校冠军讲师带队，多校多企业采购]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2syts4SOAgxpXYh9XxJhHlXs3ic2Uy93j2vYiaZC1epbnsjT7F507bvSfy8uPXUpsLz89duia10qXdBJaiayGH7kY6Beoa488Wr6s/640?wxtype=jpeg&amp;wxfrom=0"/><p>作为CTF初学者，在学习的过程中你是否遇到过以下问题：下定决心想要学习CTF，不知道如何入门从哪开始；知识点太过零散，没有一个明确的学习路径感到非常困惑；学完理论知识后，却找不到一个适合的实操环境来巩</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624349&amp;idx=3&amp;sn=4f1e4cf0c3e9107369faed16e7154a3f&amp;chksm=b04a013ee9f269a47149c8651609ea34d577cf47d138c8a6978ce6101a114bda6279190f9dc0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 19 Nov 2026 17:58:41 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[某小程序逆向：双 MD5 签名还原与 wx.login code 打通登录搜索全链路]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3hyMvUPuKePueDsibNogibmNFSbfVMSeRk3adsPPfibAeLzwAkuqCsoZlFvFFb5zJickRLcmtickynTt8DO3JbQyZYA0XH1C2pOf58/640?wxtype=jpeg&amp;wxfrom=0"/><p>目标很明确：拿到某小程序的请求构造规则，脱离微信环境，用纯协议完成「登录 + 搜索航班」。手头有一份 wmpf-trace 抓出来的 trace 日志（traceOut/run-...），里面有完整的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624328&amp;idx=1&amp;sn=260982b214ea0b826f953f93a6fa8727&amp;chksm=b0c7f49cd7dddc6ea4e695d38bdd10420215c66ad19c13b395ddba4f874e31d8bd5e8de2f6be&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 18 Nov 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

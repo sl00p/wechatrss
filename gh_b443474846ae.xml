@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[“所有中间件都应该变成Rust”：IBM 技术负责人重排技术栈，Harness 成了新入口]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNh44DDF0n5p2vY3U72EzlFgZFxYqWBhzD8yObzgfYS7JibGHzLjwtkgolTpR1BIa4CGVBQtPbqzlwCO3KGKDGbABBJvkrsRods4/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜林绮蓓 策划｜Tina “所有中间件都应该用 Rust 来写。”“我之前在 Mac mini 上跑 Qwen，但最近三个月没再开过了。”“以前人人都想做个 App，现在可能根本不需要开发移动应用</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299000&amp;idx=1&amp;sn=d07b3faf7e6961c15114c71de340ab4d&amp;chksm=bc3059d4fb905b3c757c5e4533d73604fdb24a0a91b5e6618014bb2e94add0e53077fb553a4f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 14:49:45 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[赠书福利 | 从 “看见数据” 到 “读懂业务”，本体如何撑起企业 Agent智能]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjd0Jg8elw1pVt6PvYL0VdNhIZTIYqDAm0ia4ibxxzjLMp1mWFsgQpoM52BTuK1LKP3PlUa1PFYbm6ibs5JDf4gEQvwkaicYt3BnAk/640?wxtype=jpeg&amp;wxfrom=0"/><p>本体并非颠覆企业现有体系，而是以“业务本质”为核心进行语义化建模升级，将隐性的业务知识转化为机器可理解的形式，从而在传承既有业务价值的同时，平滑适配 AI 驱动的智能化需求。通过与企业架构、数据建模、</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299000&amp;idx=2&amp;sn=f059ea9054dae26a83a13bad6d7d53af&amp;chksm=bc048d8de771dec490aa0f07541e68aee07a404edc30eacd64bbcb621c51492317db627acb12&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 14:49:45 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjJEkl6aIEM6ZObSGgqYwrLMliaT29TaxwJ6aRDeloiasDCj2XgTKjvzjYtIfFSUvyPxOkpnzXF3IYHwsbb4ovaCLQ5yc0IQUK54/640?wxtype=jpeg&amp;wxfrom=0"/><p>影视制作中的一条审片意见，如何直接转化为剪辑操作？运行多年的 COBOL 账务系统迁移到新语言后，怎样确保业务规则没有丢失？当多个 Agent 接力开发，又如何保证最终交付质量？这些问题，出现在码上有</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299000&amp;idx=3&amp;sn=f7fcd7ede577223884e771ac593a75ba&amp;chksm=bc4ad608239959feda3f0d89d9abe8c5a4b58eeb5afaac92f67f902b2b039c46e8c54b2dd5e7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 10 Dec 2026 14:49:45 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[50多年编程神作遭 AI 疯狂纠错，88岁图灵奖得主被迫“闭门谢客”：“我永远也追不上了”]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNh0zBlYoGTJFaIB2TWmnibtLmMm0DiauR50flSm0o9EIqWAS6Ww2LRnD1F0NW8iaibykAfR91gHP914FZP4RhqfiaANRIuh5bQROKSA/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 褚杏娟 一封邮件，提出 17 个错误；另一封，91 个错误；后来甚至超过 200 个……这些错误都指向同一本书——《计算机程序设计艺术》（The Art of Computer Progra</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298882&amp;idx=1&amp;sn=0d0480adfd82924ba034727f537b9726&amp;chksm=bc646680a2fb8a6b0c0272d5110c1e280c5a1b0b1a13870652b7ee7b2896c2c138ac28da7020&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhlGjWGqy3EhhAjpqIhKoAM7Zr13QrDicHRes0nQGv89gZ7Ty8J6LAxcSkg2icMy0cWL1ibouw0FZgPxBicDkHOzPfOobdWP4UmyAM/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Sergio De Simone 译者 | 平川 OpenBSD 8.0 是一次重大升级，带来了更广的硬件兼容性、更强的安全性、更大的虚拟地址空间，以及对现代架构的支持，包括对 Intel</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297979&amp;idx=3&amp;sn=e321eb4cceebffaf6ea9b63d6aa65540&amp;chksm=bcdbc2579441f17f1d6559f6ac14219cfd087a798d67ef072e0dad9c1f5ff951dbb3f61a23b8&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 25 Nov 2026 15:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI 写代码越来越快，交付为什么越堆越多？| 直播预告]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNj9cfxgniasGyvN6QAicQUe8GdibW3NlMKW7CKAZJ45p2nZZtGya53iamYwvQl4eyF1sudu0YMegFYUBwCW0OvkVdyW68YG9YhOREQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>代码生成不断刷新速度，规范却在人脑里、存量系统扫不全、验证跟不上生成。AI 写完代码，交付怎么稳？荣耀、腾讯、淘宝一线专家结合真实案例，聊透交付门禁与人机分工。直播介绍直播时间11月25日 20:00</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297979&amp;idx=4&amp;sn=69bb974d0616019fb5e4797cf2a7e8ba&amp;chksm=bc7f061860b2ee9d920ec3ec3e917b8608c3705ec87423288bfa2aeff12e2d07e72e28a577f2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 25 Nov 2026 15:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[当 AI 改变一切，下一步如何构建？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiaq44Z3rlBaeXUQvjh2GP1ibCWgq9NBiazsvpJUwicj1lhWXCw91ia0WYoLwmPCutK6yDCUo2L4BI3AQWOEibpsibzd9YWxg6X2e1khM/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 姚戈 “如果 Agent 能比我更快地写代码，那我还有什么价值？我的编程技能还有意义吗？我对云计算的理解呢？”即使是亚马逊云科技首席开发者布道师 Darko Mesaroš，也曾因 AI 编</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297866&amp;idx=1&amp;sn=628ae3161b4233a62c6a91cfc4bbce6b&amp;chksm=bc55cab10006fabeebee8740cc3a80b16c005e1d90f3c05b08e321c49c461f058128d7745f13&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 24 Nov 2026 13:56:17 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Agent 想用但不敢用？百度智能云企业级 Agent 安全落地实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjl2qzG7ruWd72BicAZWEXyoLCK2VVU3rDrMm71hZdjia6DIRMwDbtXoHx101UhCEHia3oiapLVviaWZje6DichSfcDWdSJicmX0iasBDg/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 林道正，百度智能云安全架构师编辑 | 宇琪审核 | Kitty策划 | AICon 全球人工智能开发与应用大会当大模型 Agent 从概念验证走向生产环境，企业决策者在最后拍板的那一刻，往往</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297866&amp;idx=2&amp;sn=aff8bd3c59928a16d3ca40d656038682&amp;chksm=bca6a829303b38d33c71a79207232bd11bed8c1b59ef59eb60fa7a04724d701ea2f48e61f802&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 24 Nov 2026 13:56:17 +0800</pubDate>
     </item>
   </channel>
 </rss>
