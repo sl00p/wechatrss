@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[微信业务是如何训练大模型的？一文读懂 GCore 训练框架]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz9057rplP3IdiaLkvLV80kQ8nNsich6WEprSuxVrA7LiaVPSaT66YSvXM7GOINQGMorwsUdgGY3JqBicaeia8uomkHJyXxWhD57ickONJI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：微信技术架构部基础架构GCore团队GCore 是面向微信大模型业务的统一训练框架。针对算法流程多变、新模型接入和并行效率、异构设备适配与长期运行等问题，框架将算法编排、模型计算和设备适配分层，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810162&amp;idx=1&amp;sn=882d2ca1456890bf3ea4bb5b940a96f0&amp;chksm=bf4042d96b8b5624dfe3bd5098f114aeb3b38f39c888dbff9fcbdf1690e381a0d7243b73a334&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 11 Dec 2026 19:25:06 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[哪些话一出现，鹅厂员工就知道是AI写的？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz906p8QbOBrSeRia3L3dibA2HicFpDiba1eLypN9WsWpVFyV5dRNlicabqIqicBymtLicU2BW6G2C6VLqG5icLhJeJ603v3P0D7KL6wMYibZA/640?wxtype=jpeg&amp;wxfrom=0"/><p>「不是 X，而是 Y」「这意味着……」「上一秒……下一秒……」越来越频繁地出现在许多内容中。你会凭哪些语言习惯，判断一段文字是不是 AI 写的？又有哪些话一出现，就让你觉得“AI 味”扑面而来？这次，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810161&amp;idx=1&amp;sn=efce2080b732cc27a999ec31f5b2877c&amp;chksm=bf06c07e53507398a1f2ff0b508662c2f086d380374ab00f06389ed71b67c67bbc01105cdf2c&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907aTibbgAnjwjsDfyhxU7rYZYUaXNb2WOQ9UxRzRzZrO4U2icq8KaXoOnF7EeiagPeubTLicbFAARLU7JOAdNmoLy7Z5geVwFBbKWk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：trumphuang一、导语Agent 已经进入不少团队的日常研发流程。规模上来之后，使用方的关注点不再只是单次结果是否正确，还包括三件事：耗时花在模型推理还是工具执行上；Token 消耗集中在</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803822&amp;idx=1&amp;sn=82b4c1b6735d5757e5e0a3288312c73e&amp;chksm=bf147df860cabdab6d3632044b91c441187811afbb81f62d7540c942f6edb62eb869f25635a1&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 24 Aug 2026 17:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[靠这10个优化点，我们把Multi-Agent工作流成本降了50%以上]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz907adsFGca5gFqQMHjlddGL1HjNvce2feUfiaMwvKZRBKRJIT6USXhAMAlljophMPbtk3Pgsg72djzv4iaeTx89ghcCVhUQ7zrM7M/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：lemonye我们用 AI Agent 驱动前后端全流程开发——从需求分析到自动化测试，整个 harness 工作流由 1 个 TL + 6 个子 Agent 组成。跑起来之后第一个问题就是：钱</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803728&amp;idx=1&amp;sn=e5958d1c5d52e82bbe693b932d07492f&amp;chksm=bf8dbce3dd1af6d49c9805ae97bf620d01fa69a9a7980fe14cadf5ef13e0e12db571b395480d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 21 Aug 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

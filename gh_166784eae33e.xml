@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqic2LN45RrzfiaMN18uSvONVWQVy6aDLPcwg06KM3YYGKjuwPVq8ibPbpHWupRyNCsD7fxSPEP3YLE87LuuFQULwOBba3zdc16eWs/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · 在野利用分析血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC12 月 8 日微软发布 .NET Framework 严重 RCE 漏洞安</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521762&amp;idx=1&amp;sn=35e71a71f48eca4a343a298e3237771e&amp;chksm=ebce3705eeefc93944a0aed421091cb4ce40fa2b648016bce88c4e357a7aea2c87b17ea399ab&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 11 Dec 2026 15:59:22 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[NemesIIS：补丁刚落地，攻击者已经开始搜 machineKey]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqic9VP3otQLjWuDDF2rBKDXse2qzicyLmI4MOk79wzLgxTTQIJG18WAjg5ibFnFzY3ib9eNYibx2tKXB6J4kjiaOFjubOtwSp1b5rWjY/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · 在野利用分析NemesIIS：补丁刚落地，攻击者已经开始搜 machineKeyCVE-2026-142748 在野利用分析：从单请求 RCE，到 Cobalt Strike、云凭据搜集</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521716&amp;idx=1&amp;sn=0e8b7a3c05db9a856e7cefebb991c8cb&amp;chksm=eb858678e1715ae03b4368dc71f9700fab672717dfa3b3539550d3a46642b56af78f1b6b099a&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9DPlicz21KQ0waiagNo07ydKfhANxc0qL4NcuoSiaic8zs6Liah5ic15B5BEXEqvr9sTB7CziaUd6vqH6tz9EoRouq3A2rvxpvFPojkI/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026.09.18~09.24攻击团伙情报Contagious Interview 团伙依托虚假面试投放恶意 Git 仓库WaterPlum 团利用虚假技术面试针对全球 IT 从业者投放恶意 npm</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520738&amp;idx=1&amp;sn=5ca11989b16e574f59d3ee77ff24c94b&amp;chksm=eb275a6cb66df53b40480e7cdf28dee078b1f0504dcc1806f418d1538d537823ecc6ab39f0e8&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 25 Sep 2026 14:25:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI 记忆框架遭供应链投毒：MemTensor 双仓库沦陷，新型 Go 蠕虫 sckit 窃凭证、能自我复制]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqibaoOpMKjH3A82bfpPGrX0lGgvrjXNp17zPwh3BrlBKJyCcZJMWTTpn3BsteaqfaRaYQvSmTL29eBgcchWtNq7cQiawfH4JpuCg/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁研判 · 供应链安全 · 蠕虫告警AI 记忆框架遭供应链投毒MemTensor 双仓库沦陷，Go 蠕虫 sckit 窃凭证、能自我复制npm 与 PyPI 数小时内先后投毒：MemOS 生态四个恶</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520712&amp;idx=1&amp;sn=8b736ff41e91f4f975ab73e1d19505fb&amp;chksm=ebe486bc0d12d5377850fe0b7824e6e87103700bace2a1951c5089a7c20b24c484714579b19b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 24 Sep 2026 12:08:15 +0800</pubDate>
     </item>
   </channel>
 </rss>

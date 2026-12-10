@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiajpG1vWZibniaU2hChpM9kkmLpiayjiaRy6ibuq7LX4rTkZE6hEodAbvSnKzgZ8HGA8aNLUfAkuVUkvN0ic5OxgzibBMRCQ1UmTLr3ibc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 于曦 过去两年，我们见过太多企业 AI 项目的相似剧本：业务侧拿着长长的需求清单找到技术团队，排期、开发、联调、反复修改，等 Agent 好不容易上线，业务场景已经发生变化，最终沦为一次性的</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299061&amp;idx=1&amp;sn=2b824f3f9759c3cb28152d0de1c133dc&amp;chksm=bc43dfcb15445f77c0d7d4add11fe6dceecae506ae024a87085c21eabfdf2950344e1ca10be7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 11 Dec 2026 15:30:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhmSXM5kAcg2h9EnhHptL2kzbKaFu2o6UGkgjX2QfytUNnK87diaTPeaibF5TfiaP8d2rGRMfDwicx0ZDCrsQOCYnJsv6fnskFt4q0/640?wxtype=jpeg&amp;wxfrom=0"/><p>嘉宾｜潘成宾（芯博 SIMBOSS 联合创始人 &amp;CTO） 采访｜康悦 谈到 AI 对研发团队的影响，企业最先算的往往是一笔效率账：一个需求过去需要几个人、做多久，现在又能缩短多少时间。当原来的工作可</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299061&amp;idx=2&amp;sn=1bc356918cae40312686bc4ec5a84c14&amp;chksm=bc73be377722e0f05efc00c60fecd5bb95dbb4a07735be43e085d291799152ebea9e7ca06ea8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 11 Dec 2026 15:30:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Pinecone 让 PostgreSQL 边搜边筛，开发者追问：租户数据量差这么多，召回率还能稳住吗？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgHAbFWAm6KQXg4uW0kwIUtia7zhUEhicrT2R5LG9OsqmmpbnDKibAdnZacX8po5XS6rvJ2icfE7kJmb0IYQxtcSoiagB83YcyZLtqs/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Renato Losio 译者 | 田橙 Pinecone 宣布推出 pg_pinecone，这是一款开源 PostgreSQL 扩展，可以直接在现有 pgvector 向量列上进行向量搜索</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299061&amp;idx=3&amp;sn=c4da2ff325f957f3f1ef409bd8f0a1b7&amp;chksm=bc847205d7e70facf3161bdb56f8f9fd22861ccc1880c147dcd7d11890e80277b58c5a15386a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 11 Dec 2026 15:30:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[“所有中间件都应该变成Rust”：IBM 技术负责人重排技术栈，Harness 成了新入口]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNh44DDF0n5p2vY3U72EzlFgZFxYqWBhzD8yObzgfYS7JibGHzLjwtkgolTpR1BIa4CGVBQtPbqzlwCO3KGKDGbABBJvkrsRods4/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜林绮蓓 策划｜Tina “所有中间件都应该用 Rust 来写。”“我之前在 Mac mini 上跑 Qwen，但最近三个月没再开过了。”“以前人人都想做个 App，现在可能根本不需要开发移动应用</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299000&amp;idx=1&amp;sn=d07b3faf7e6961c15114c71de340ab4d&amp;chksm=bc3059d4fb905b3c757c5e4533d73604fdb24a0a91b5e6618014bb2e94add0e53077fb553a4f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhlFxhtOSao8lVAe6aibciaDaic2KBm9aOhiccKLSj1zbE4T328SxvzUjRn0M7jRvR5lNWoTwaqqz4xksdYpPriaz21VGconlhKxDv8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Sergio De Simone 译者 ｜ 明知山 Grab 表示，AI 编程助手的普及加快了开发速度，也让每个版本的代码变更量变多，缺陷和应用崩溃出现的概率随之上升。为应对这些挑战，他们实</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297991&amp;idx=3&amp;sn=a418ed3ee537c2f51d56916ef3dd173a&amp;chksm=bc12cee415a82c09b368cc52cb3b5b12ffac97d505441def96b5b10b59499c789ba15beb3179&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[做了 16 年数据库，蚂蚁 OceanBase 为什么要再造一个 AI 数据平台？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaXibvhAh7ZnWXyt3yx5p5SECJU1EMrh9j4KuWibsCzm5v9nkiaYnQbrMx8Pr9aIticwXUSZRxXiaHKTBcBjIQDSyyniaqrYmV2wVIyM/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 凌敏 Agent 想持续优化离不开评测，但或许鲜少有人关注过，当 Agent 任务变复杂时，评测本身也成了工程挑战。一条高质量评测用例可能要几百到上千元，如果没做好隔离，Agent 在评测过</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297979&amp;idx=1&amp;sn=4812ba2ff0575c9eedd880d02cfab5bc&amp;chksm=bce20ca868ff0d3a0abe9f5ae01a122b4544f91654775cbdb18c93211a29b9505a36caebc0db&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 25 Nov 2026 15:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgoQ1E9YWBp4EGbyicz70u1lHRSUtqlUGrqFpBRja2zl8mMDvEIb9T0XQrtrzVap214Pa5ILxMUqrnOYiaYXwAcVjMbqOBtpibmeU/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 开源多 Agent 调度平台 Milletcode 实践 当 AI 编程工具从代码补全助手进化为能够阅读项目、修改文件、执行命令和运行测试的编程智能体，研发管理的重点也开始从“会不会写代码”</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297979&amp;idx=2&amp;sn=68388033f47d87a3f7a2dfae3c39bc59&amp;chksm=bc6fd1dd9e1796ea88157f07110d2fd7bb5664c3780dbacc7a16e56c8f218151921369882921&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 25 Nov 2026 15:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[OpenBSD 8.0 带来了更广泛的硬件支持、安全性增强以及虚拟化改进]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhlGjWGqy3EhhAjpqIhKoAM7Zr13QrDicHRes0nQGv89gZ7Ty8J6LAxcSkg2icMy0cWL1ibouw0FZgPxBicDkHOzPfOobdWP4UmyAM/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Sergio De Simone 译者 | 平川 OpenBSD 8.0 是一次重大升级，带来了更广的硬件兼容性、更强的安全性、更大的虚拟地址空间，以及对现代架构的支持，包括对 Intel</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297979&amp;idx=3&amp;sn=e321eb4cceebffaf6ea9b63d6aa65540&amp;chksm=bcdbc2579441f17f1d6559f6ac14219cfd087a798d67ef072e0dad9c1f5ff951dbb3f61a23b8&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 25 Nov 2026 15:45:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
