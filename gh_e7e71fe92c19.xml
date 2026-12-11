@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[开放报名！CAINIP：AI原生基础设施安全专家认证（首期班）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3FviaiaJpm7BxVWe3W7lE3xRbEC3GbkIXt8RHPV2Xibylv4P6fFjraORlEFqTCSbicR8MQhY15JFUGnyQicpJJIbuJOru4iax8mmA9A/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI安全正成为新的能力要求，你的知识体系跟上没？CAINIP AI原生基础设施安全专家认证（首期班）正式开放报名！企业开始部署私有大模型、GPU智算平台和AI Agent，AI正在从应用工具走向企业基</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625253&amp;idx=1&amp;sn=fa83dfa06fd77bd91c3ec8a57d639bd1&amp;chksm=b0ce87da32933f7671f6b5ac308f13c352cb97241fb7fd57d5acd3e2c2c900695de951ffd694&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[基于 AST 的 ob 混淆还原思路：以 acw_xx__v2 为例]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3raQDnL4oIOVIfsfVwibaEV042nbScB0p95ibcr7vE2HPDdHv2FOszM4uoqIZPusDIicp10P7HyMNpSk99SOvDPyNg9icK2cCMe5A/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文仅供学习交流，因使用本文内容而产生的任何风险及后果，作者不承担任何责任。一、前言-叠甲这篇blog的目的是学习&amp;分享一下ast解类ob混淆的思路和流程，并不是以拿到最终算法为目的。也可以对混淆样本</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625253&amp;idx=2&amp;sn=a7f26683f9955c81bf4963e726a5079e&amp;chksm=b0f3075b87dc042f4652f2bdf994cafdb14c1205a3f54131b93949ab049094a07a5ee3a6e42d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[逆向已死2：AI直接操作电脑逆向，无差别替代所有真人]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K00zliasyugNaQL3LMcbODKP3l2KZcPqFicz4Lf0n7JdJ23q77xNtLr9n9okwoWQax2k9K3GjaiaGLTxQr5LtPZafUhBcw1PbCoME/640?wxtype=jpeg&amp;wxfrom=0"/><p>环境说明：本文全部操作基于 Windows 10 x64，命令默认在 Windows 原生 PowerShell 中执行；手机端使用 Pixel 2 XL / Android 10。下文的路径、安装步</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625252&amp;idx=1&amp;sn=52e82816c7e4261a9e1436fcfb31e78e&amp;chksm=b0fe74c03f947910aa66de9cb3db862cc5197dd57c5b2e026e64200ff9234feb3004713eba3f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3c7R1icwQI72qrlk8ng9FJCQBTlzia0bpVGPVUzcssibh98iaMYhTHaQt1We3FHX4DzG8MC6lztjSvqb8QAfavziboZeCH6t4B7QZQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>【测试声明】（1）本文全部验证均在本地隔离环境完成（127.0.0.1，Docker 单机靶场，与生产网络物理隔离），未对任何第三方系统发起请求；（2）文中出现的脚本调用均指向官方公开仓库中的验证脚本</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624361&amp;idx=1&amp;sn=35c1bfcaa62d03b1ebed692d70c5a7f0&amp;chksm=b03c2a42648da7f92992ca8afe7bd10dae69b5cef2f78aa8e3635a0cdc8cb338bc23a1825222&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 21 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[检测大全：Android 检测对抗源码级实战（配套3大自研工具）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ItbR3fcsibiaONcwgiaYvCOgtJXLR05MtfJwgmQYvUbamHPklcry0An8DP5yqxCbPZZabFnkfMFgrX5TMGwYsYib4CY2kRVjkacQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>-写得一手 Frida 脚本，却屡屡被加固检测拦截？-网上找来的绕过方案，没过多久直接失效；-遇到 DexProtect、Promon 这类企业级壳就束手无策；-只会打地鼠式修补，不知道检测究竟从何而</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624361&amp;idx=2&amp;sn=2800d8886b3a066443eebb5968737646&amp;chksm=b029b0c8a0d458fb5532c3edcde64e36f2c393d2006eed4c2ad180351281e3b9e71dea094519&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 21 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[记录第一次的so文件逆向分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1ffBBTmWV4qzyYNsNweetUdYLibqSCbRj89LfDguZafDWlbHXTmjicxwSyezV5vShD15tnD4ePPdUW2G7RKjPjEb1FsIl1Wh62Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>说明：本文由 AI 生成和整理，但里面的分析逻辑是我自己一步步跟下来的。1.介绍目标 app：某对 AI版本：7.8.0 (1820)参数：登录接口 sign2.找加密位置此 app 没有加壳，所以直</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624360&amp;idx=1&amp;sn=7939ea96689a45cff21588c8963ada87&amp;chksm=b04722f1752b0d0e40f99f1506db0bef3ce84e4d7d0b3ce5fb54281e5831376ff2842811a46a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 20 Nov 2026 17:59:33 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[实测OpenAI 新旗舰GPT-6.3 Astra：没有GPU就手搓渲染器，做不完就给需求降级]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNglCNHQ3R5suqJJZ0DCOIUVJ9BS6bgX1LEJbOK7hHX3sHQiaSB8LAOpTAYITONy7yrpnTHqE0iaxUALhNqEK0vBo2GW4w9hWnEibo/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜冬梅距离 GPT-6.2 Astra 发布仅仅过去 24 天，当地时间 12 月 11 日，OpenAI 再次掀起前沿大模型军备竞赛的波澜，正式推出新一代旗舰模型 GPT-6.3 Astra。1</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299148&amp;idx=1&amp;sn=69c158ceb647677a3a7850af1df838f3&amp;chksm=bcc5364fb79e5b9ae135cb9c481b3147239a0c4fe26636f4251ded6695ebd78f872b62bea761&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 12:45:57 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[拆解中转渠道的 Token 计量：差异从哪来，账单如何核验？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNh0vOEy42mp4Yoqc6e4FxMjWg47tT3Qlz4JicFmuUc9bnicHMBkDH27V4FwRQfrzT63DKw8QbEgbXGDFE6MemibeFicc5ukdDfnJaI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 窦上民 同一款旗舰模型，换个渠道，回答像是变笨了，账单反而更高。据《解放日报》2026 年 11 月的报道，技术人员测试发现，一句「OK」的计费 Token，九成以上来自中转站附加的隐藏说明</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299148&amp;idx=2&amp;sn=7c65baf9e916e4908b903470c8285d18&amp;chksm=bc3c0490212acdee36689b84b46367118cc7b5a27ed0781e76640bb2335b7ee6bdb450a64815&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 12:45:57 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgzicqsLFQ1c8TsA1krtJhqCS2JvV1hb4qRhZBw1dlsFIsAnsez290R9Z0ZgZxywx65I08b2ibJKoOEMKyhIlwI15jLOoyiazxScQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Daniel Dominguez 译者 ｜ 田橙 Anthropic 推出了 Claude Ship。这是一组面向 Claude Team 和 Enterprise 套餐的智能体，可以审查</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299148&amp;idx=3&amp;sn=93459709b62cdf488936d5e9f4bc5a83&amp;chksm=bcd13c59a9ae98b9a9d86bca11e3f095a2f3f0d9e85e3fa877036892e5091eef13285e0b6eec&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 12:45:57 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiajpG1vWZibniaU2hChpM9kkmLpiayjiaRy6ibuq7LX4rTkZE6hEodAbvSnKzgZ8HGA8aNLUfAkuVUkvN0ic5OxgzibBMRCQ1UmTLr3ibc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 于曦 过去两年，我们见过太多企业 AI 项目的相似剧本：业务侧拿着长长的需求清单找到技术团队，排期、开发、联调、反复修改，等 Agent 好不容易上线，业务场景已经发生变化，最终沦为一次性的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299061&amp;idx=1&amp;sn=2b824f3f9759c3cb28152d0de1c133dc&amp;chksm=bc43dfcb15445f77c0d7d4add11fe6dceecae506ae024a87085c21eabfdf2950344e1ca10be7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNia3j9QEr3pReXW37G8nbk9sC7NeouibgQZ02b2PM5o6JvYREbE9w1vvFv3zFCBsjLw8zcfy1zoRFHiaV45c8rjtLOBKk8CSBgkiaA/640?wxtype=jpeg&amp;wxfrom=0"/><p>当 Agent 开始调用工具、连接系统，甚至承担真实业务任务，企业面临的挑战已经从“系统是否正常”延伸到了“AI 是否可靠地完成了任务”。AI 正在改变业务运行方式，可观测性也走到了新的进化关口。12</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298111&amp;idx=3&amp;sn=35ed01f445247c0ef2830638590862a8&amp;chksm=bc79ee1930754534cbae0b7d2da3ff84368db1036e786884a225bd8d878011b4a8f2e4ee8255&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 27 Nov 2026 18:16:49 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[全球线上老系统不用再维护了，一年内全得用AI重写？一位写代码二十多年的千亿公司CEO最新判断]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhh9JSaobO4iaXqunHCV6dMXpdx1zynmo4s0GU1j59mCtv1DyBzJllHCe15mIMpl1CjeQ29icCJn5MLiaOJdCwFSdmaicXO0znyuOo/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Tina 过去需要一个专职工程团队驻守整整一年才能维护好的核心代码仓库系统，在 Shopify 内部，只花了一个周末就被彻底重写了一遍——周五拍板立项，周一早晨，全新的生产代码就已经在服务器</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297991&amp;idx=1&amp;sn=820c454c3c147a051e63eb11ef7d693c&amp;chksm=bc0d3fbd859b0de6d6f817a3498bd751a10754ec0294c48372b94a0d1ef7801a7c42b3af1c5b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[当产品开始写代码、研发开始做需求，团队该怎么变？｜极客对谈]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhEMPFyhXciampoSAAuicFw4WmQGxt0aF3BpVHpNo1WGUJppibXtrpY3zRib6IPFAqrBKurkKeSrJl1QKf9uMlw0N5KvCZR2ibpZ7jw/640?wxtype=jpeg&amp;wxfrom=0"/><p>编辑 | 李忠良策划 | AICon 全球人工智能开发与应用大会以前，产品负责人追着团队要方案；用上 AI 后，产品经理很快就能改完 PRD，反过来追着负责人要决策。代码和原型的产出越来越快，需求理解</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297991&amp;idx=2&amp;sn=9f2ac909f54d4d1ea94ace3f3b61a7f7&amp;chksm=bc03921407d810cb92da26e3f7370aabf66e31d94ef723e0f10c7f44fe264fdddd79182f8207&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Grab 通过安全策略应对 AI 生成代码变更激增，提升移动端 App 稳定性]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhlFxhtOSao8lVAe6aibciaDaic2KBm9aOhiccKLSj1zbE4T328SxvzUjRn0M7jRvR5lNWoTwaqqz4xksdYpPriaz21VGconlhKxDv8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Sergio De Simone 译者 ｜ 明知山 Grab 表示，AI 编程助手的普及加快了开发速度，也让每个版本的代码变更量变多，缺陷和应用崩溃出现的概率随之上升。为应对这些挑战，他们实</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651297991&amp;idx=3&amp;sn=a418ed3ee537c2f51d56916ef3dd173a&amp;chksm=bc12cee415a82c09b368cc52cb3b5b12ffac97d505441def96b5b10b59499c789ba15beb3179&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

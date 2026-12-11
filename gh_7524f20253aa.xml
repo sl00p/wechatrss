@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[“扫地僧”现世，国产大模型实现漏洞从“发现”到“利用”的关键跃升]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1jzGgU1znSnTFXer4jDz5JsJqyEUiaTOLzicOOMQ3PicVQqLxkbhm9BVUzHnsK1O9JYS2DESaaExyZ2Ej10tAibzjdg013icE6DcKQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>“扫地僧”——在武侠影视剧中常以绝世高手的形象出现，并且行踪隐秘，行事低调。近日，一个来自中国代号为“扫地僧”（MopMonk AI）的安全团队，正式打破了美系大模型在安全能力方面的垄断。今年以来，C</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352902&amp;idx=1&amp;sn=b07052accc48a8e8411eb4b56166c7bd&amp;chksm=bc7f7e8d4bdd1e930f41b63b532b77e74d773a2738420d909ef8b38e2d9c9708841aa7036ad7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[日均800万下载，Python热门库高危未修漏洞可越权接管应用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2yG0zUKWORiaXXia94wQsqa5ZwfdtvUBR2icyEibBH7P08pD0LCl7dXqmTWgWjaQsncB33yUhsdUK9XXESmiawogumBvdFf7rMW7Sk/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年12月10日，Trail of Bits与OpenAI的安全研究人员披露，Python库orjson存在严重漏洞，攻击者可利用这些漏洞在Python应用中执行代码或绕过访问控制。两支团队已在</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352902&amp;idx=2&amp;sn=c2e05a740a551dd7e83bce81d2df0667&amp;chksm=bcd2131a534c7707a2f984f545a26099ea66226e8ae972d57cf3e21d5295738b787316a57922&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[微软NemesIIS漏洞遭大规模利用；NGINX曝出新型漏洞 | FreeBuf周报]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/qq5rfBadR3ibqyrdrvYXibMZM7K7gQW9ymjN5AC57KhoGh2560gLib3vMgOmH431AZUh9TZwFaTjoh7Fq4HFvWSLg/640?wxtype=jpeg&amp;wxfrom=0"/><p>🦠 微软NemesIIS高危漏洞补丁发布数小时，即遭大规模利🔐 NGINX曝出新型漏洞，无需登录即可泄露服务器内存🚓 Kubernetes披露两个高危漏洞，可执行代码并窃取集群Secrets🪞 Lin</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352902&amp;idx=3&amp;sn=8027ebb4150657168daed0abb4622afc&amp;chksm=bc61839b5dd57d7a6ad18bb44c8653b992a2df67f13c4e0285deb4836512e43b1bf4afca6488&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI打破隐蔽OT设备安全假设，联网设备成工业网络主要入侵路径]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0H4dtD3wicww3XKBUHiaNCPQx5WDB97zco8uCgPUKRZLP2P7xxcGpItoMKp3H4UE6tiaCtrhJpbJ2ZTPxia8ZKqnUuNbynNibNgTBs/640?wxtype=jpeg&amp;wxfrom=0"/><p>SANS研究所发布《2026年AI对OT与ICS安全威胁调查报告》。数据显示，今年互联网可访问设备已成为入侵工业网络增长最快的路径，44%的受访者将其列为初始攻击向量，2025年这一比例仅为33%。调</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352885&amp;idx=1&amp;sn=d9455e49d23697c3f223ea5193b87d9d&amp;chksm=bc7d469741b3e962ca9e8db2a4e1c15b566e43b2cd415080853587f5efb847e8f0ede5348b11&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1ZJ9wbq6t5djfINp2p9zicKokNcbeNj3sdyKxyib3KKKg2UaXiaOUnR10bdusVGZHnHibA8WYtYOkUf0hVPVMlVtbQqHoqujuWHJ8/640?wxtype=jpeg&amp;wxfrom=0"/><p>位于斯洛文尼亚托尔明的肉制品加工厂Salamerija Alpija遭遇网络攻击，黑客将厂区一个冷冻舱的温度设定值改为100℃。运维技术人员尝试登录制冷控制系统时，发现攻击者已锁死其访问权限。合作社负</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351935&amp;idx=1&amp;sn=b1e8b5c213cabb4f13b8eb3218810709&amp;chksm=bc7eca0e5e57ab42fb2a238508072f13bc225733f2181a038c459857eae4a1dcc78a67a679eb&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 29 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[肯尼亚政务eCitizen平台发生数据泄露，涉3200余万公民身份信息]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0BTXuPUH7ic7Qp1wyh1WjbPdT7psgUBUoOoxQqqA2CibLeTUyTCDgZhcE4gUYbIibuic2694e6vZtX0poGCK2n0Is87Wgembfn6ag/640?wxtype=jpeg&amp;wxfrom=0"/><p>据报道，黑客已开始在暗网发布肯尼亚eCitizen平台存储的公民身份记录。当地媒体《民族日报》（Nation）对已泄露文件的核查显示，攻击者共获取了32128394名肯尼亚公民的数据。这一数字仅反映目</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351935&amp;idx=2&amp;sn=623e460c9635d1982235c303eec2046e&amp;chksm=bcfe1e5d3dc6b08a52b367a9d6a4a1f3f06b5e3a7a838ff87b9e6c8959657f40a367854074a0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 29 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[每周PDF资源：8900星的Agent工具代理；ITAF审计框架第五版；蚂蚁密算亮相乌镇]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX164rUBsl18BhOhA0wYPz0QXeFc7lFGoE543S6YGaB7P3qP9OkwaiaEfoE6sticOSR5dsfQ6IuBm4vdoXjVeAr1YQibS7TL8wQrm8/640?wxtype=jpeg&amp;wxfrom=0"/><p>推荐阅读电报讨论</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351935&amp;idx=3&amp;sn=7cd019e9536f0bd083a7e06a3eeaf75a&amp;chksm=bc8beb5a420baa7afaf5cc6bd5a871832d930494896707022b8fd58011b8437c12ef6c36853e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 29 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[潜伏12年，Linux NFS曝严重漏洞，无需认证可远程获取root权限]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2FZUoSfVolsiaj5Oas5Xd3l1aiaN7cc1iaaIgwqplckicjv9R1zeURP9s0E5K9eAOeH1ePv952iaKtnicH840VnRhXscNECibdxCqqtM/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01NFS高危漏洞潜伏12年未授权可获取root权限研究人员在Linux内核的NFS文件共享服务中发现一处严重漏洞，未授权攻击者可在受影响系统上获取root shell。该漏洞在内核中隐藏了1</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651351889&amp;idx=1&amp;sn=0245a7cce51657f2db6f38781ff047f1&amp;chksm=bc78969326a6b313fb943b81f2e0a28483abda6b98dd0ac6406ce360d74dc44fc578d99f86d2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 28 Nov 2026 18:40:47 +0800</pubDate>
     </item>
   </channel>
 </rss>
