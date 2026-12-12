@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgV4cOAVR40DpmL1MSn9JoGaryibc5OLwOHkzDOuwnkhuSoUmSIMgWCjJh7YibLkLPzUA0dXLKKFW7uVHPGpAkVTpOS2I9jB9aibc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Tina “我们奖励智能体达成目标，但它们会不惜一切代价去实现这些目标。”图灵奖与诺贝尔奖得主杰弗里·辛顿（Geoffrey Hinton）今年 11 月曾这样警告自主智能体的内在倾向。在辛</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299170&amp;idx=1&amp;sn=9c6f60f117878c9b82618cafb45d781e&amp;chksm=bc6ec3587f3d9381f440a436c6bbe0e8c64a4911735cef19aeeaec10d6e1a12be4a67a60fb6d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 13 Dec 2026 10:15:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiayqzlYPDFyZrOrbrF8chMJeYUZVQ7FlHicVlgPiaOQ1Ng2KQ5biaPpBYJ1TibP6pFXObKxNPjmA4ndp9YkmyGfdCPYJrx32U7QN4Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>让 coding agent 把一个算法优化一版并不难，难的是让它连续优化上百轮，并且越改越好。把这样一场搜索全部交给 agent 自己管理时，我们在对照实验中看到：搜索很快收窄到一两个方向；每一轮都</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299170&amp;idx=2&amp;sn=d12656a7cd9bc161805028cf43350661&amp;chksm=bc79b31671ba34f1b4a126b30200e810b71a51f98ec9952cebdd7400579441091af9581aedd2&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 13 Dec 2026 10:15:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjRKibM70IrJbzn3Yc1DnAYs7n0MuqgOw6bZuXA4iaRoTiaTsRYia8bvK8g5uemIpxiasLk8X8N1nxTc4WS9UkaZ8fGOhiaibOzIQ48OA/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Leela Kumili 译者 ｜ 田橙 DoorDash 将其 大语言模型（LLM）查询理解系统的搜索服务成本 降低了 98% 以上，同时在生产工作负载上保持了相当的准确率。为此，Door</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299170&amp;idx=3&amp;sn=895526177471a488db6461fc36153676&amp;chksm=bccd99bf5419f8dd156c2d488b5609f9f6be31a95fb6257a4c850c5a585e0357b51e968fe454&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 13 Dec 2026 10:15:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[实测OpenAI 新旗舰GPT-6.3 Astra：没有GPU就手搓渲染器，做不完就给需求降级]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNglCNHQ3R5suqJJZ0DCOIUVJ9BS6bgX1LEJbOK7hHX3sHQiaSB8LAOpTAYITONy7yrpnTHqE0iaxUALhNqEK0vBo2GW4w9hWnEibo/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜冬梅距离 GPT-6.2 Astra 发布仅仅过去 24 天，当地时间 12 月 11 日，OpenAI 再次掀起前沿大模型军备竞赛的波澜，正式推出新一代旗舰模型 GPT-6.3 Astra。1</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299148&amp;idx=1&amp;sn=69c158ceb647677a3a7850af1df838f3&amp;chksm=bcc5364fb79e5b9ae135cb9c481b3147239a0c4fe26636f4251ded6695ebd78f872b62bea761&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNia7KkA3w6lmaC5gIytMz7vetjh6fyjHEibremibkUicIj3j1mlhH4dtu6EwCYPdcpxSqfWicZybeJ3zgbiaOicTDjsx6jsQ7SZ6tGiaoI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Leela Kumili 译者 ｜ 田橙 JioHotstar 评估了 六种帮助 AI 编码智能体理解大型代码库的方案。结果显示，在目标明确的工程任务中，结构化代码搜索表现良好；面对需求模糊</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298131&amp;idx=3&amp;sn=82ba55f2c25ed366311de44bf8186b3e&amp;chksm=bcbcf4354b117258015e4a315f56fdf653e59c12f9a7f477b6509a1d9aec96fc41e7ee7a2afa&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 28 Nov 2026 10:15:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[当 Agent 开发的门槛越来越低，企业规模化应用的门槛在哪里？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjBU88NibK98crFkxezBicnTa5JCGvrrVdcnrNNcb0QcUZjBLekJJv8EbkRnV2ZyO25rV2NiaWia7c0tW2dib8c6fe0hhOG55mlm7Sg/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 润竹加拿大航空曾因客服聊天机器人提供错误购票建议而陷入纠纷。一名乘客按照机器人的指引，先以全价购买机票，准备事后申请丧亲票价优惠，却发现这一做法不符合航空公司的实际政策。面对乘客索赔，加航曾</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298111&amp;idx=1&amp;sn=fdb840229a042674a5d590b597a28788&amp;chksm=bc2f2f373165069dd144cdec1c80432fbcc29cec5a062b4279348d77e577d7b76ef00e9d762c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 27 Nov 2026 18:16:49 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[口碑逆转之后：拼多多如何打通中国产业带工厂的品牌路？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgWjEM85Y24BRQlTvaQD8qa55Exgk4v5yj75ucSxCiaL7suQsLQFKY5lUV92EafDpsiaJvkraNJEXr5FhYCibOExcSyQNCWFBiapms/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 于曦 过去一年，拼多多正在完成一场极具分量的产业革新：平台不再只是一个交易场，而是深度扎根中国制造、打通消费与生产的核心枢纽。选品、数据洞察、产业带走访、全链路扶持叠加之下，拼多多的能力边界</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298111&amp;idx=2&amp;sn=a34ec0649070973b48e65a570001882c&amp;chksm=bcc5168eeb53abc1f2275b9e48a2876f048aa5723555cca1fe9e2b466d19ade94aab6ec7e711&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 27 Nov 2026 18:16:49 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[“观测未来大会”前瞻 | AI 时代，可观测性将迎来怎样的进化？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNia3j9QEr3pReXW37G8nbk9sC7NeouibgQZ02b2PM5o6JvYREbE9w1vvFv3zFCBsjLw8zcfy1zoRFHiaV45c8rjtLOBKk8CSBgkiaA/640?wxtype=jpeg&amp;wxfrom=0"/><p>当 Agent 开始调用工具、连接系统，甚至承担真实业务任务，企业面临的挑战已经从“系统是否正常”延伸到了“AI 是否可靠地完成了任务”。AI 正在改变业务运行方式，可观测性也走到了新的进化关口。12</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298111&amp;idx=3&amp;sn=35ed01f445247c0ef2830638590862a8&amp;chksm=bc79ee1930754534cbae0b7d2da3ff84368db1036e786884a225bd8d878011b4a8f2e4ee8255&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 27 Nov 2026 18:16:49 +0800</pubDate>
     </item>
   </channel>
 </rss>
