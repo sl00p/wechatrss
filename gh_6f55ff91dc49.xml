@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[我在一台 16GB 的 Mac 上，跑了个数学奥赛双金牌水平的开源模型。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2oq6jPj4cuSXnJ10UiaZvsF13jglbkSYJkBYfV48zuZQuY2jj71aBNPHicghF6ic1emoXSpSq5LAic5NTdpnbTfaVfdO3kxZteE5g/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近，面壁智能又开源了一个可以直接在手机、电脑上本地运行的大模型。叫 MiniCPM5-15B-A2.5B。这个模型总参数量 15B，每次生成一个 Token，只需要激活 2.5B 的参数。① 手机、</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539173&amp;idx=1&amp;sn=56774b0616bbc1089ebdeef5b4501f0a&amp;chksm=f8cac0604a06813185e61e502cba0b42c77683e85648375acae09208df535090a2b0c656c0d0&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 11:02:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2YjbpCegMSDtRSBJNgJL8tcryz4vicTfLUk0dmiaQ9ib0qlym1icTJc5G8keB2KQyGhUlg3mokHaCjpV0zTFYGUSsTFvvibqIwnvVU/640?wxtype=jpeg&amp;wxfrom=0"/><p>GPT-6.3 Astra 模型发布了。它不应该叫 GPT-6.3 Astra，它配得上 GPT-6.5 这个模型编号。当我的模型列表里面出现了这个模型，我第一个发的指令是这个。“现在请你了解所有关于</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539154&amp;idx=1&amp;sn=b705e948bbde3a72579878882215d591&amp;chksm=f8f9af29c3fb8a2c1d6ffc314e88146bf775aa460312baee3f4c604c72616d6ccb2e3dcc3d1e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU3zYj4SJp0V4ibiahmXUEWo03QtSrLohicQA4mcTJ82oPA6SEB1iajANft46SZB8KbfYXENpJJ5cSEUDTqcibN2PaGCMWevDGWQZ0kI/640?wxtype=jpeg&amp;wxfrom=0"/><p>好好好，Jev 模型和 GPT-6 做 3D 的爆火浪潮还没过去。大家就研究出来用 Claude Opus 5.5 做视频。这里提到的做视频不是 Seedance 这类模型的视频生成。而是让 Clau</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537493&amp;idx=1&amp;sn=01e8487dc31156f4756ca85b0f573688&amp;chksm=f89d81082bdd7e1ac6e6e45ab4b7f0889afda5b134009acf49b38fa666bd3838597b5a0a3c6b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 01 Oct 2026 11:07:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[GitHub 3.1 万 Star！开源堡垒机 JumpServer 正式进入 V5 时代。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU1jhSa6aOOYWMch6wVoN6ACbHzpQlDT4PyToa3GiaW6Uruk2rU3xw8JhicW3DAB7Xj4iahpE4q0THYEMahDicO0cs09kptJszib22wY/640?wxtype=jpeg&amp;wxfrom=0"/><p>JumpServer 是一款开源堡垒机，也是一套面向企业的特权访问管理平台。公司里的 Linux 服务器、数据库、Kubernetes 集群和内部管理后台，都可以接入 JumpServer。再由它统一</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537439&amp;idx=1&amp;sn=b9a163563c14af097e993f47703ba2a7&amp;chksm=f8f1c49d505fd869643a52a3d8bd2708c05dc357aca994cfa5f18bdacf0ead8e30225f51e18e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 29 Sep 2026 11:11:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

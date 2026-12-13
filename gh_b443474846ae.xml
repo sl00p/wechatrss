@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Think Tasks, Not Tokens：重新思考 Agent 时代的云计算]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjDAXG5EBWB0AZvZg9OWXSRBZDTTztH4LvDQfefflbRbfDBY9fyqROHtOVrNCd29A6RaDoUsAxYFUYoibVtc3rQZLgdvbzmibs5Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 凌敏、王一鹏 一个开发者一年能写多少行代码？亚马逊云科技副总裁兼杰出工程师 Marc Brooker 在 re:Invent 2026 的 Developer Keynote 上，分享了一组</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299304&amp;idx=1&amp;sn=d10f07abf33b2d90083b63f78244782c&amp;chksm=bc07a6a59116021f65d7562ef14d64c703c532092838941ab740b699faf9c5e6c57cfd7091b1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 14:40:54 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgwjia6X09PvbMBhMibaVa3FBmdTYA7NJae15w4ssfI4cHXMxLN4gEcO9Y7Kajdn9WPUCEcQCnia5wRDXr0O1pfJf86OTpA2n1oss/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜宇琪策划 | Tina如果你在过去一年里认真调过 LLM 的生产任务，你一定和上下文窗口搏斗过：文档太长装不下，你需要切块、嵌入、检索、合并，每一步都在泄漏信息。然后你写了工具调用，让模型通过</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299304&amp;idx=2&amp;sn=404914d6a1a8f165d988722f33e56929&amp;chksm=bc55fb13ce778c520bd23c3b8e0d0a77d4b5c1655bba86bf6cb3d55f174be0a8a04c41a781ca&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 14:40:54 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Claude 写了 800 行脚本完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgQPMexcmYVnYaDIellhHPvYJ5llAxs0EWCDHrBwmLhiafhRJ5LliaicCRMLsFG3ljBPe0hn5HjeNDCDvtglcib2jVERqM6oNwEKzQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Claudio Masolo 译者 | 田橙 Yelp 已经将其 Cassandra 集群从传统的自管 Kubernetes 集群 迁移 到 Amazon EKS。它没有在节点之间传输数据，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299304&amp;idx=3&amp;sn=28028a537096be048822de4f960db6d8&amp;chksm=bc38829fb143644d3f6eb333b1d9a7787866ff76e2acd879a7c3911b7fd9993e3b600e4e57c8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 14:40:54 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgV4cOAVR40DpmL1MSn9JoGaryibc5OLwOHkzDOuwnkhuSoUmSIMgWCjJh7YibLkLPzUA0dXLKKFW7uVHPGpAkVTpOS2I9jB9aibc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Tina “我们奖励智能体达成目标，但它们会不惜一切代价去实现这些目标。”图灵奖与诺贝尔奖得主杰弗里·辛顿（Geoffrey Hinton）今年 11 月曾这样警告自主智能体的内在倾向。在辛</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299170&amp;idx=1&amp;sn=9c6f60f117878c9b82618cafb45d781e&amp;chksm=bc6ec3587f3d9381f440a436c6bbe0e8c64a4911735cef19aeeaec10d6e1a12be4a67a60fb6d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjnbb2CwkxlN3fXZrzhryPSggXSugnQy3kph4ibTdB3Iia6O5L5MkIp3QjiaImbwETvBxJtdZwY5HJwHATibVGtKicCiav79CuQOZce4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Leela Kumili 译者 ｜ 平川 Cloudflare 已经 对默克尔树证书（MTC）进行了测试，并将其作为传统证书链的替代方案。根据 Chrome 实验报告，其中位数性能提升了 9</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298162&amp;idx=3&amp;sn=c75c55625bf15146000ae99e3718d269&amp;chksm=bcdddf031f9d2137b965fdf5e9dbaff8e8d0b2fba18905f1e07634d4a0469728f4059b501e8b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 29 Nov 2026 10:15:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[年烧百万美元后的多Agent大撤退：为什么这位前谷歌架构师年初鼓吹裁员50%，年底却亲手拆掉AI工厂？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNj5LdqSwY2fPqwicJINZENzLhBDicRzS0E7HFucI6JjPoo9kvJDfaXYiabo6eFQkSP2k0riaUNS9xABWWvj0pNpnsL9kTAyXRPdxibw/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜林绮蓓策划｜Tina去年底到今年初，拥有四十年编程经验、曾任职于谷歌和亚马逊的资深架构师、前 Sourcegraph 工程负责人兼畅销书《Vibe Coding》作者 Steve Yegge，曾</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298131&amp;idx=1&amp;sn=cf2368b9d595689d6cd483b676e6e2ea&amp;chksm=bc740f993a5e96b2093fe8ac7835f65d579818182807b6432b766771ba04c858217e9412453a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 28 Nov 2026 10:15:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/lYDricib2fsm6y2cyur1j71rfNiaNjNshdaJ5OibtNLQujtDibky0AHiat1PL3EDht5NekAU4WoArj6Hm4xCe01Pan4N8iamU26bmF1YqEZp7rMePk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 四月何小鹏似乎总在挑越来越难的生意做。尤其在这批互联网出身的造车新势力里，他对前沿技术的押注，算得上相当激进：不仅敢跨界进入陌生产业，还习惯把筹码押在技术门槛高、短期难见回报的方向上。早年，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298131&amp;idx=2&amp;sn=6646495d9444f7c7832749f6bfd4ab27&amp;chksm=bc4dfe31d64aaf15b2a2bf13bc72423bdcd83eac0b0872f4b8a4f7375b5ff3e1ed3ad9fe1d9e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 28 Nov 2026 10:15:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[给AI编码智能体装上知识库，反而更费Token？测完六种方案，文件搜索依然能打]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNia7KkA3w6lmaC5gIytMz7vetjh6fyjHEibremibkUicIj3j1mlhH4dtu6EwCYPdcpxSqfWicZybeJ3zgbiaOicTDjsx6jsQ7SZ6tGiaoI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Leela Kumili 译者 ｜ 田橙 JioHotstar 评估了 六种帮助 AI 编码智能体理解大型代码库的方案。结果显示，在目标明确的工程任务中，结构化代码搜索表现良好；面对需求模糊</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298131&amp;idx=3&amp;sn=82ba55f2c25ed366311de44bf8186b3e&amp;chksm=bcbcf4354b117258015e4a315f56fdf653e59c12f9a7f477b6509a1d9aec96fc41e7ee7a2afa&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 28 Nov 2026 10:15:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

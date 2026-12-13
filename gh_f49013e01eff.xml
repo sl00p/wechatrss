@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Persistent 持久模式：Model 和 Harness 再次交汇]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/3Xrv1bwNrT7RoRsjabAHXFicBibdj82kxjq8Ib3WSWP4GMyaEqg3AQDK2qckTnia51RF23J4Bg15mOFYMR70OUIyHJM7AOkEhN1SZromYqKs0o/640?wxtype=jpeg&amp;wxfrom=0"/><p>今年9月底，我们开源了阿里云智能体工程白皮书https://github.com/aliyun/ai-agent-handbook，初衷是对 Agent 工程领域的发展和团队实践，进行及时的总结。这些</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517781&amp;idx=1&amp;sn=0cd35b9f441a7ccd5bdc88e59c3177c2&amp;chksm=f42f94afdb0fa4c1430f2e0f8ca2b0fb99db975f513e26b5a6af4ef1d9afeccff3469fc8d23d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 10:04:34 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Durable Runtime：正在成为新的 Agent 运行基础设施]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/3Xrv1bwNrT5iaWxbBJh6TcXMEdATkmxKtxTibHwDmnWr0I42DlOTxUyqdE1k3z0icgpIibQ8HarCXqOAibb1RqGVgO3EZJic81ibgBia9ib1vKBbcKDs/640?wxtype=jpeg&amp;wxfrom=0"/><p>预告：9月底开源的阿里云智能体工程书，将于近期升级到V2，围绕持续承担任务目标的 Persistent Agent，重新解构智能体工程。https://github.com/aliyun/ai-age</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517773&amp;idx=1&amp;sn=98d62eac32cef4a9f1e012805c945a4d&amp;chksm=f478cab0c6311ec3ae6820809dd9cc2326bf1c459bd2ba81c17ac8ccaa531f90e189a0440563&amp;scene=0&amp;xtrack=1#rd</link>

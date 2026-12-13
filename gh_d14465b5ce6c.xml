@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[大家都在用AI写代码，我们却用AI删掉了30万行代码]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz9072IqIfFwc7pQEcQJoe6VY4yTh9NuHdCdGby0OHhYtB6OS3oWbuwxu8tUYnLWO1Ql1AjjyY4icoK497AgvSHOC6OiakZUq6uP4yk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：投放平台架构团队摘要长期迭代的工程里，常会出现分层被打破、模块耦合加深、无用代码持续累积等现象，通常称为代码腐化或“熵增”。AI 编码工具普及后，代码产出速度明显提升，我们在实践中也观察到无用代</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810914&amp;idx=1&amp;sn=96c511faf3048a85d0636c221519ad63&amp;chksm=bf319619f900d3d33db606f945307eb9ea9b50885c616152b9a9e34046cc698eb0aa3224b8ab&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 17:58:40 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[微信业务是如何训练大模型的？一文读懂 GCore 训练框架]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz9057rplP3IdiaLkvLV80kQ8nNsich6WEprSuxVrA7LiaVPSaT66YSvXM7GOINQGMorwsUdgGY3JqBicaeia8uomkHJyXxWhD57ickONJI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：微信技术架构部基础架构GCore团队GCore 是面向微信大模型业务的统一训练框架。针对算法流程多变、新模型接入和并行效率、异构设备适配与长期运行等问题，框架将算法编排、模型计算和设备适配分层，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810162&amp;idx=1&amp;sn=882d2ca1456890bf3ea4bb5b940a96f0&amp;chksm=bf4042d96b8b5624dfe3bd5098f114aeb3b38f39c888dbff9fcbdf1690e381a0d7243b73a334&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907ZXdtviaibD9TicY5sQj16pJpwETibJVPSbDzqEyjMcRnJ1n1jML2b38HrK6JlfRwyNPhLHInVdjLlVXG4MGgiaONU8XX0HpvZiccBo/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：yannisyang、ethanytzhou你的 Agent 上线半年了。回头看看——它比第一天聪明了吗？它可能还在犯三个月前就犯过的错。还在重复三个月前就走过的弯路。还在对三个月前就见过的场景</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803847&amp;idx=1&amp;sn=abe5cab137aac47cb042b6baa1a24191&amp;chksm=bf8b14931d8821db2b0b028048c5bedf6a63fee0a54c471165fa84854110af65cee7187aa018&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 26 Aug 2026 17:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[DeepSeek Harness规模化踩坑实录：耗时、成本、失败到底该怎么查]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907aTibbgAnjwjsDfyhxU7rYZYUaXNb2WOQ9UxRzRzZrO4U2icq8KaXoOnF7EeiagPeubTLicbFAARLU7JOAdNmoLy7Z5geVwFBbKWk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：trumphuang一、导语Agent 已经进入不少团队的日常研发流程。规模上来之后，使用方的关注点不再只是单次结果是否正确，还包括三件事：耗时花在模型推理还是工具执行上；Token 消耗集中在</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803822&amp;idx=1&amp;sn=82b4c1b6735d5757e5e0a3288312c73e&amp;chksm=bf147df860cabdab6d3632044b91c441187811afbb81f62d7540c942f6edb62eb869f25635a1&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 24 Aug 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

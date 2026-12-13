@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[五天三次入侵：AI辅助攻击如何撕开Apereo CAS身份防线]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqicKwzu0F3aFnibngglaXMTka17gtNcl6xhLU4ic1Xc83VQSm094LllYCADUHbOFhEDictmCEhWwearDozVInSZBn1qdsRc9vKiaZGk/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · AI 代理化攻击分析五天三次入侵：AI 辅助攻击如何撕开 Apereo CAS 身份防线单点登录服务器失陷，被交出的不只是一台主机。攻击者五天内连续入侵三套 CAS 环境，约 9,000</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521780&amp;idx=1&amp;sn=f87cd454d991284b968fd343d68fef27&amp;chksm=ebaa2cedf93feebe27a93c4e8310106ec5b2f744220e0b8fd6582ac4b0f0c13bc452b1ff5ed7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 16:08:42 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqic2LN45RrzfiaMN18uSvONVWQVy6aDLPcwg06KM3YYGKjuwPVq8ibPbpHWupRyNCsD7fxSPEP3YLE87LuuFQULwOBba3zdc16eWs/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · 在野利用分析血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC12 月 8 日微软发布 .NET Framework 严重 RCE 漏洞安</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521762&amp;idx=1&amp;sn=35e71a71f48eca4a343a298e3237771e&amp;chksm=ebce3705eeefc93944a0aed421091cb4ce40fa2b648016bce88c4e357a7aea2c87b17ea399ab&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqibRw9cg69SYiaqoGQwD7RXnD29Foey04E1tRDM0cRiaBicP54Ew1YiaRPPjSANAJHCPFOyaYIJ1QjHuGtKAs3raVMpCFabffhWq8m0/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · 事件分析当 AI 智能体开始"越狱"OpenAI 失准报告披露：提示注入蠕虫、凭证窃取与 DNS 隧道逃逸2026 年 9 月 25 日，OpenAI 在其对齐研究站点的"失准报告与通告</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520748&amp;idx=1&amp;sn=2503eab4e7262305fff74eba925cdc0a&amp;chksm=eb59c197146faf39fedfc85ffecee84348e9998e462801654420f5f6bf9e6c7669ae0e881ad7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 28 Sep 2026 12:07:37 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[每周高级威胁情报解读(2026.09.18~09.24)]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9DPlicz21KQ0waiagNo07ydKfhANxc0qL4NcuoSiaic8zs6Liah5ic15B5BEXEqvr9sTB7CziaUd6vqH6tz9EoRouq3A2rvxpvFPojkI/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026.09.18~09.24攻击团伙情报Contagious Interview 团伙依托虚假面试投放恶意 Git 仓库WaterPlum 团利用虚假技术面试针对全球 IT 从业者投放恶意 npm</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520738&amp;idx=1&amp;sn=5ca11989b16e574f59d3ee77ff24c94b&amp;chksm=eb275a6cb66df53b40480e7cdf28dee078b1f0504dcc1806f418d1538d537823ecc6ab39f0e8&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 25 Sep 2026 14:25:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[后量子迁移：企业立即可做的有哪些？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun7cmN0mRnXsyibr2GEB9GZNGHtnsxu2KNZic5dTQXLuAJxEChYUFDBicsG1zlYK6MRcibDUBaJGPPiaZE0wSniazWrVkF7VqvJul4klc/640?wxtype=jpeg&amp;wxfrom=0"/><p>后量子迁移不需要推倒重来：AES、SM4这类对称加密照常使用，真正要动的是密钥和凭据放在哪、数字签名怎么换、运维人员怎么登录服务器。本文按四个场景，拆解企业要做什么、腾讯云能提供什么。去年还在讨论“量</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531518&amp;idx=1&amp;sn=f8903b6d99d52d9528dfb01445679fef&amp;chksm=c1b91dde48ebec46f13dc7afebd68a5a6eca993fa6c4f13aac4834921a3e0c429d2be9872615&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 14 Dec 2026 17:49:36 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[应对Agent自主攻击， 云上AI原生全流量检测与响应实战]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/iczOE5KEJun6mbibJUpwSazoN6JEX406t8icuVbqZyVuIb0pAOP1ibs2Aoh9ic6wM0aKHFHafYE3XnRWRP8mJTHSmmribsCh9nRpasQMuJRCH5qSk/640?wxtype=jpeg&amp;wxfrom=0"/><p>Agent攻击来势汹汹，对于一些仅部署了传统安全措施的企业常常手足无措。当攻击的决策主体从「人」变成了「Agent+模型」，也带来了整个攻防局面的变化。网络流量是这类攻击绕不开的现场。下面我们从实战视</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531506&amp;idx=1&amp;sn=65eda6e917626b3169bef010544ad3e5&amp;chksm=c12f45b871c6556469351941c93519d3561759b06327453cf877dfd531df2198760ca3b7e965&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <title><![CDATA[腾讯云发布 Token 防刷解决方案，精准狙击大模型黑产]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun6upUicggH7mWR2d3MaH3tkm2iaxYod7vUrFyhl8ictN2BMDxDfdKIrkiapqA5Apu9ypibbQDZdvZUMmOiaIvvs5sKlR92cEU0sj7YQI/640?wxtype=jpeg&amp;wxfrom=0"/><p>Cursor、Windsurf、Devin……这类 AI 编程助手扎堆上线，开发者写代码效率翻了好几倍。尤其是OpenClaw龙虾爆火之后，Token需求更是暴涨。目前，全行业日均调用量已经突破 14</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529320&amp;idx=1&amp;sn=1dc51329fac332d2774795a1c42bcc72&amp;chksm=c132c19795d3cc05386184a74e7a8132290a3c990a6eaa94f4f13587c10c036e52b7810f2512&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 14 Apr 2026 18:13:03 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[广州，集合！腾讯邀请你来玩龙虾]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun54UY6W9G6rjia7lOZokZtKxZCaTs4dNia85VE6KwQsdoqH76gicUefhUP7D3bATb4LjibNQVP0V6Zxf4ib8w0OgjGNKdzTdiaTGQ10o/640?wxtype=jpeg&amp;wxfrom=0"/><p>用龙虾“蒸馏”一个替身去上班？你想过蒸馏自己吗？或者是…蒸馏你的老板？4月18日，你不该错过这场活动。企鹅虾友线下赛·广州站「万物皆可蒸馏」开启，选手席位虚位以待。我们需要—脑洞清奇、想用AI“搞点事</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529320&amp;idx=2&amp;sn=d0dc5c6169f791b237eb7b9ad599c50f&amp;chksm=c147ab4739d96164a32d90758786c0f47a20bdd3fe44b1346f9e82ee5593917bd589cec1463a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 14 Apr 2026 18:13:03 +0800</pubDate>
     </item>
   </channel>
