@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[iPhone新沙箱逃逸0Day漏洞曝光，iOS 15至27.3全版本沦陷]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2nqNFe3H6kKbzIRuhib6XA7xP5pcz402XCmF3s9BBPVnJB7BgJ16llrvHuJmibaAJmba0vLBvIIG2RM9YPG6HiaUXPjGdNLnHiavw/640?wxtype=jpeg&amp;wxfrom=0"/><p>安全研究员Simon Münch（网名为lostfnm）披露了名为Hotd0g的iPhone新0Day漏洞，该漏洞影响iOS 15.0至iOS 27.3 RC版本，可让恶意应用读取、修改原本受沙箱保护</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353085&amp;idx=1&amp;sn=89f8c565c70a11e9a4934b04171cf095&amp;chksm=bcef56f02632d97d8e3e600920e64d506500c1e2b27cdd8f44fd062c1b45f97b2e81d3b0e563&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[CISA预警Vite编码不当RCE漏洞，漏洞已遭在野利用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0sYHu4iaR0gK7oQCzuOldPHIibMB4ftYyop0GpPo0V0RicibjicNNiaqk0IVuk4CkYKvXs3upawVquXaGsm7Dc6ficcR3P3VjaQlknyE/640?wxtype=jpeg&amp;wxfrom=0"/><p>美国网络安全和基础设施安全局（CISA）发布预警，攻击者正在利用Vite中的严重RCE漏洞发起攻击。Vite是开发者用于构建、测试Web应用的常用工具。2026年12月11日，CISA将CVE-202</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353085&amp;idx=2&amp;sn=0c49e5aa82c75324451683706602aac7&amp;chksm=bcda03be9d51e802af7403cbc5ee0e850652a4c78a52ca2f625bccf679255a7d41edb89e6fe1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AiSOC发布开源AI安全运营中心，AI负责调查人工最终决策]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3OPCyOI3ic5llClMpCyWkZjknKRdibv9s6iafeAicHkjpnzHTqIfCbkOLYa9huacTKH51FrIVOsIcvqF1Jzk37ehS4Eg9UNI5spD8/640?wxtype=jpeg&amp;wxfrom=0"/><p>AiSOC是一款用于搭建安全运营中心（SOC）的开源平台，借助AI Agent对告警进行分类、归并与调查，并完整记录其工作的每一步，供安全分析师后续复核。它还可接入企业现有安全产品的数据，对照检测规则</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353085&amp;idx=3&amp;sn=76edb27ed8b9d4ebbcce216a81d5e0be&amp;chksm=bc5b7520b29b57fc1b64b4ecff3668c4f323644771ab5d5658bc80eddee907b446476c68869d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[近期网安事件频发，暴露跨领域监管短板]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1Ff5pyGMPTG3YoG60awiayBibcKrbd4Zt0Awk2F9ehwLIibNOEiaib5k2uOzddlM6yCpoTdzuYT6vTaPY4dcyTwohfhPGLOHpZALJA/640?wxtype=jpeg&amp;wxfrom=0"/><p>英国网络安全与韧性法案接近定稿，仍有大量完善工作待推进.今年9月，就在上议院原定就网络安全与韧性法案（Cyber Security and Resilience Bill，CSRB）进入委员会审议阶段</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353085&amp;idx=4&amp;sn=2a5428559eac626a11479cc34ad593d7&amp;chksm=bc2a45be6854ae31e74fbc155fad88c66de739704a60d63687c13e5f883302cffb54b49b1edc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[微软曝光ShadowWraith后门，攻击者可远程下发C#代码并在内存中执行]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2JezvEN0t065Q9pzkeeNVeDcCuNVRqQibclcD08E2mn3TOSSeEvyEutxTUFPkwYJrCYibwWWtsn8uH4e7nOgViaUicLAAJxrhd91c/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01攻击者属Turla子集群主要针对亚中东及乌克兰网络微软日前披露，疑似隶属于俄罗斯Turla间谍组织的攻击者正在使用一款名为ShadowWraith的Windows后门。该后门可在受感染设备</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353027&amp;idx=1&amp;sn=ab403113c0c33e1bb5be4c41f4d63a38&amp;chksm=bc1d7177a0ce653b9e844e0fc9d05d638c940b776a6b8af283746fb7a43c5bb1f56be47fddd7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2ovoTZl6280XY2MyDNoANt6qrwGJJuHfEso4Hhsl2ibUUhWTIrkN2OmUZN3hTmkqXRfvNfSpMRKkQF4ibyZicmHHGibPgib7x1K7Sc/640?wxtype=jpeg&amp;wxfrom=0"/><p>攻击者在两款上传至Hugging Face的AI模型中植入了Windows平台窃密程序，随后篡改模型文件，让模型主动诱导用户运行恶意代码。这些被篡改的模型仍可正常响应用户提问，暴露恶意行为的破绽是回复</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352198&amp;idx=2&amp;sn=b76dbb54a6d0e94f1d27de951f1a1431&amp;chksm=bcffd918af7616f2263528fcd3985f146e3bd5c6edd4dc857ca1b22c292136f4903436ba549c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 02 Dec 2026 20:10:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Claude发现NIST后量子标准理论攻击，部署暂不受影响]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX35hBpwbTKrSX9BHmFjgRQksNxrW7mF5LwIvOlmSVENqj8l7yr8qBhCL5K2iax05ibiayo9BLUfc695EHfia2UUNfwB05CgfoiaaGrU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Anthropic发布了一项基于尚未正式发布的Claude模型的研究成果，识别出一种理论层面的量子攻击路径，针对NIST两项后量子密码标准底层的部分数学机制。该研究并未给出破解当前实际部署参数下任一标</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352198&amp;idx=3&amp;sn=4148778f9190be717d3a66ae949af335&amp;chksm=bcb732f9b760b3028307602a9e076873d170fd338800ec47dd340c3c79e5e6835e11245a8852&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 02 Dec 2026 20:10:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[新型usb2shell漏洞披露，恶意USB可获取Linux root权限]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2Xk6rGcZaF1bub8M1o3eGHic3SXMBB3D1XQKGwhHr9NIgbbeQe7ib2hQIxURtNIicPC6WricwUaB1DcA7ibicDibof1vQcM38BzO9msg/640?wxtype=jpeg&amp;wxfrom=0"/><p>恶意USB设备可让未打补丁的Linux系统以root权限执行命令，root是操作系统的最高访问权限层级。该漏洞名为usb2shell，编号CVE-2026-98232，触发时机为Linux内核自动检测</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352198&amp;idx=4&amp;sn=2b4ea1d71a3bd211aef6182013199fc7&amp;chksm=bcb9853314dddab220073969c41288567cc20c98f09fd30a3bb1178ec780287796b7f0954911&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 02 Dec 2026 20:10:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[暗网兜售One-Click谷歌账号劫持工具，多款Windows 0Day在售]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX39DvMRfWF6EEstZlSlYwM0EmR98E73diaAfDlaRyxQ36SzicAtYMtSzWCz7zXZtRCCFCe7piauvhsbaHicvcDEkpx3NDegngSLaGc/640?wxtype=jpeg&amp;wxfrom=0"/><p>一名地下卖家声称，用户只需点击托管在谷歌合法域名上的链接，即可劫持对应的谷歌账号。其他卖家则在兜售所谓的Windows 0Day，其中一款工具据称可以在保持微软Defender正常运行的同时，阻断其更</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352110&amp;idx=1&amp;sn=f142e25e7cbc4e422ac81bf566c4928a&amp;chksm=bc0f75f0e965571535e2840a54a14e0a01ab83ceec1c775f0b223b9e9bdfba22eb6f0fface97&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI辅助攻击关联服务器暴露，含73.7万张被盗支付卡]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1ibOjvmX4wVOkgDgpiaovCfr3rsWQvHN09F1V7SIsnljibdQNNefGaib1H22yavWCHtngvFu0NhfoiaTb97aaD06wic9Ib6ODYwqxbM/640?wxtype=jpeg&amp;wxfrom=0"/><p>SOCRadar披露一起AI辅助网络攻击活动，攻击者入侵多家支付处理商，共导致737793张支付卡数据泄露，部分卡片附带CVV码。Part01研究人员发现攻击者暴露服务器含73万余张被盗支付卡一台暴露</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352110&amp;idx=2&amp;sn=79cf88af0bdf451557f39a07473fcec3&amp;chksm=bcb8ae59af85705c47702e23623d3707e55f19b58f23128cb90d5732501869cbe9f825c8a995&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

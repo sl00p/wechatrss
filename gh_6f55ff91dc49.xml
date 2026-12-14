@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[本周 GitHub 上贼火的 6 个开源项目，有几个还挺硬核的。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU0s4ckQOpzEzdIpnI4cNKu62k0MF8t8pvXDf16fNyuvL6E7RxmtHdX7kka3UskX5S79JMMC7aBiauog6OaaxNg5Me8S2n0ib89J0/640?wxtype=jpeg&amp;wxfrom=0"/><p>01微软开源的 Harness，只模型一个工具FreeHand 是微软开源的一个 Agent Harness。它的设计理念挺简单的，多相信模型的能力，少给它加点护栏。比如，搜代码给模型配个搜索工具，改</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539178&amp;idx=1&amp;sn=2ea348a54185bf7f6e1a289dc07709a5&amp;chksm=f8182a8e68ab890bed97d354bc04bb11177349b24ba22da23246f03cec53e0f204e07513effc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 12:04:47 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[我在一台 16GB 的 Mac 上，跑了个数学奥赛双金牌水平的开源模型。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2oq6jPj4cuSXnJ10UiaZvsF13jglbkSYJkBYfV48zuZQuY2jj71aBNPHicghF6ic1emoXSpSq5LAic5NTdpnbTfaVfdO3kxZteE5g/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近，面壁智能又开源了一个可以直接在手机、电脑上本地运行的大模型。叫 MiniCPM5-15B-A2.5B。这个模型总参数量 15B，每次生成一个 Token，只需要激活 2.5B 的参数。① 手机、</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539173&amp;idx=1&amp;sn=56774b0616bbc1089ebdeef5b4501f0a&amp;chksm=f8cac0604a06813185e61e502cba0b42c77683e85648375acae09208df535090a2b0c656c0d0&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU1SeqvWXWZIicT5GhITKtNpDkibN5VmhYop0eOxcibqhLniaE24MYSzelbGYIEkBqc7iawDGgiacm5CbXibEP3NZDNYGH3FZmZKAictXzs/640?wxtype=jpeg&amp;wxfrom=0"/><p>现在，做一个产品 Demo 确实简单很多了。现在什么产品火了，稍微拆解一下它的技术路线，找找有哪些开源的组件能攒一攒。然后把能找到围绕这个爆火产品相关的重要 Context 一同丢给 Codex。打开</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537495&amp;idx=1&amp;sn=803c312533d9b69a993cfa4e89cc5ee2&amp;chksm=f880ecf25f099d0244caf75d4d03c8c9664fc562ade41897f827f543648dde2b4ffeb95e9f8b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 03 Oct 2026 10:07:36 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[用 Claude Opus 5.5 做视频堪称一绝，外网已经玩疯了。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU3zYj4SJp0V4ibiahmXUEWo03QtSrLohicQA4mcTJ82oPA6SEB1iajANft46SZB8KbfYXENpJJ5cSEUDTqcibN2PaGCMWevDGWQZ0kI/640?wxtype=jpeg&amp;wxfrom=0"/><p>好好好，Jev 模型和 GPT-6 做 3D 的爆火浪潮还没过去。大家就研究出来用 Claude Opus 5.5 做视频。这里提到的做视频不是 Seedance 这类模型的视频生成。而是让 Clau</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537493&amp;idx=1&amp;sn=01e8487dc31156f4756ca85b0f573688&amp;chksm=f89d81082bdd7e1ac6e6e45ab4b7f0889afda5b134009acf49b38fa666bd3838597b5a0a3c6b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 01 Oct 2026 11:07:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

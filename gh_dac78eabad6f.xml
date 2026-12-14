@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[别拿LLM做选择题：从23s到1.7s的Jev判断层工程实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr4Tfk06W4TWX6Q1K2CWIxlcz53fyJ5hxtsq2VQqdVBS8qsejPTxnAJxnj8b4cS9fyanibjB3ec9vGkzw0EhgwpRYYzpqUaK7Thw/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告在 AI 决策驱动规则执行引擎的业务场景中，我们面临一个看似简单却困扰工程团队的问题：如何让模型在有限</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698611&amp;idx=1&amp;sn=958b2a45ea65db6d258c42d6c012b835&amp;chksm=eb4e20193893d1b3aa47a10fb5bb02dcbbab02909c8a2aa9c6f0bdbc572062cdcffdae8742cc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 08:45:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[一文读懂RPC工程：一句welcome背后的门道]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr44O39k5PZBibYDoj6wW4zs5NF4f52LyIGxKCsPsIe7gMVjpmokBpYcjzGIWVnfDQ8GWSAlrgrUN5ksk5OFPfGlqmDKxAxRYqro/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告我刚入职时写过一个很简单的 Demo：客户端传一段字符串，服务端收到后，返回一句 welcome to</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698607&amp;idx=1&amp;sn=791e82a81ce7cfd547e86b8f248e823f&amp;chksm=eb0aef31d2ce38445d1ed24c7594b427bf36c0b8a4d8bee28267b4b8842a6d65b635a2af2eb8&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr6zsHH8MJqpJdGI0C2iac1kjHrslKSJuDB7sx5tROXwF5IRuLn0HN8EpGFWhYhiaxo35YI6nPBhuY7pCSn3TTMiaUD1xpjBgwUibiaM/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告01故事还是事故：不到 5 分钟，1000块没了？我们产品同学在体验 DeepSeek Harness</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697414&amp;idx=1&amp;sn=3672d692ba91de5791a6cff902c4484d&amp;chksm=ebb863056a70f099b9f697ce622eecfbc64b17f2fa625ed85fde6c6445c9861061ca2754538c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 09 Sep 2026 08:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[OpenClaw 2.0：欠下的技术债，这次连本带利还清]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr4IiajicTlIVEPG7XH8VoS7whIOYGmJ4N8kYoVpOheg2lvqKZKBoRw2cr5JtE6WsiczLNUrNwibGxFNBI0LMXQzUTvOiaYodpSoLvZM/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告从 v2026.8.1（16,000+ PR、933 位贡献者）看个人 Agent 运行时如何从「能跑</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697390&amp;idx=1&amp;sn=40ecd2699a6b707996e262b662b25d53&amp;chksm=eb6e80e682f94067d3ea34837e38e6850d8a62d187e3034d3828dc6598e7abc3f123ece50f43&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Sep 2026 08:45:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

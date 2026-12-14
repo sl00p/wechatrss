@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从 DXE 阶段到内核执行前一刻的钩子链设计、踩坑与调试记录]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2xRUE19TmXNnFWDK5Iia8FCqo4y428S5bgVcXRzeB27JAic22enAgF9VF0hB8voiaPpoBeSdKOp5f7HcZeZRWviba7x1PtKYNKdSs/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、背景：为什么做这个项目做 SandboxBootkit 之前，我已经把两个经典 UEFI Bootkit 过了一遍：Rainbow（Hook ExitBootServices，最终 Hook 内核</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625366&amp;idx=1&amp;sn=c740726e62669446ef6655f96bdc40c0&amp;chksm=b0c7148213a7a2cba58e0e5a77c0b7887b33b45097bd13f8a730a8bcb992a06eb5938a95a966&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[300余台服务器遭查封！国际联合执法重创 Akira 勒索软件组织，超300万美元资产被追回]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2U4eKqqNmSZGCAW2CVZiaJnKbwLma6j0IB8a1yTotCa53Gwcm7JqRcvyOkWUibZbOvVv8eXKV617NnQhmbkP54tTnjibQewEP9vI/640?wxtype=jpeg&amp;wxfrom=0"/><p>国际执法机构近日开展代号为「Dystopia」的联合行动，成功打击臭名昭著的 Akira 勒索软件组织，查封或中断其运营的 300 余台服务器及域名，并查获价值约 300 万欧元的加密货币和法定货币。</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625366&amp;idx=2&amp;sn=3412592d1ae87a1566289bbc4555a2ea&amp;chksm=b0a8e778a3b987609537e862ecb5d0a4de89b129999e73afd0107e9d45cd2a0409450d6fc4aa&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[开放报名！CAINIP：AI原生基础设施安全专家认证（首期班）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1620f9KF1I4r3L5ozbtuicUO66B1h4IeAuf1JBongvh2LficUrY89UMb6Lqog4Nz7RJ7TVlVv4Wwpf3WjzVKtt12bpBtu3Er7icY/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI安全正成为新的能力要求，你的知识体系跟上没？CAINIP AI原生基础设施安全专家认证（首期班）正式开放报名！培训报名入口首期优惠¥4,240/人（原价¥8,480/人）扫码查看课程详情https</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625366&amp;idx=3&amp;sn=f8c334d13495f5d38ae635a1a2ec3da0&amp;chksm=b0c07a17e4595b7f13e88738152eabb0d0139c003685de4db4a1ab6b5212c8eecf1a026040f7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[利用侧信道绕过Windows最新KALSR]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0WEbZibqOnWtGbRJ2ia2qcuGnCF2QFbT3URMrAHcpN2sDqSh4QrVSpPBR5OPOClPuXI6H8awEJGJclFr3MticS0MOg6MHl2epGoA/640?wxtype=jpeg&amp;wxfrom=0"/><p>1. 什么是KALSRWindows 自 64 位版本（Win7+）起引入KASLR。开机时，ntoskrnl.exe 不再被加载到固定地址，而是加载到一个随机化的虚拟基址上。这样做的目的很简单：假设</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625316&amp;idx=1&amp;sn=65bd82ff6d6f29ca5f7d464c7931102d&amp;chksm=b081459444b77731a08eb1014a8362905404e39dc800091f3d6292f68736cda3112b808489e7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2HIqC5EsMIagC9MOfLzQ2obsEIajWkOPz8Dq2Xd8Q4RkroL40WYFyzxm5abWSghzJHS1iac4dbaJRG9BTCZeUHH8m7msQsg2eI/640?wxtype=jpeg&amp;wxfrom=0"/><p>环境与工具准备00分析机为 macOS（自带 objdump 对 ARM Thumb-2 支持不完善，后面会踩坑），因此准备了一套 Python 逆向环境：# 1. 建立隔离 venv（managed</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624469&amp;idx=1&amp;sn=2e7177caf3512cc48b017ce1b7b4a94b&amp;chksm=b0801cdcf75ebde63c6f7756cd87ddcecb4f36d9785a610bd14dc51b5283ffa01055605900fc&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 24 Nov 2026 18:00:37 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[蓝牙漏洞可远程操控拖车刹车！Elecbrakes控制器曝出3个安全漏洞]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K112kQFbz9mPAKp9mibXuzsicneTEkmI8y0yB8K4T1ibr27yeLXFfKRarrenIbj098nbsqKbv37NdjSKX9AZUmtU3ltrMVPnib9gqs/640?wxtype=jpeg&amp;wxfrom=0"/><p>安全研究人员披露，Elecbrakes 拖车制动控制器存在多个蓝牙安全漏洞。攻击者无需配对、PIN码或驾驶员授权，即可向存在漏洞的设备发送制动指令，远程施加、调整或解除拖车刹车。其中，两个漏洞的 CV</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624469&amp;idx=2&amp;sn=b7a0d3b9967279314e6416742e39397f&amp;chksm=b0da93bdc7ba785144b4a9318f8973bcb06f29c32025044599ab9cd3a5c72ff6f7b43ef71227&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 24 Nov 2026 18:00:37 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[『本周更新2节』冰与火的战歌：Windows内核攻防实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0YbujPnu9sg9oyiaXRJWeKSvNVCW4ljDg56S7hgPVvibw49jNvoL1ngg5zVLdjVOARxfVzsibFbDP5IQB7dgwkibicwdwOKOkibu3MA/640?wxtype=jpeg&amp;wxfrom=0"/><p>彩蛋课堂：syscall的有效对抗-进程级“SSDT”监控本周更新在技术迭代如潮的今天，Windows内核依旧是系统安全与开发领域的“兵家必争之地”。它深藏于系统最底层，掌控着内存管理、进程调度、硬件</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624469&amp;idx=3&amp;sn=d2407b3ba661ce4229a849528866dfee&amp;chksm=b0a6788dd4a39cde47a54788eee46f57704921df41254940e653a7cceea4da5e64b7f0a414ba&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 24 Nov 2026 18:00:37 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[你的技术修炼到什么境界了？看雪社区全新会员等级成长体系2026版正式上线！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3u2GyugiapVNG7ZZoAvXicDTbKBic8QFLiaz15SnFBWKbvHLA6XZ4ZEkhCyYQaH2UtwEZasda6qfbxltJNT7c9Gia2fpqm40BrBdUY/640?wxtype=jpeg&amp;wxfrom=0"/><p>以技术见实力，以贡献促成长！亲爱的看雪会员：如果说网络世界是人们精神世界的延展，那么看雪就是这个世界中一片孕育技术与思想的土壤。从2000年至今，看雪始终致力于为广大安全技术爱好者、研究人员和开发者提</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624444&amp;idx=1&amp;sn=be9d0ff2751898d436da2b4f61e3474f&amp;chksm=b0511afab5f896930fc754c0a1bcfb1538297651239e81ebdb6a2938ec74e2d6408bd4fb3cbc&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 23 Nov 2026 18:02:04 +0800</pubDate>
     </item>
   </channel>
 </rss>

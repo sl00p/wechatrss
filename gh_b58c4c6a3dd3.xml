@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AI 攻击进入爆发期，云访问密钥面临哪些风险挑战？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun4fdtNYVibAAICpud5TvPJFyNdBPS5nvm0HjFZ5xdmDT6Ut7BDWEnZnjKOcRWwQ86XYxFE6ax7W47aYiaggzeicrCsaImwgzrMHZE/640?wxtype=jpeg&amp;wxfrom=0"/><p>在ARTEX、CyberStrikeAI、REA等自动化渗透测试/逆向工具的加持下，攻击者已经把“漏洞入侵／逆向客户端——窃取凭据——接管云平台”串成一条自动化攻击链。窃取到的凭据往往在数秒到数分钟内</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531540&amp;idx=1&amp;sn=f52ec586b8032b8288bd211826febe8b&amp;chksm=c180be4d6b462471bb2fb92fc0fc8bd561023121a3a2255c6f89be8e584f67c711e4e6b3fb1b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 18:16:05 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[后量子迁移：企业立即可做的有哪些？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun7cmN0mRnXsyibr2GEB9GZNGHtnsxu2KNZic5dTQXLuAJxEChYUFDBicsG1zlYK6MRcibDUBaJGPPiaZE0wSniazWrVkF7VqvJul4klc/640?wxtype=jpeg&amp;wxfrom=0"/><p>后量子迁移不需要推倒重来：AES、SM4这类对称加密照常使用，真正要动的是密钥和凭据放在哪、数字签名怎么换、运维人员怎么登录服务器。本文按四个场景，拆解企业要做什么、腾讯云能提供什么。去年还在讨论“量</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531518&amp;idx=1&amp;sn=f8903b6d99d52d9528dfb01445679fef&amp;chksm=c1b91dde48ebec46f13dc7afebd68a5a6eca993fa6c4f13aac4834921a3e0c429d2be9872615&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun50jX3mDtQhM90OsP0OvgsJdicorz4GibfoN7arFgkca8ts622HJPQxDXVrGyicVjhHpYZEaenGd3oXClty54t9QdyiaBiaf2iaPcNkg/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年4月16日，腾讯云安全团队捕获到iOS 漏洞完整攻击链样本，并发现在 iOS 高级漏洞利用工具包 Coruna 之上运行着一套名为 Plasma 的模块化恶意软件框架，其背后运营团伙以大规模</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529328&amp;idx=1&amp;sn=b5070c832878090cb2f5a75c5ddde44a&amp;chksm=c1ad4893c0051bdd04f8c4bdd56307e3e8ea3ea840f71dbf4b261d815facd7ca15aec01da67a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 16 Apr 2026 18:48:20 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[腾讯云发布 Token 防刷解决方案，精准狙击大模型黑产]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun6upUicggH7mWR2d3MaH3tkm2iaxYod7vUrFyhl8ictN2BMDxDfdKIrkiapqA5Apu9ypibbQDZdvZUMmOiaIvvs5sKlR92cEU0sj7YQI/640?wxtype=jpeg&amp;wxfrom=0"/><p>Cursor、Windsurf、Devin……这类 AI 编程助手扎堆上线，开发者写代码效率翻了好几倍。尤其是OpenClaw龙虾爆火之后，Token需求更是暴涨。目前，全行业日均调用量已经突破 14</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529320&amp;idx=1&amp;sn=1dc51329fac332d2774795a1c42bcc72&amp;chksm=c132c19795d3cc05386184a74e7a8132290a3c990a6eaa94f4f13587c10c036e52b7810f2512&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 14 Apr 2026 18:13:03 +0800</pubDate>
     </item>
   </channel>
 </rss>
