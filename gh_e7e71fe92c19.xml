@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[游戏逆向入门实战：PvZ 阳光内存与指针逆向全解析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K10z901m2IjPsChB1t2kuoPdEymuDBIpLWPUDmHDiad1BC4l8dljRCia6Kjib6brsV409t39J9wmFG0LfWjLVLkpnsLTg1zbMaFPU/640?wxtype=jpeg&amp;wxfrom=0"/><p>“本文仅供游戏安全技术学习与交流，请勿用于商业用途或破坏游戏平衡。文中涉及的代码仅用于本地单机游戏《植物大战僵尸 v1.2.0.1073》的逆向练习。”一、使用工具1. Cheat Engine(CE</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625394&amp;idx=1&amp;sn=db2395ac609cf99c34dfcca23dbdda29&amp;chksm=b02505b7c5ef9fda20173837deb156345ffc895d279961e9fcc6b3b6e08701f489c127fc910e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[潜伏24年的Oracle数据库漏洞曝光：无需登录即可执行系统命令，CVSS评分9.8]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0w2gdP1DJ0dYTX1prjJLs89Iiaq43ZkwYhTBbkO8MzsWVQys3RqcoBQQF6E8jQ9ZYEb2DBs8lrn42276kjZibMeB7bt6vy3SEsQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，研究人员发现Oracle Database中的一个严重安全漏洞，攻击者无需数据库用户名和密码，即可通过网络请求触发漏洞，在目标服务器上执行操作系统命令。该漏洞编号为 CVE-2026-12750</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625394&amp;idx=2&amp;sn=0ce8e5c9174a01eda5ac39300c893f0a&amp;chksm=b06c3c9ea7a19db974f4c98172b8f39914b1a7a768476d003992e312ae915425daa461dd4c6b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[检测大全：Android 检测对抗源码级实战（配套3大自研工具）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ItbR3fcsibiaONcwgiaYvCOgtJXLR05MtfJwgmQYvUbamHPklcry0An8DP5yqxCbPZZabFnkfMFgrX5TMGwYsYib4CY2kRVjkacQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>-写得一手 Frida 脚本，却屡屡被加固检测拦截？-网上找来的绕过方案，没过多久直接失效；-遇到 DexProtect、Promon 这类企业级壳就束手无策；-只会打地鼠式修补，不知道检测究竟从何而</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625394&amp;idx=3&amp;sn=18a59ba49133b602bb4a4cb2e49464e1&amp;chksm=b09e565c0452adbace04b491ffb14736dfa8b48c39ae611d5d0699bd82f29576b8c945925ed8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从 DXE 阶段到内核执行前一刻的钩子链设计、踩坑与调试记录]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2xRUE19TmXNnFWDK5Iia8FCqo4y428S5bgVcXRzeB27JAic22enAgF9VF0hB8voiaPpoBeSdKOp5f7HcZeZRWviba7x1PtKYNKdSs/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、背景：为什么做这个项目做 SandboxBootkit 之前，我已经把两个经典 UEFI Bootkit 过了一遍：Rainbow（Hook ExitBootServices，最终 Hook 内核</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625366&amp;idx=1&amp;sn=c740726e62669446ef6655f96bdc40c0&amp;chksm=b0c7148213a7a2cba58e0e5a77c0b7887b33b45097bd13f8a730a8bcb992a06eb5938a95a966&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3ibr6noibyQOGxWfZElLjr6YBuibWYjibKHFHNmzgoG6sqQ7MibichcjXru0ia4k3HnoPO5bn3XKkBiaBSmyEvgoyP2Gp1KTYkPU0D4cs/640?wxtype=jpeg&amp;wxfrom=0"/><p>用一个 7 分钟、1 台虚拟机的冒烟测试，换来一条完整闭环的证明：内核源码 → Clang AST → LLM 推理 → Syzkaller 描述 → 常量提取 → 编译器校验 → QEMU 里真的执</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624483&amp;idx=1&amp;sn=a5eaccabf7e23f1ba54574ce1b3ee9a3&amp;chksm=b0fb13c4123b7ba3ce9f45ecc0ebcccc40f06fe8dcc5552cb3b209f4d9d190a1c84e0534eaff&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 25 Nov 2026 18:04:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Palo Alto 确认 Fragnesia 漏洞遭在野利用，攻击者可获取防火墙 Root 权限]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0jxJERtL9XYFK0mpEU2Mavlpz0xeKicxfibdygAVIiaDmbg0nc3z6KgVzXAmou5Nb7oLHJQR21O8vwZ7GJ5brlf9jibgxYWdXXRcc/640?wxtype=jpeg&amp;wxfrom=0"/><p>Palo Alto Networks 于 2026 年 11 月 25 日发布安全公告，确认攻击者正在利用 Linux 内核提权漏洞 Fragnesia（CVE-2026-46300），获取运行 PA</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624483&amp;idx=2&amp;sn=13a8727ea8f92e5c6a13ae495432be1b&amp;chksm=b00b1e4fe66e400b2f62f7c00e6b47cdc0e92c10cfd72fe86ae0b8714f7dea00353ca7643197&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 25 Nov 2026 18:04:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[欢迎报名学习 | AI驱动的Windows内核漏洞挖掘与Fuzzing实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0AGRUIZw5yaRTv129o0ETDicrDciaItOic4rH7xJlibZIeofC7uzu4F72AEAR55tf5icsFWbeUNxXXLKnL10sun3ylY8rFqS2kP7xw/640?wxtype=jpeg&amp;wxfrom=0"/><p>做Windows内核漏洞研究，你是不是还停留在：一个人、一套WinDbg，靠经验、靠运气挖洞？一周的审计工作量全凭人肉硬啃；AI给出漏洞假设，但分不清哪些是真相，哪些是幻觉；Fuzz跑了无数崩溃，却很</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624483&amp;idx=3&amp;sn=3723101ea3a6f504a567a71372f27b0c&amp;chksm=b0d95433fd46c4df27df462e37025818fe21ec732f7f9d0332a102ec6b9e735dd0b257e69e3e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 25 Nov 2026 18:04:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[攻防世界 GFSJ0508「黑客精神」- 逆向分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2HIqC5EsMIagC9MOfLzQ2obsEIajWkOPz8Dq2Xd8Q4RkroL40WYFyzxm5abWSghzJHS1iac4dbaJRG9BTCZeUHH8m7msQsg2eI/640?wxtype=jpeg&amp;wxfrom=0"/><p>环境与工具准备00分析机为 macOS（自带 objdump 对 ARM Thumb-2 支持不完善，后面会踩坑），因此准备了一套 Python 逆向环境：# 1. 建立隔离 venv（managed</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624469&amp;idx=1&amp;sn=2e7177caf3512cc48b017ce1b7b4a94b&amp;chksm=b0801cdcf75ebde63c6f7756cd87ddcecb4f36d9785a610bd14dc51b5283ffa01055605900fc&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 24 Nov 2026 18:00:37 +0800</pubDate>
     </item>
   </channel>
 </rss>

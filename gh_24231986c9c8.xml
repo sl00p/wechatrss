@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[工作交给 Agent，如何保护敏感数据？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Feek4apkibRwze0YJJ3ic45hKe16m8KCHRT3rwm0SAiavxVgDXIDHwdtIiczibc0JIqWVsibA1LrWiaoIX9wicSuib9Lnk8rl0fdYdq7tpibk/640?wxtype=jpeg&amp;wxfrom=0"/><p>桌面 Agent 可以自主读取电脑文件、调用工具、操作应用并生成内容，企业本地敏感文件可能面临违规读取、隐蔽外发和后续流转等风险。普通 DLP 难以覆盖 Agent 通过连接器、脚本、命令行等方式发起</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525692&amp;idx=1&amp;sn=7b0a1cfbf9cba8392358d9324cdb46f8&amp;chksm=e8c4f6921a0c7caf3e389a31a4679a04f00ddaeae5eea88b5fe52f9d50a127bb1b37be46d179&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 11:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefgQP1TbmqELzuvo8VWRp4LghLiaQ9xRGGR9VWibMafLX83M3GTCnrHHt22ibxdr2sibE7Kia8E3vaF7iaFMIGMQ3OyLJ3OqjiandD6hA/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI MediaKit Skill 发布以来，我们陆续收到了许多开发者用户的投稿，他们结合真实使用场景，分享了自己从接入到成片的体验和测试记录。我们从中精选了几篇，陆续与大家分享。⚠️文中测试结论以及</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525541&amp;idx=1&amp;sn=c7b59fe9c5be553c99cd9a634f195e23&amp;chksm=e86c1e761e9c2489bda13e4d536ca0ec7253044cba28a96cdab85131cf1cd5c2b95206ad6725&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FedowT74vBHRk1t0lupJqpyrMiakk3tLWbR5jZ9lYlfJ6MKUxXfuGTWfcZKZtlNDwicONKk5bezqpuwRNDdqkIb3I1f4JJaVLXa10/640?wxtype=jpeg&amp;wxfrom=0"/><p>一场新车测评、一次真实的驾驶体验，或是一段旅途中的随手记录，都可能成为用户认识一款车、做出购车选择的重要参考。作为国内领先的汽车内容、工具与服务平台，懂车帝通过汽车资讯、专业测评和用户分享等多种内容，</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522374&amp;idx=2&amp;sn=eb309174c350b07a904cdc890f771b43&amp;chksm=e88293aaca93081ccb837e279e7c40f8f7da49903aa4ceba25de9035a1f8624aba76c2526763&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 09 Sep 2026 18:00:32 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[字节跳动质量保障团队｜让 QA 真正用起来：测试用例生成 Agent 落地，我们做对了什么]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FedKQf17gicbeuOvyrhwqicgooI7xnonjfeB1Xb1UMGLlpOXVhtZCVTftjt9G1QTUmiaFPaFJ1ehlV98BWfCk18RE2d0MZxc1B2K3U/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：TikTok Eng-Testing × 复旦大学软件工程实验室最近，团队推出了面向测试自动化的 NL2Test Agent：QA在测试过程中， 只需用自然语言描述测试场景，Agent 就能自动</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522261&amp;idx=1&amp;sn=e52d6b6f0d3c73d103f5e3ebc2e744ae&amp;chksm=e80aeab8e05a4bfbfef605757bfa895ba98d0c76590f563115bfff12cb3c323a49efd329ff99&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Sep 2026 17:02:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

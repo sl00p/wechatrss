@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[算法、数据与 Infra 的年终思考：可规模化的 Verifier 是 RSI 的核心]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/3Xrv1bwNrT5j5LnqfcAaoJVAIqQ4qMIsnH2k8lEXIDAJhyvQdvaJOktf7BzRp8A3D3awdvLNxVLz0ZFCqRsTh5fkV03C7BeRPq0lSiaWVwqQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是我们在开源项目 Agent Handbook 收录的第二篇年终复盘，首发于阿里技术，文末点击阅读原文，收藏为您的 Agent 知识库。过去三个月里，与大语言模型相关的技术演进速度极快，当真有“天上</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517801&amp;idx=1&amp;sn=326168183bd16721d6d27bdc9e0c9b5c&amp;chksm=f4a8a7525c86f61de499f2d23897bb75b5e1467f8794b35e0a4c1a987a6eda81fe4aa420c4d7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 20:53:18 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[RSI 时代下 Agent 架构选型与调优的思考、经验、方法论]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/3Xrv1bwNrT7O1vIW5gkzVZaLSmC6ThViaQnSRRRWZ0u6QEYNAhMImsnMtSdlmjQ3PKeOg8spTYwg3Dce97jf37pgZMAnU6k74UuAib2DbXWGA/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文已收录至开源项目 Agent Handbook，文末点击阅读原文，收藏为您的 Agent 知识库。时间过得真快啊，转眼已经来到了 2026 年的最后一个月，今年真的是开了加速键的一年，也是各类 A</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517795&amp;idx=1&amp;sn=29bf7bb8d61d3a78780c68a5567b5995&amp;chksm=f40937b86723aea1e851eeb41c6223a752d7df8209e2b22d9c8ae5bdf9791fbb4b9fb8b17fb2&amp;scene=0&amp;xtrack=1#rd</link>

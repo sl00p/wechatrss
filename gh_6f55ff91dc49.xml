@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[GitHub 上 2.3 万人 Star，这个开源的 AI 智能体更新了。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2kybn7KIk46fzQ9BtjhMv1czP0vZxgZ98yibrP7IP2msthESic2oGCu8IHiansgwGic9dZTRSibMqhiboF8LkoEicbyQrRd3Xo3AJZbo/640?wxtype=jpeg&amp;wxfrom=0"/><p>MaxKB 在 GitHub 上已经有 2.33 万个 Star 了。这是个开源的企业级智能体平台。你可以用它给自己的产品搭个 AI 客服。平时写的产品文档、整理的常见问题，导入 MaxKB 就能建个</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539179&amp;idx=1&amp;sn=6a7aa86f92a93e6dee4b5e53bdc3fb14&amp;chksm=f854a00cbaff9894a6fe34f0e9fde86be9ba2cc6ebc78c73ef0e188ac8a9d05bd72a41707700&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 13:17:14 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[本周 GitHub 上贼火的 6 个开源项目，有几个还挺硬核的。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU0s4ckQOpzEzdIpnI4cNKu62k0MF8t8pvXDf16fNyuvL6E7RxmtHdX7kka3UskX5S79JMMC7aBiauog6OaaxNg5Me8S2n0ib89J0/640?wxtype=jpeg&amp;wxfrom=0"/><p>01微软开源的 Harness，只模型一个工具FreeHand 是微软开源的一个 Agent Harness。它的设计理念挺简单的，多相信模型的能力，少给它加点护栏。比如，搜代码给模型配个搜索工具，改</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539178&amp;idx=1&amp;sn=2ea348a54185bf7f6e1a289dc07709a5&amp;chksm=f8182a8e68ab890bed97d354bc04bb11177349b24ba22da23246f03cec53e0f204e07513effc&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2xSSNaXzIficdQsn2wicRhXPUQJeNG0ibwr2V2MVF3GwrqKskQLPLWhZoONospqVexTBmz77IDibqbZ5bzqqIK9sCzLQdkt5Dzkds/640?wxtype=jpeg&amp;wxfrom=0"/><p>01Archify：教 AI 画复杂架构画Archify 这个 Skill 可以把一段系统描述或一个代码仓库画成交互式图表。比如，你让它画出一次网页请求怎样经过接口、缓存和数据库。图生成后，还可以继续</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537550&amp;idx=1&amp;sn=29715a80ebde4036ab57651905d6bc3f&amp;chksm=f8e37a2c878cca0a3f561ba344352f9fee6ec08a08285fb932c1c4b6931ef3d835e93828cfbe&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 05 Oct 2026 10:11:57 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[GitHub 定律：今天有个 xxx 刷屏，明天就有个 Openxxx 登上开源热榜。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU1SeqvWXWZIicT5GhITKtNpDkibN5VmhYop0eOxcibqhLniaE24MYSzelbGYIEkBqc7iawDGgiacm5CbXibEP3NZDNYGH3FZmZKAictXzs/640?wxtype=jpeg&amp;wxfrom=0"/><p>现在，做一个产品 Demo 确实简单很多了。现在什么产品火了，稍微拆解一下它的技术路线，找找有哪些开源的组件能攒一攒。然后把能找到围绕这个爆火产品相关的重要 Context 一同丢给 Codex。打开</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537495&amp;idx=1&amp;sn=803c312533d9b69a993cfa4e89cc5ee2&amp;chksm=f880ecf25f099d0244caf75d4d03c8c9664fc562ade41897f827f543648dde2b4ffeb95e9f8b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 03 Oct 2026 10:07:36 +0800</pubDate>
     </item>
   </channel>
 </rss>

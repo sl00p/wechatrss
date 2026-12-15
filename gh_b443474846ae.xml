@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiaa7iaaOdEqficpIHvUUDhxThVy9baEngag9OnMULFH9VVunuUibicsYJIqXhJLA1xwoswu80sicuFpUYv2D72CmiamMYicxUWfribBiars/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 姚戈 过去一年，Coding Agent 的代码生产能力快速提升，软件开发中的新瓶颈也开始显现。当多个 Agent 可以同时修改代码、提交 PR，开发团队需要处理更多任务依赖、代码冲突和审查</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299487&amp;idx=1&amp;sn=19875936a29e2404c9e4292bc05444a5&amp;chksm=bc6ee58683e844c95d1a59dcfb9e44c499eaf71766d0368d973268ab3e3ee3744a088215536e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 13:32:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 突然发布 Skydive！对标初代 iPhone，Altman这次要改变人类使用电脑的方式]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/lYDricib2fsm4ibHU1Cx7ZENHYXgiauibYxoQQVgxGtmiaqibqG7RJVXDiaqlxUNk3dlgEgpOG6f8ic0icMBtk9DP6hLOOea9mQmpLu43S17AXibbQmt4A/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜冬梅今天凌晨，OpenAI CEO Sam Altman 在 X 上转发了公司发布的神秘预告。没有产品名称，没有技术参数，OpenAI 官方只留下了两个单词——“Dive in”。几天前，Ope</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299487&amp;idx=2&amp;sn=11d03b6dc75841f43f65ba89ffb2c44a&amp;chksm=bc89989c5aaa416010b6122a536cca88b91548f077d0c4375a85aea52d7f35c2544b8c5e2d00&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 13:32:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[不只是Memory：Ontology如何让Coding Agent越用越懂项目？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNh5WmaTm2OicKibOicG8RLjlKjmRF8hjOSnl5XT28ugLchHXEEv30d6Ft1HdL8NNHZs29PuU9pOG7r0gYSrialqUWiaI7p8lDBr7eUs/640?wxtype=jpeg&amp;wxfrom=0"/><p>一个 Agent 怎样才能逐渐熟悉一个项目? 通用模型提供了代码和推理能力, 但具体项目里的概念, 约定和历史, 还需要从团队的材料与实际工作中获得。 拿到这些信息之后, Agent 还要判断它们在什</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299487&amp;idx=3&amp;sn=c62e0127e9b193ee9d180134e707dcef&amp;chksm=bc0d91a8a27d19451d47dc9530ee2a9830aa2521a0877961df81de8d85e7ed77b32abf425791&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 13:32:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从一次越界实验，看亚马逊云科技如何重做 AI 安全]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhlpicI9A0ogmyqYkibl5EQQu3zUwsFGW8P2Yb9hCBgJYMdXUEOx3G7FgvXYic3uVNNyTAGQ8mxq61C9NbkR0ssnhH8bWmxcd4QXo/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ 凌敏 一个一心想完成任务的 Agent，胆子有多大？在 re:Invent 2026 开发者主题演讲中，亚马逊云科技应用科学总监 Neha Rungta 分享了一个真实发生在公司内部的故事。</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299428&amp;idx=1&amp;sn=701598f85da2593a51f4df36bee2df0b&amp;chksm=bc4898f1a0d8fd7acd7852c50df82ce7a12875be1d629ab8d5fa4d4a39ee6879d0a00d729100&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNia16sRTChyacmASO7VMT6vrFbe9gB0WECnSwQQP39F2ugrTP37qWyzDibcpDOa4xj6iaOaelGloIz0Z5xH59EX0FibPL7J3BP9iarU/640?wxtype=jpeg&amp;wxfrom=0"/><p>当 AI 技术从概念验证走向产业深水区，规模化落地成为所有参与者的核心命题。一边是已经跑通产品原型、拿下首批付费客户的 AI 创业团队，却在从 10 个核心客户向 100 个客户突破的关键阶段陷入瓶颈</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298281&amp;idx=3&amp;sn=6d9db13a04d227ccba459bb395ebae4c&amp;chksm=bcb7fba90cc2b66d1812dd33eb7d40350e11e8da894ddd8be2cbeada84e2a4d0740d177c8d84&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 01 Dec 2026 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiabdBAG2W7cichY6R3fg8OiaVib2l1ZIPH2Dz4fA7TkFYImjEn3zkh6gBHE1vxibmMsicZzAJ2viburw7M7DyDVVONFWrd7PZltUibick4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 杨过 在中国，企业办公环境高度分散。不同企业使用不同的即时通信工具，即便在同一家企业内部，员工也可能同时使用飞书、钉钉、企业微信等多个平台。以科技媒体的日常工作为例，一场开发者活动的筹备，可</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298234&amp;idx=1&amp;sn=8daea4d139f5bccc40b78a9d1a7a44fa&amp;chksm=bcca2e82bf1918b32d22e78ec770f2e2a2451c2e8cfd31475c60877d476e414ba9a4c2c2ec63&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhuyxVTibjDSt9PpwKhGHZducZYbOhian35nMPpJAZrCFu5sicPIRiaM0PTa6JibQhfPIxnYiay1ECXLFnuXExTF0yZUic1mPiaQHHrlzQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>当 AI Agent 开始承担更复杂、更长程的任务，一个问题逐渐浮现：它能否把执行中积累的经验，转化为下一次任务中的有效改进？围绕这一目标，智能体的优化对象正从提示与技能，延伸到工作流、工具、记忆，以</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298234&amp;idx=2&amp;sn=a62ed57a3cab0d384f001b6314d0607c&amp;chksm=bc0d3331f85d5d368b76a89bb5e18ab74bb15d200a7bb8f61312f91a91d24d807d99b9dd0170&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[12月9日，来MEET2027！听AI前沿实践者交出“判断”]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhPw7Cra97TCiayibnVEwuw8NoJtu3owcaQiamibqUrvjAOUsbJ5IfdnzkP2H4UWII6lMib5iaZsBhSibaAGVqBnTkxMiaJV0xXyBswrmY/640?wxtype=jpeg&amp;wxfrom=0"/><p>当下 AI 的竞争已经不再只看模型跑分，而是考验真实场景交付能力。量子位 MEET2027 智能未来大会即将在北京举办，一大批产业一线 AI 实践者将集中分享落地思考，还会发布年度 AI 榜单与十大趋</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298234&amp;idx=3&amp;sn=760754bb89813ce7d7a3b1823685c048&amp;chksm=bca11a49c7a90de8db70a5506f74a720471bd884daefe8b9933a314100e612c1c646033a9f55&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 13:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

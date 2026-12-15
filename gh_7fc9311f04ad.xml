@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[如何用 Agent Swarm 在 20 天内迭代 70 个模型版本]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1wzd3ctYqQxP9qgaLibKoqtR1jftiaY7Vo1yhhokk71sgeBjic2RpoAfDZ9ibxTJwsgV2RsljicMFayanOnudQBBicKh4Pqic7UqOibyGw/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。引言本文从 RSI（Recursive Self-Improvement，递归自我改进） 谈起。所谓 RSI，是指一个</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562999&amp;idx=1&amp;sn=56368ee67a25bf85326ec58e4ec0efbd&amp;chksm=e84ab8078f168a628ecb416489f2a66da23634f9a3a9eb3e6f24ad2128ad83e3889372dddb95&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 09:44:58 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[重磅！HappyWan全新发布：45秒直出，一次成片]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1xPMoFmykaicWn2XicTZsDXXJtgXPQHvtsqNA41rTr0e1H8X73h0xNVMOPHdj4tWU3Hia3c7N57iapYUKvvduia8akN5OqIfZTX4fBY/640?wxtype=jpeg&amp;wxfrom=0"/><p>刚刚，阿里巴巴新一代视频生成大模型HappyWan正式发布。HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562867&amp;idx=1&amp;sn=465dc169b81fef1f652dd64e8b4b1287&amp;chksm=e88468a3ac2f5444474d8e29dfb30790de13196b25718ca8d41c044c59cf275916549cf8bf3d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1xG5vf79WsNq4kNRv6XtLd5iamQyRjoYaudpFdfYo7UO4tofO24O0KI3kb3tUqTDozasaTeZagODzpRiaSqIqrpTiad7o9yxOaay0/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读本文是一份 LLM 微调 AutoResearch 落地实战。作者把过去几个月在电商场景（Query 改写 / 同款判定 / 重排打分）上做 Qwen3 微调时的完整流水线沉淀成一个由 Ag</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561366&amp;idx=1&amp;sn=d50229e8d5ebdc40a628493d218f43ab&amp;chksm=e88da904ea9df0026bb9b0ec7b25b1f518bc38c84d41343223dad4829b2c77f898e65ac41e77&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 06 Jul 2026 08:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Code is cheap. Don't write any.——AI Native，程序员如何提升五倍coding效率]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1zLIcH1BAwJaUmJAaw67w3TcVMoCNDI8gcCgMTOGTF8JcZPeNTgeUdENJhJMQjsZjY2LvdAKL37qJvyI2SxV28yZXF7PzaA4yY/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读AI Native 不仅指产品形态。在一些更窄的场景里，比如编程领域，它也可以特指 AI Native 研发。但这里的AI Native 研发，不是让 Agent 写更多代码，也不是让 AI</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561335&amp;idx=1&amp;sn=43b0eb7b517339a21c88ebb152e3d088&amp;chksm=e8b36631e25de4f45b65343ed4b4bef4664e42a68e85a43323574034e27aaf4986a8283913d0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 03 Jul 2026 08:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

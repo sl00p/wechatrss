@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[当模型厂商开始倒逼算力底座：MiniMax与昇腾如何跑通开源生态的双向奔赴]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjExq2Ghd7lOs1qCibjw3YR3pS5WztqNEpgVjv1ic4eGd5jwGJRaxyoPU9fXxpC8EN1icibicekcTUMEXnB2zF0PfI7GbhAMxjUnT4Xq4/640?wxtype=jpeg&amp;wxfrom=0"/><p>MiniMax近日发布旗舰模型MiniMax M4并公开78页技术报告，国模与国芯的深度联合创新迅速成为AI技术圈的焦点。在此后的2026昇腾开源软件大会上，MiniMax首席架构师冯雯发表《把大模型</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839960&amp;idx=1&amp;sn=7882ba5612ecf4392c44c9082a16bc3f&amp;chksm=c30c9093c65f1100ccbcbcc319e3e9517897b3896c358ef1d8dd77cef801325906aac8c03a9e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 16:10:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[代码贡献量暴涨2倍，成功率却腰斩！Go团队宣布收紧AI贡献规则]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEwPB4LRZPCYmy0F6LrkXFVjr8iaLMvSsm0BXlyrujHHDu7cosOmowtnQ13PngSz5UT49NMDbT2Wyhlv7Hf5EVLdSObibhBLnX408/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译 | 苏宓出品 | CSDN（ID：CSDNnews）AI 编程越来越强，写代码的门槛也越来越低。但对于开源项目的维护者来说，这未必是件好事。最近，Go 语言团队专门发布了一篇《LLM 时代，如何</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839960&amp;idx=2&amp;sn=19302eb77712990d972638ce583660a4&amp;chksm=c32554b10b2017e2a1e9b5fe3da4b1c9ee9762aa73082ffad9b842d32d738297d9087f4d8d7e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 16 Dec 2026 16:10:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[算力和显存受限，大模型如何继续变聪明？深入解读 MiniMax M4 背后的 MSA2 技术创新]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEwzfUpYOmvShq9tECe9kv9S2BxYkuicQjLU5b3RKca0FV624219PXhA9icEibpVOpZ6qSfxHPcS06iaibCSrVNiaKOL9LG4oAeTNm1D4/640?wxtype=jpeg&amp;wxfrom=0"/><p>开发者只发来一行报错，编程 Agent 怎么知道该回头看哪段代码？MiniMax 在 MSA2 技术论文中，揭秘了 M4 如何既用好百万上下文，又省下大量算力。开发者把报错信息贴回对话框，希望 Age</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839924&amp;idx=1&amp;sn=dff3edd69ea7f8971111fdaf13179763&amp;chksm=c3f0561a9460d5f2d7a6117076a648aa0b5a614d4746c0ec6df07fb7fff94f08577d5f38f0bf&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 23:47:19 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[连文件名都要管了！Linus怒批Linux纵容“垃圾命名”：该设个1KB上限了]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEzBVe2ibArDwtRaia5G13fJdXJvzftZmDV32FS6vUUISLibgaic2v3UQMofwfQ9Kb586lHibu8diaUbiaQGfOL8eRBCbxFJc2QIJXiac9o/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 郑丽媛出品 | CSDN（ID：CSDNnews）你有没有想过，一个文件名究竟能有多长？255 个字符？还是 1000 个字符？如果有人偏偏给文件起了一个长到离谱的名字，操作系统又该怎么办？</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839924&amp;idx=2&amp;sn=7407e309fde8cd88c1ab41996cba980f&amp;chksm=c35fd42249ac0a5217f999d20789c17457c50d763315bf3b897dc0bf1c86e16094369689d1c7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 15 Dec 2026 23:47:19 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[想留下就得投入“1000%”？微软6万人「自愿离职」买断计划刚结束，33岁Copilot负责人发言引争议：部分员工此前已每天工作12小时]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEw2Wwah7GDRWicC8ZicibXhxcaXsg57lpZe5DvIcicjOC1fsa0ahsCymWKvJ3Hr2BKZ1ZgV7JRmGuQ5icibgID38uib6bPuGeHQHkcgf0/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 郑丽媛出品 | CSDN（ID：CSDNnews）100% 的工作投入已经不够了？现在想在微软继续干下去，还得拿出 1000% 的热情和投入？最近，微软 Copilot 负责人 Jacob</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247839853&amp;idx=1&amp;sn=d9f120349588f349300ab0267ce5b3de&amp;chksm=c313f40729e0876dded446dd121191e0169fde071ba82fdcbf1e8017f1b51de9f3c30950f990&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEzknrRicPPEytDNeU8DNhamibXe6mSoefGziayviao93hoFXHYUo3K1SsKnlltiaDegXY70TypjlBN3Gnls86q3XHb89bBHjCOibMWVw/640?wxtype=jpeg&amp;wxfrom=0"/><p>11 月 24 日，北京重建确定性，从数据开始AI 数据大会全议程公布，请查收～01战略与技术主论坛02洞见专场向左滑动，查看更多议程详情03邀上"AI 搭子"一起赴会还有三重好礼相送▼点击「阅读原文</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247838555&amp;idx=2&amp;sn=e0ed2086afeade582ca83fc8a93bb339&amp;chksm=c3509e92866da241c17ae402d6a3c476b5374df764e6fc595972b92c06b65febccc3f8354a64&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 16 Nov 2026 11:33:50 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[超16.7万人联名“逼宫”，马斯克带头签名！曝黄仁勋正考虑重返英伟达：硅谷高管组建「作战室」，白宫却要求“大换血”]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEwapts4Eg3acJ3fibO9NCbBmmR92fXcWcBu3GA1ia4Ig3C0jgvDds4QzJgpAbmR6kdQTXUAXZxcsQo287iaamcZJT7IV84IMeLmnU/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 郑丽媛出品 | CSDN（ID：CSDNnews）黄仁勋辞职还不到 5 天，硅谷就已经坐不住了。一封要求英伟达重新请回黄仁勋的公开联名信，迅速吸引了超过 16 万人参与。特斯拉和 Space</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247838555&amp;idx=3&amp;sn=a0d405794849e05c34029fdfa56d1263&amp;chksm=c346343c9e4652f06af15298082bb53e911d8353ffb35ecfc8bc681eeddc8593ef74c8e78ee3&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 16 Nov 2026 11:33:50 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[黄仁勋卸任后的AI生态和算力格局走向何方？ 李建忠带你拆解英伟达生态战略，把脉AI产业新格局！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/S1iaf4GgGjEyNP1TgNotGcPwVtuxY8CXsryibxC9hwA0ONcHHDibFiaribweuo3NziaPHlYDngpgEz0ZeoCu9bia7nlBsegpXTgE2hbrbO8JcqL1cE/640?wxtype=jpeg&amp;wxfrom=0"/><p>责编 | 梦依丹出品 | CSDN（ID：CSDNnews）北京时间 11 月 12 日深夜，英伟达发出官方声明：创始人兼首席执行官黄仁勋即刻辞去总裁、CEO 以及董事会成员的所有职务。首席财务官科莱</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247838513&amp;idx=1&amp;sn=69a9e80dbd02a380888e1c93e9156098&amp;chksm=c3070b932217b27f7ffb7c2015911a1694e8d169544a0c9c2c1b288a53e93f21a92682f3a691&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 14 Nov 2026 08:02:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[昇腾Jev开源决策模型适配与调优大赛启动招募]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEziaGf6uAib8vAoRcBvTHfQJd0miaXCdbxUv5qewngDlMSPXAFRDN5MZEccbibFrgUFx1mhw13weXO6unzB61IuOwuWOdwu4iasCavY/640?wxtype=jpeg&amp;wxfrom=0"/><p>Jev 开源决策类模型正在快速走出实验室，这类开源模型已经超过一百个，从 0.4B 的小模型到 35B 的 MoE，决策专用、视觉决策、多模态，品类齐全。对这类模型能在 NPU 上，「跑得对」和「跑得</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247838495&amp;idx=1&amp;sn=b2a650bb39b04cb3f20b79535413df3e&amp;chksm=c3438c7a8515bfbffbd9c05d78ccc4eeb6c97f639f1b55d07e61effb26f304d965e1332aa06c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 14:50:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[只用了10行AI代码修Bug，就整个被判“出局”？独立游戏《Big Walk》遭19名评委联合抵制：凡是用过AI，一票不投！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/S1iaf4GgGjEyA6ezpUaF5jmpYrhlfvqibRWDQaibyK5AzaVZOtJkzsdgO4kgzsUIN1Xzl9jDouaoVdwyibHJvRj6YHwJzoqvicwq0kibtoClD3Flo/640?wxtype=jpeg&amp;wxfrom=0"/><p>整理 | 郑丽媛出品 | CSDN（ID：CSDNnews）一款游戏，如果只有不到 0.1% 的代码借助过 AI 完成，你会认为它是「AI 生成」的吗？——最近，独立游戏《Big Walk》的开发商</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&amp;mid=2247838495&amp;idx=2&amp;sn=ab4344403e361171786f5f6781b8fb15&amp;chksm=c364de2232549b7101f0a500db6ecddc67e19b29dfad7af1554443ac64a1f0c8abe92419f950&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 13 Nov 2026 14:50:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
