@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fec6yPZZVlaK4AVcxAcBtncEibK1KGdH2j7AF6HbENjG5tTH5KbE88LJ1CzFZHtX0Jgia5A0J6MwmZ33ARA0ufp7kYkQbLVQKDibfQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>凌晨两点，群里的告警机器人准时上线：跑了十几个小时的分布式预训练，Loss 突然原地起飞。睡眼惺忪的研发同学摸出电脑，开始一套肌肉记忆般的深夜操作——切监控看曲线、进日志捞报错、翻评测对基线、回代码仓</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525800&amp;idx=1&amp;sn=9731a7d405366681edb38dddaeee59ac&amp;chksm=e803028c9f92e16ce41638db8c98d654c3f606375f79402862c2cc1088c766b6fab47bfc99d8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[OpenViking 团队协作：让团队里的每个 Agent 共享同一份上下文]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/YrzTc98J7vAiavXUhVVdcTibMC7B9dDvSGicVd5t3McOX6wQXlFxuOjzWBxAo0XKOfj9nMseTGCsoibv5hwqzRiajmay3TU0wuWMSSUCxM8cZgibs/640?wxtype=jpeg&amp;wxfrom=0"/><p>点击上方👆蓝字关注我们！现在很多团队里，每个人都有了自己顺手的 Agent。写方案、做设计、写代码，一个人的效率确实上来了。可一到几个人之间，老问题又冒了出来，还更明显了。交接靠转述。在自己的 Age</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525800&amp;idx=2&amp;sn=536c0ddc6d3a9daad2b15b60016f00f4&amp;chksm=e80e31d5901e1fba435c7717cf58e10fbbfbcb6530f1a987489d3cf57e8f68ebc0fb155a8cca&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[工作交给 Agent，如何保护敏感数据？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Feek4apkibRwze0YJJ3ic45hKe16m8KCHRT3rwm0SAiavxVgDXIDHwdtIiczibc0JIqWVsibA1LrWiaoIX9wicSuib9Lnk8rl0fdYdq7tpibk/640?wxtype=jpeg&amp;wxfrom=0"/><p>桌面 Agent 可以自主读取电脑文件、调用工具、操作应用并生成内容，企业本地敏感文件可能面临违规读取、隐蔽外发和后续流转等风险。普通 DLP 难以覆盖 Agent 通过连接器、脚本、命令行等方式发起</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525692&amp;idx=1&amp;sn=7b0a1cfbf9cba8392358d9324cdb46f8&amp;chksm=e8c4f6921a0c7caf3e389a31a4679a04f00ddaeae5eea88b5fe52f9d50a127bb1b37be46d179&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fec9cwcSAuwoNfxck1aagurJwAXHDDyyrx1gCfsWJReNficibJQk8JZHh1dtI9ayJqQWqzdRhh1jU1VYY17BMKCicBesCibJvEuaHBU/640?wxtype=jpeg&amp;wxfrom=0"/><p>当短剧、漫剧、电商视频、广告素材走向全球市场，字幕擦除早已不只是把画面底部的一行对白抹掉。真实视频里的文字，往往比想象中复杂：人物姓名可能竖排在角色身侧，章节标题可能带着书法笔触、描边、阴影和动态特效</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522686&amp;idx=1&amp;sn=d051710a5d9f2c1e062ee6bf953be330&amp;chksm=e8d0507dd4adbe572a380448144be6a64858228ce5a96ab9d5c990485a93e32d3b6922d91e1d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 21 Sep 2026 17:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[TLS 全链路可观测体系：破解 LLM 应用黑盒，实现会话透明复盘]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FecrBt3ABZicmxyqEkY2wZKTMymWicw4ibePXzYyMiaTSnSVDZL0icficYkMUUrcbD0kZDRlea4luOx7FHYWkRPIR1JJvcjr5lhHaicHUg/640?wxtype=jpeg&amp;wxfrom=0"/><p>火山引擎日志服务 TLS （Tinder Log Service）是日志、Trace、Metrics 等可观测数据的一站式存储分析平台，AgentLoop 是 TLS 针对 AI Agent 的运行观</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522374&amp;idx=1&amp;sn=33c26eab48cc34d99c8e25423a715489&amp;chksm=e891164d9e518b3a00208db52ae1899c3a2b98eb9215b71d4fd1fe6c3abef948debfc21e7be5&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 09 Sep 2026 18:00:32 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[火山引擎 AI MediaKit X 懂车帝，探索汽车内容智能创作新方式]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FedowT74vBHRk1t0lupJqpyrMiakk3tLWbR5jZ9lYlfJ6MKUxXfuGTWfcZKZtlNDwicONKk5bezqpuwRNDdqkIb3I1f4JJaVLXa10/640?wxtype=jpeg&amp;wxfrom=0"/><p>一场新车测评、一次真实的驾驶体验，或是一段旅途中的随手记录，都可能成为用户认识一款车、做出购车选择的重要参考。作为国内领先的汽车内容、工具与服务平台，懂车帝通过汽车资讯、专业测评和用户分享等多种内容，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522374&amp;idx=2&amp;sn=eb309174c350b07a904cdc890f771b43&amp;chksm=e88293aaca93081ccb837e279e7c40f8f7da49903aa4ceba25de9035a1f8624aba76c2526763&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 09 Sep 2026 18:00:32 +0800</pubDate>
     </item>
   </channel>
 </rss>

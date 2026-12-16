@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[二次元手游之魔改il2cpp分析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3eTdTdltfELAGq4Z43ltEcEoiaiboghUpiaHmiaFBRJAqZ4uEtsw4d7PD5WTKgnq2r8xlX57ia0kS53M7DZ7gv1WJHHuHibQLjWQwibs/640?wxtype=jpeg&amp;wxfrom=0"/><p>早些年听闻二次元游戏某神是Unity引擎开发的游戏，并且Unity经过深度魔改，il2cppDumper 也拿它没办法。见多了il2cpp加固、global-metadata.dat魔改等等，能像某神</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625462&amp;idx=1&amp;sn=e79d3e856c0e77ca6b5f129d4cd0edfa&amp;chksm=b0800df939c1cbadb2768d00b1ab45c5c3611562d0e57ca61bd5b3a27d2d23b71bbd1fab0a4a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Cisco确认ASA和FTD防火墙0-Day漏洞遭在野利用，攻击者可获取Root权限]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K14xJq88gdOEcpo3yKBvkMqHteubhZGCkQxkgGhib1PUnibnnU5SGtibU1ibSeic0jnOZcC3iaRhianZkWtcqCFnJG95kHl0rInffn6IQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，Cisco确认，其Secure Firewall ASA和FTD软件中存在一个严重的VPN安全漏洞，目前已发现攻击者在野利用。该漏洞最高严重性评分达到CVSS 10.0，远程攻击者无需VPN账号</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625462&amp;idx=2&amp;sn=024ac57f05ec3632d3441b138881767f&amp;chksm=b02ef104e5925a636e9360e1d6df62544cafe101b57507430b21bf554ce78c374406f30e0096&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[【火热招生】冰与火的战歌：Windows内核攻防实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0YbujPnu9sg9oyiaXRJWeKSvNVCW4ljDg56S7hgPVvibw49jNvoL1ngg5zVLdjVOARxfVzsibFbDP5IQB7dgwkibicwdwOKOkibu3MA/640?wxtype=jpeg&amp;wxfrom=0"/><p>彩蛋课堂：OEP注入在技术迭代如潮的今天，Windows内核依旧是系统安全与开发领域的“兵家必争之地”。它深藏于系统最底层，掌控着内存管理、进程调度、硬件交互的核心权限——既是系统“防火墙”，也是攻防</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625462&amp;idx=3&amp;sn=a4336549be5b16577110a961e756cc67&amp;chksm=b04a033b861e72a90b7d5186190a840aac9e72f641ea77efaa75c4cfdae93fddf841e704cdac&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[游戏逆向入门实战：PvZ 阳光内存与指针逆向全解析]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K10z901m2IjPsChB1t2kuoPdEymuDBIpLWPUDmHDiad1BC4l8dljRCia6Kjib6brsV409t39J9wmFG0LfWjLVLkpnsLTg1zbMaFPU/640?wxtype=jpeg&amp;wxfrom=0"/><p>“本文仅供游戏安全技术学习与交流，请勿用于商业用途或破坏游戏平衡。文中涉及的代码仅用于本地单机游戏《植物大战僵尸 v1.2.0.1073》的逆向练习。”一、使用工具1. Cheat Engine(CE</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625394&amp;idx=1&amp;sn=db2395ac609cf99c34dfcca23dbdda29&amp;chksm=b02505b7c5ef9fda20173837deb156345ffc895d279961e9fcc6b3b6e08701f489c127fc910e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3ziaYQXvooficA4V8tOkQibib6BSoLpux6tAaJgnNjTRuFPCib4mPaNwqlzwBSZfJFADrO9OyuANtlNfDZORiaubjsgysNVUISDmYibk/640?wxtype=jpeg&amp;wxfrom=0"/><p>CVE启动某个版本Chrome的漏洞可以在谷歌的更新公告(https://chromereleases.googleblog.com/)上查看更新公告上可以找到bug的漏洞编号issue(https:</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624504&amp;idx=1&amp;sn=2e35c3517132f69b1ec60ea13a7dee42&amp;chksm=b0dff267cb4be574073e0e092bdd5ffd2b89b2e3530077b6583f8b479b74b41cb0947173b36b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 26 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[1Password 遭入侵：客户数据与源代码被窃，攻击者通过 GitHub 渗透后端系统]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K23odHGicEv2M4BvBTic0XBnbXia4n1ofUicibC0x1ib9FfqAesa6UbFceVEmVLNjqW0U1Nphgibket5licnFo9rDRSDGQiaafzXK88cAys/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年11月25日，密码管理服务商 1Password 披露一起安全事件。攻击者入侵了一名员工的企业 GitHub 账号，并借此访问公司后端系统，窃取了部分客户数据及内部源代码。1Password</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624504&amp;idx=2&amp;sn=aa900613ddb1514f92a8e1c19aa8b89b&amp;chksm=b01e80a9dea72634a3f1c8dd6041c09facebbfa6208ad5448c704160e2631151651bf41a2873&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[12月18/19日，360 ADEA智能体工程师线下实战班将在北京开班！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2nUJhwQtwEhsD9z2ZniasoZVhFjhHJ6jrxGVDicZFjOn6BPH3U5xhpuH46PFqD4VrAjdJytgBbhYb5t3piaEEic5RDLLUvRR2ZSgo/640?wxtype=jpeg&amp;wxfrom=0"/><p>¥3280（原价¥9800）0 基础可学 一考双证 限时特惠12月开班计划安排12月开班📅 开班时间：12月18日-19日✅ 2天线下集中实战✅ 30天线上学习与应用指导✅ 1次免费线下复训📍</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624504&amp;idx=3&amp;sn=ea855aac63a04753c9b5b3d9c8b530d4&amp;chksm=b0ea2deaf8ad50ba59d45e89c2f9ad1a828f10f6fb92c81d114f8f4f6096781896ac244e4146&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 26 Nov 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[KernelGPT让大模型给 Linux 内核写 fuzz 规则：一条从源码到 QEMU 的流水线，和它踩过的坑]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3ibr6noibyQOGxWfZElLjr6YBuibWYjibKHFHNmzgoG6sqQ7MibichcjXru0ia4k3HnoPO5bn3XKkBiaBSmyEvgoyP2Gp1KTYkPU0D4cs/640?wxtype=jpeg&amp;wxfrom=0"/><p>用一个 7 分钟、1 台虚拟机的冒烟测试，换来一条完整闭环的证明：内核源码 → Clang AST → LLM 推理 → Syzkaller 描述 → 常量提取 → 编译器校验 → QEMU 里真的执</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624483&amp;idx=1&amp;sn=a5eaccabf7e23f1ba54574ce1b3ee9a3&amp;chksm=b0fb13c4123b7ba3ce9f45ecc0ebcccc40f06fe8dcc5552cb3b209f4d9d190a1c84e0534eaff&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 25 Nov 2026 18:04:07 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1zBAsqbAiaJQpUr01H0ul1sJac2r3sGgKALRR7Ds7GJqEurXQiaIHPd2icl1Xjk1SuELvAbyRiakia15qRfCB9vlBDYgITIletHbvsI/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。过去几个月，Qoder Cloud Agents（简称 QCA）的日任务量从三个月前的十万级增长到 2000 多万，规模</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247563022&amp;idx=1&amp;sn=8b47552a659ef0ac38a169b1b8282264&amp;chksm=e81fe55c9ebc6dfcfc2f9cac76070d447ad72ef2b6f647edf5502ac1373773b3596914569dbc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 10:02:32 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[如何用 Agent Swarm 在 20 天内迭代 70 个模型版本]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/j7RlD5l5q1wzd3ctYqQxP9qgaLibKoqtR1jftiaY7Vo1yhhokk71sgeBjic2RpoAfDZ9ibxTJwsgV2RsljicMFayanOnudQBBicKh4Pqic7UqOibyGw/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。引言本文从 RSI（Recursive Self-Improvement，递归自我改进） 谈起。所谓 RSI，是指一个</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562999&amp;idx=1&amp;sn=56368ee67a25bf85326ec58e4ec0efbd&amp;chksm=e84ab8078f168a628ecb416489f2a66da23634f9a3a9eb3e6f24ad2128ad83e3889372dddb95&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1zqD9TRzQE09PkAJ0DSRPoQ1icxxVhI5zlcXLlgwXBdqpJGTj7jW1xv4LERiaicXXKr5t8dIkibp7ZOpsEWtEyb0niaEu6aPY5cXLoA/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读文章内容基于作者个人技术实践与独立思考，旨在分享经验，仅代表个人观点。1 引子：Loop Engineering 的目标不是写得更快，而是让你从维护循环里撤出来Boris Cherny 单日</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561365&amp;idx=1&amp;sn=dc15df2935aac46f3c1369a7d10bb95a&amp;chksm=e8b0cf4e7fb1e67260f0a5b6a0ff767eaaa0732aca7d6cf646798c4707e88603209235f0dd41&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 07 Jul 2026 08:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AutoResearch-LLM：让 Agent 接手 LLM 训练优化]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1xG5vf79WsNq4kNRv6XtLd5iamQyRjoYaudpFdfYo7UO4tofO24O0KI3kb3tUqTDozasaTeZagODzpRiaSqIqrpTiad7o9yxOaay0/640?wxtype=jpeg&amp;wxfrom=0"/><p>阿里妹导读本文是一份 LLM 微调 AutoResearch 落地实战。作者把过去几个月在电商场景（Query 改写 / 同款判定 / 重排打分）上做 Qwen3 微调时的完整流水线沉淀成一个由 Ag</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247561366&amp;idx=1&amp;sn=d50229e8d5ebdc40a628493d218f43ab&amp;chksm=e88da904ea9df0026bb9b0ec7b25b1f518bc38c84d41343223dad4829b2c77f898e65ac41e77&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 06 Jul 2026 08:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

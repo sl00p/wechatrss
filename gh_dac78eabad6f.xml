@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[JEV决策模型落地TencentDB Agent实践：从凌晨三点告警说起]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr7YE1mxiab3ILibicKUXIMbqqawbWgKunmILcic54DRG3XESWzaECibfbzBqcqLyUuNn01uZQZRSVh61ChcCCaHlWvzRNWDO3anCBJs/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告凌晨三点，手机响了。不是紧急的故障，是一条指标告警——它每天要响几十次，绝大多数时候什么都不用做。 这</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698675&amp;idx=1&amp;sn=0159b91f2f0ff3f5ba034b3e6ddb54d3&amp;chksm=eb805bb3fc72c43b6aa5c575612f27f280583297b8aff0c50637a89de436a08e9d881ee2f255&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 08:45:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[WorkBuddy为什么敢让你把敏感数据交给它？一文讲透企业级AICC可信计算落地实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr4IsGRUtyxMLJsyBsfSER3zIgEfvrJPwMFuBibQNzorw324X5Qog7T0b24vrVR5ECUWJOYxia5TkwAia91CicaeZhJCpBpkVK39r5c/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告用 WorkBuddy 分析一份还没公开的季度经营数据，或者一段核心代码，很多人的第一反应不是“它能不</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698643&amp;idx=1&amp;sn=723e50271858b466ec123eb04fc59682&amp;chksm=eb85a842e406f3b27194d52379eb673a5212822888fede187882ef5f4e783006a7eae7644b07&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr7q4vfsgzqp0AeTqTn71nTbL5ObPvLKk4PictOBX6nou8oCz7kzzVlXFhXoEnWC82JtYttsoZmQ5L0uwGLaNgU7hA3glIOeSklA/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告一次查询，跨系统多模块数据并发聚合；规则引擎评估标签，AI Agent 生成可读结论；LLM 增强，规</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697427&amp;idx=1&amp;sn=8a0abdf2e3970eb3a5db760645548377&amp;chksm=eb9e9ff236b6576e054d88fecf76ebedbbcfe8802196cf41cdcae1394199bb5e1649e4a5e8ce&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 11 Sep 2026 08:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[48小时数百万浏览：Graph Engineering是真趋势还是又一轮造词？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr4D5iaTEQvZnu02DRNHeZllG0rZBT6iaLxGJfUciaUEVWDy4MgN7muw7lW0PEfgqtZeZIcIlQMrH90iblFHWGlad8XjB8bHbOX0uPM/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告2026 年上半年，AI 工程圈最火的词是 Harness Engineering；到了 7 月，一条</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697420&amp;idx=1&amp;sn=5ce86628c0ceb8cb9df0e3027192de3d&amp;chksm=eb87a57a46c18f36649313d5647cbce6d2f58fb9e5347448a48cb61ad1fa62ed3a3175350612&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Sep 2026 08:45:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

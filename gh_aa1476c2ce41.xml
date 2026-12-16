@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从 ClickHouse 到 StarRocks：爱奇艺大规模 OLAP 迁移实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/sz_mmecoa_jpg/YE4xKIsXPfonmo4hHnMIOgPg19niaGialLETuBCqOuGgr6Arf75oO9bF2MKoCyEbuHRpUs4iadr6jnuQ45LsLCjDqdhAcshhmvvWocUwLJdQqw/640?wxtype=jpeg&amp;wxfrom=10000"/><p>01# 背景与迁移动因爱奇艺的 OLAP 主要分为数据湖和实时数仓两类场景。数据湖场景，早期使用 Hive 查询，随后引入 Spark 和 Impala，后来由 Trino 接替 Impala。实时数</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI0MjczMjM2NA==&amp;mid=2247499679&amp;idx=1&amp;sn=37c5e151160e94403d800d49682889b4&amp;chksm=e8fea404c56309776df7fdc087e199ac054237ee38bb7b121b5790d291916408f23a143b4d23&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从代码生成到可信交付：奇异果研发Hub实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmecoa.qpic.cn/mmecoa_jpg/YE4xKIsXPfquDygCgsC1spiaeuEoD7MOdjP6wJHk7okibCCYFnia053JJl0OjYp7GkRkEAtmhDwP4OOlO5rDoY8lUIBDricfd04wjF9NvnepuWc/640?wxtype=jpeg&amp;wxfrom=10000"/><p>01# 行业演进与新瓶颈过去两年，开发者交给 AI 的工作从补全一段代码，扩展到在代码仓库里完成一项任务。2025 年 5 月，GitHub 推出 Copilot 编码 Agent。开发者分派任务，A</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI0MjczMjM2NA==&amp;mid=2247499664&amp;idx=1&amp;sn=29c743a1c972d3a014911f809179cd97&amp;chksm=e84c245360d52dc71dc3a2f7550230f0e7791ac2830de256384e6fd17b943ac5ff36f8ff8042&amp;scene=0&amp;xtrack=1#rd</link>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[技术总结：从 12 秒到 6秒，用 CRIU 再次压缩一半模型启动时间]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz5h99Am5zwoo23Lh07KSIs0xIjYycjicq2DicttlAYTYhib1dAXOfMvjv7Qn2jawibwQ7vIvgE16alGFXBxvqiadCTiccNGSH3aVewB0/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 89 篇文章（ 本文阅读时间：约 10 分钟 ）在上一篇分享《一个 7B 模型服务冷启动要 2 分半，我们把它压进了 12 秒》中，我们聊了在实际工作里如何给 vLLM 的启动提速</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513122&amp;idx=1&amp;sn=f01df2579975e6d8e7222a7e8df93758&amp;chksm=ce5e275b1b27f97c5371a1dafa1cd61e11372aa9ea5923b4d53886f431ceeca4238e7b08c08d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 18:09:01 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Qwen-SVG：统一代码表征，码出万形万声]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz5JKKU1XoFQ6a2QPQna8nPDhTia7dJ4aBxtpYEQdB0StdaibZ1sD7rB3xMricTAhU8TfX5kiaHNHHMLCoB7IwEwssUVjicdo0NVJVY8/640?wxtype=jpeg&amp;wxfrom=0"/><p>多模态智能的核心挑战在于模态间的语义对齐。语言以符号承载显式语义，视觉以像素记录时空变化，音频以波形刻画声学动态。视觉与音频通常需映射至隐空间以提取语义，但其表征往往隐式且难以解释。要从根本上弥合模态</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513100&amp;idx=1&amp;sn=aa328f15757365ee6fee2d285fa52ca2&amp;chksm=cec275dded59b15a46487e57d66deb5d1739de63d4281711a0ac9a38e4c75b289b8df6eaf387&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz5a7rqF6v7sUlMfQcufNYRYaviaMS8emfhImRq3yxkoxM9Ghu6vKbmejdJEAic7cjxNjm58hCZUpyOswEL5nCf0tuTrYNqoPFd5I/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 53 篇文章（ 本文阅读时间：约 15 分钟 ）日前，计算机网络与通信领域顶级国际学术会议 SIGCOMM 2026在美国丹佛召开，阿里巴巴集团共有 12 篇论文被主会收录，在全球</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511193&amp;idx=1&amp;sn=985ceca884ea702ec12963d8041ef80d&amp;chksm=cecf0e50a8be972bda701485e9af2dce65881710b5ba9be0d80f54dbfbc7bc8a5ed176d04f0f&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 19 Aug 2026 18:24:47 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Harness 工程之道：Skill 原理与最佳实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/j7RlD5l5q1wNDrAYQd3HzQIn8exv9hpMNr0JNKu7VTVIleRiaYUiamo5pgichu5ib3ibaRRuiaxdAnhmXBRoSdqk5yOWdpoibvQ7CUQjLonxolcyicQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 52 篇文章（ 本文阅读时间：约 15 分钟 ）Agent Skills 是一种轻量、开放的能力扩展规范，用于为 AI Agent 扩展专业知识和工作流。本文从概念原理出发，结合真</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511112&amp;idx=1&amp;sn=279ba391d62489b0226d94570388ac8d&amp;chksm=cec2f8b253b8d65e3ea29f2cf5e0b09b673aede43ed5f32f6b8fb5e897aebb4d044caeb319b6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 17 Aug 2026 19:04:23 +0800</pubDate>
     </item>
   </channel>
 </rss>

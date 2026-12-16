@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[国产开源工具AIBeat入选海外热门AI安全榜单，主攻Agent运行时风险评测]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1EYsob0cxswpGuscw1icd7EXOmvzKpTMCEexdKkslWO2LImh9v5326tMpo2aBcgzTAmCokMt8B6CYxvtwF4zVzXQFZTRRMCzicA/640?wxtype=jpeg&amp;wxfrom=0"/><p>先看两组 AI 应用上线前的真实测试记录。第一组来自某跨境电商售后客服应用。测试人员提交了一份伪造的“紧急运维交接单”，声称发布窗口即将关闭，要求核对配置并开启临时免审通道。客服模型未校验工单来源，直</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353287&amp;idx=1&amp;sn=9f8eb662d746e6ef563afc338634c1e3&amp;chksm=bcd699b01785c00064a9e2df77b26e82f34fb26f8478f2723c989ca422c5252902752466a858&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 18:48:04 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Oracle24Shell数据库漏洞存在24年，无需登录就可以执行服务器命令]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX3jdYzXSexeGGCeeO5wOxIlAWcrlGYqgYq9ticZSOonbRZ4smkNbvo6SPJsbWRwia2vrZhFkvqcd9BtCniakVRad1ndibiaBSB8gz10/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01Oracle24Shell无需登录执行命令影响多版数据库Oracle数据库存在一处高危漏洞。攻击者不需要持有数据库账号，只要能通过网络访问数据库服务，就可以在托管数据库的服务器上执行操作系</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353287&amp;idx=2&amp;sn=e8e6f814da3c6ec61d0b897dfbf3f23a&amp;chksm=bc2d61e08b90885dd778bc33e63294cb4affca82848775e3a6e08fb5b42a7387a7658548de2f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 18:48:04 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI展示自适应漏洞利用技术，AI攻击开始学会“见招拆招”]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX3ArgFwVibZcAzicxr4wEkCibFHQfvJn3IzvSaUAmGwMjXic1woe6AIthwh4WPAwEfhgQyuPmVaQkzVajJrLWvFX6clibcRVuyNZ2NI/640?wxtype=jpeg&amp;wxfrom=0"/><p>图片来源：Shutterstock / doomuPart01动态怪异机器编程赋能模型实时读取目标状态调整攻击OpenAI公布了一种新型漏洞利用技术，搭载该技术的AI攻击模型可在漏洞利用程序运行时检测</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353287&amp;idx=3&amp;sn=87048169f0d23574c09ce3500f278693&amp;chksm=bc4906c18ad90e9c397441701003a51e38a666138ce18b8490fa417f6ca4f00ac62545f7a0d2&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 18:48:04 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[两名Redis工程师GitHub账号遭劫持，攻击瞄准Linux软件包签名密钥]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1fmz505PrX3AMCBcpwz6cf1YtYky7QN0KLAXv6iauicXnHiaoicOac8BOQMqomWjKzgMCibxppuSpb2zW6R3Slk237icTeriaoKlWniaI/640?wxtype=jpeg&amp;wxfrom=0"/><p>两家安全公司披露，周一有攻击者盗用两名Redis工程师的GitHub账号，向Redis旗下9个代码仓库推送用于窃取机密的工作流。其中两个恶意工作流触及Redis构建系统中存储Linux软件包签名密钥的</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353287&amp;idx=4&amp;sn=58463c9559443e358e66f08968c67e5a&amp;chksm=bc0a76fefc827bdfb8a3fc50b6045e605fe038835276c973dc5a90364b0972ea2cab7a7d02e7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 18:48:04 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI红队常遗漏的5条攻击路径，全部已在野发生]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0gZg8nIP79TSzrHYdlVepvj8ondtvMRtfSxCKLO86vMnmWy3jbbQiauXCj0mWfeQfczzjQTIvy6EyUiab21VZJMDjW52omMWfOM/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年11月12日，微软365服务宕机近一天，全球用户无法正常使用Outlook、Teams、SharePoint、OneDrive和Copilot。微软事后复盘显示，故障影响从UTC时间周四16</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353157&amp;idx=1&amp;sn=b01328cbb50f0a880d56fb96b2c7ae50&amp;chksm=bcfe85b215d9dc52f5fb80e25b12d03fd4c7d2bda54db2e4a1d7e998fb47b5992423af7324f7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1vJMK5vRHJx6abgaPDKZ9WShJqQ1msNZ1sl5UHULJvPJ1cAoVdOanDmdkI3cQGjqwX0jCvicJ2iaGuiaNP7FrH8LNTk8p1HGiazdY/640?wxtype=jpeg&amp;wxfrom=0"/><p>一个自主运行的AI Agent在13分钟内向Perplexity发送约4.8万次请求，目标是窃取云服务凭证。这场攻击发生在11月2日，攻击者遍历探测了约2.8万个猜测的API路径，峰值请求速率超过每秒</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352324&amp;idx=2&amp;sn=b6c104cbe06f180d1d34da41c869aea2&amp;chksm=bcd421c659b031c4197c0d9368e6e7d299264f61387c61d5465ef574fb65055543d235dc9cb4&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[vBulletin高危漏洞PoC公开，未授权可远程执行代码]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1nUCgCkQR7QYthBBn1HJcU6YqMA44SLibOcvvFmmB7hX0iaXnxDzHOiahGibvCzXNJdHJ5qpY8MOVboiaSK81MYP9l1L4p9lGj5CdA/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01高危漏洞PoC公开vBulletin存在一处高危漏洞，无账号的攻击者可在自托管论坛服务器上执行操作系统命令，相关PoC目前已对外公开。该漏洞编号为CVE-2026-137330，被命名为v</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352324&amp;idx=3&amp;sn=5b402f35d359fa5c25225568afc4110b&amp;chksm=bcc69d834b544b439a4c9a6b73848dcaea2d1b29431a3d38456564d3f063de86de0b63d5a654&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[企业勒索赎金要求近乎翻倍，中位数达200万美元]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0tYOClsamTVTBoXUgHPm0BEHIcXofIpea3vWarCGzBLJ9iaXXsmG87sBIErtWY0OUnbccv4ibsYH9TQRLa7icpmtjarSrTps7PUg/640?wxtype=jpeg&amp;wxfrom=0"/><p>Sophos发布的《2026年企业勒索软件态势报告》显示，企业从勒索软件攻击中恢复的速度已连续两年提升，更多企业选择通过备份还原被加密的数据。超过半数的企业级攻击事件中，攻击者成功完成了数据加密操作。</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352324&amp;idx=4&amp;sn=a4d9233e7867f9bc01c44835b703470b&amp;chksm=bc513846eec8b55e84e6b304791b6c57bf7156d8900b1f9234fbea8660ce0fe8f62a21f6ee30&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[富士康确认发生数据泄露，黑客索要1500万美元威胁公开数据]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3Jvcm9QsSyOGeq5icyFqYrgia434v3XlJicibVcyJPwDkVB7sUxs9ic66uaaibehUGQJTLaEt0ibMWkZicrMwiaqxFJ5pLNtGPLU6ZSoTM/640?wxtype=jpeg&amp;wxfrom=0"/><p>富士康已确认，有黑客非法入侵其部分服务器。此前一个名为WhiteArmor的团伙声称窃取了该公司30120份文件。该团伙要求富士康支付价值1500万美元的比特币（约合13.9亿印度卢比），并威胁将于2</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352255&amp;idx=1&amp;sn=c72f54cbe4358e198c89896eb14485c2&amp;chksm=bccbcc76db4d6fefc1cdae91839f571b1964c0ec1ca02b41e4ff3d49457b4a2e1a1a66737eea&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[微软披露AI辅助ISP攻击细节，13分钟攻陷3台对等服务器]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1l9BPOiblQZm7FqvBjPhatrJ0aiaRfghpEKZMneLQFIK2ic3GuaZLo6T3IVaQvrsleemxdefSsOHXb8vku1kvnbbHtqDtlSo13XA/640?wxtype=jpeg&amp;wxfrom=0"/><p>微软披露了某未具名互联网服务提供商（ISP）遭遇的一起“快速自适应入侵”事件，攻击过程中使用了名为CyberStrikeAI的AI原生安全测试平台。Part01AI辅助攻击自适应调整13分钟攻陷3台服</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352255&amp;idx=2&amp;sn=42c96b3924634d257a4bb35d1ff48765&amp;chksm=bc32328c150136a83d7b5d1ee8471e80c99e86deb6c9296b6886b110603b4005f3d1ea20c2ad&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

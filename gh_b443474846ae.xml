@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[1200 万日活背后，豆包工作靠什么走进制面车间、门店和牧场？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjTd9ZhRCic9Lynic2dsEdLyoicXGkQxnNRU1KTCR1ksZRVhqc34glrqicJaiaicLNvVEJvk4bnoG9F5R1dCdDK0GWO9lUTG6ZS1NuxU/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 郑茹月12 月 16 日，在上海举行的火山引擎 FORCE 原动力大会上，字节跳动 CEO 梁汝波披露了一组最新数据：上线不到四个月，豆包工作的日活跃用户已突破 1200 万，飞书与豆包工作</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299609&amp;idx=1&amp;sn=50da479c3b041361068f8c28b023b980&amp;chksm=bcc20c9fe2f9ba921716984cc154e526c18ccd363f708bccb63ccac1301acbf992cb67f5784b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 15:36:17 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjR0k1MjZ13hRaRQl2PX8l8Z6OcUQloHibftFwv4IycLAEEWXEmneTmnB5c9icQfk5jGI9QESicMOQChHysxicljaQaC6Ut2Yffv1I/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 肖汉松，蚂蚁集团阿福 Harness 架构组负责人 编辑 | 宇琪 审核 | Kitty 策划 | QCon 全球软件开发大会 当线上 Agent 开始承接真实业务，badcase 就不再是</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299609&amp;idx=2&amp;sn=4ae211d19c2af0e4c08a381fe599994f&amp;chksm=bcab47a8790851aa44c0014cb84249270ae44e01d5c2623efa8b2b35e49edd512f5c59b95385&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 15:36:17 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhLAuY4ibmH1O8Wy9OnvKcrclPL3TWIU7RFzL0j8e24Pd53q7hdSEKCdHylGHHvmJqbdCiaITw6M4Fe38sFCuPWicGRiatLJ6utf8k/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Daniel Dominguez 译者 ｜ 田橙 Vercel 发布了 UI SDK。这是一个开源 TypeScript 库，将键盘导航、焦点、选择、弹出界面以及拖放等能力视为可复用行为，而</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299609&amp;idx=3&amp;sn=9afb7bf4f99252b734fb73e15bff5e8f&amp;chksm=bce3ad81fef913efe4191d5f05cdc6b28da2a5e57bf29a068c92b78704fe72062c95260de48d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 17 Dec 2026 15:36:17 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiaa7iaaOdEqficpIHvUUDhxThVy9baEngag9OnMULFH9VVunuUibicsYJIqXhJLA1xwoswu80sicuFpUYv2D72CmiamMYicxUWfribBiars/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 姚戈 过去一年，Coding Agent 的代码生产能力快速提升，软件开发中的新瓶颈也开始显现。当多个 Agent 可以同时修改代码、提交 PR，开发团队需要处理更多任务依赖、代码冲突和审查</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299487&amp;idx=1&amp;sn=19875936a29e2404c9e4292bc05444a5&amp;chksm=bc6ee58683e844c95d1a59dcfb9e44c499eaf71766d0368d973268ab3e3ee3744a088215536e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaEcS9NLKsvP3EupgxaHQoFzibiaVD6IibbCvrmg8wPs7XDUpoD7sJ6x9iab36hafmQkaUxAyiaTFdu6lNY4F3k5KmQJMib4uQcdH5w0/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Renato Losio 译者 ｜ 平川 DocumentDB 1.0 是首个正式发布的、基于 PostgreSQL 构建且采用 MIT 许可的开源文档数据库。它兼容 MongoDB 网络协</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298437&amp;idx=3&amp;sn=d58115d915a310c982ad54d5f052ef0f&amp;chksm=bcfb3842f4fde5f184106597c603b151edd3b284a5e8798b29d98382be1a5036b90c5409a294&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 02 Dec 2026 20:02:47 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[走出 IDE 窗口，JetBrains 把代码智能交给 Agent]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNia8bBO8Oo3yiauRKZdhLDrffqCn3biczwHXzt140SHM2qnT5oqq1cIvd06bqHYgkib7jInaEukZE6ne9ZYJl8DUZKHpxY0sUUHwQs/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 王玮2026 年 11 月，JetBrains 因为一张启动画面意外引发关注。Rider 2026.3 更新后，开发者打开 IDE，迎面看到一个戴着护目镜的男人（甚至左边镜片还能看到 3 只</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298281&amp;idx=1&amp;sn=9c01f06beb9284c46fc737d22d72495f&amp;chksm=bca93f3a391a1b3d4cc80b6564e2af306756e41955b858f3a0fdb9c62ce88b7daf68196acc5f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhia5W4qFo58HXzXB3ubI0F4ukibwXUfuzgHPakd04Mdricj8QuI2aGIbO6YzibDAlE34N1daCC0GiclOj2aGnE6RNxET991Tz9TcUc/640?wxtype=jpeg&amp;wxfrom=0"/><p>采访嘉宾 | 刘勇 编辑 | 李忠良 策划 | AICon 全球人工智能开发与应用大会 把设备说明书、检修规程和历史工单交给大模型，能否让它理解一座电站？中能拾贝创始人兼 CTO 刘勇及其团队曾尝试利</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298281&amp;idx=2&amp;sn=9d6735985150beb76b4ca4cc7dc9e72c&amp;chksm=bc3b864122997e303a4d9505a48b0c02a4e1803edc67d51144a3cf6e17b9761d0a8a5b2a0244&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 13:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[产品缺客户？企业缺产品？极客绽放加速器全球招募启动！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNia16sRTChyacmASO7VMT6vrFbe9gB0WECnSwQQP39F2ugrTP37qWyzDibcpDOa4xj6iaOaelGloIz0Z5xH59EX0FibPL7J3BP9iarU/640?wxtype=jpeg&amp;wxfrom=0"/><p>当 AI 技术从概念验证走向产业深水区，规模化落地成为所有参与者的核心命题。一边是已经跑通产品原型、拿下首批付费客户的 AI 创业团队，却在从 10 个核心客户向 100 个客户突破的关键阶段陷入瓶颈</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298281&amp;idx=3&amp;sn=6d9db13a04d227ccba459bb395ebae4c&amp;chksm=bcb7fba90cc2b66d1812dd33eb7d40350e11e8da894ddd8be2cbeada84e2a4d0740d177c8d84&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 13:30:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
