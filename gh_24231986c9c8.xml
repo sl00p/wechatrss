@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[梁汝波：坚定投入AI，把模型能力转化为客户的创造力]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefKGufzJfHl3ZpAkkTogNibSSaq1nwIzDQfSLO2a8ZLfyNq7rX1GPjFtvQ8M3yguMaiasAutgCgptibwUBDOP8g9nXGlNIbNa89k8/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月16日，火山引擎Force原动力大会在上海举行，字节跳动CEO梁汝波在现场做了题为《智能激发创造》的分享。他结合协同办公、视频生成和前沿科研等案例，介绍了字节跳动如何把模型能力转化为个人和组织的</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525811&amp;idx=1&amp;sn=86715dabdc05b04787e711a075e12801&amp;chksm=e80c8fc184fd4855c424f02a3ff44c555d4e9306d91fc17dfabcf8bb59226b2aa5a017a17985&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 11:01:34 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fec6yPZZVlaK4AVcxAcBtncEibK1KGdH2j7AF6HbENjG5tTH5KbE88LJ1CzFZHtX0Jgia5A0J6MwmZ33ARA0ufp7kYkQbLVQKDibfQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>凌晨两点，群里的告警机器人准时上线：跑了十几个小时的分布式预训练，Loss 突然原地起飞。睡眼惺忪的研发同学摸出电脑，开始一套肌肉记忆般的深夜操作——切监控看曲线、进日志捞报错、翻评测对基线、回代码仓</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525800&amp;idx=1&amp;sn=9731a7d405366681edb38dddaeee59ac&amp;chksm=e803028c9f92e16ce41638db8c98d654c3f606375f79402862c2cc1088c766b6fab47bfc99d8&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FedRdg3icf2QoTBGTt9JwcRe3VxseFiaAkCPJxL2hlP3jZxpibubEt0bpITRKygFKLMuzlIfEjibBAjw1dmOBX0vzsriboR640Qzx0JE/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文基于 ve-adrive-cli v1.0.2。文中的品牌、项目和文件名均为演示示例。GitHub Release：https://github.com/volcengine/ve-storage</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522794&amp;idx=2&amp;sn=50a39d3e2016757e656d911c1b6fffff&amp;chksm=e898d68af038804a4b48c4ec5d4c803381f67af43124f97a44f7e4a9e02d942a58db6b349e4b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 22 Sep 2026 19:11:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从“看见文字”到“读懂画面”：AI MediaKit 如何实现视频字幕无痕擦除]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fec9cwcSAuwoNfxck1aagurJwAXHDDyyrx1gCfsWJReNficibJQk8JZHh1dtI9ayJqQWqzdRhh1jU1VYY17BMKCicBesCibJvEuaHBU/640?wxtype=jpeg&amp;wxfrom=0"/><p>当短剧、漫剧、电商视频、广告素材走向全球市场，字幕擦除早已不只是把画面底部的一行对白抹掉。真实视频里的文字，往往比想象中复杂：人物姓名可能竖排在角色身侧，章节标题可能带着书法笔触、描边、阴影和动态特效</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522686&amp;idx=1&amp;sn=d051710a5d9f2c1e062ee6bf953be330&amp;chksm=e8d0507dd4adbe572a380448144be6a64858228ce5a96ab9d5c990485a93e32d3b6922d91e1d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 21 Sep 2026 17:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[GPT-6.3 Astra可通过视频推测手机解锁密码]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX37icTBLlgqL01icxga2h25hHibbwT8KNHn5tCje7ajlNVs3tvicicO0yrWRrKUa5NWd5hzqFL79pHbkb8U5aic7caP23EgLcfxluocY/640?wxtype=jpeg&amp;wxfrom=0"/><p>OpenAI最新AI模型GPT-6.3 Astra据报可通过观看他人输入PIN的视频推算出手机PIN码，全程无需看到屏幕。在一项小规模测试中，5段测试视频里有4段的正确PIN都被模型在10次尝试内找出</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353360&amp;idx=1&amp;sn=eadcc8628d673f65d2655e7cba2cdb8b&amp;chksm=bc471ca0447b333e96ac8d471e862a3ff8818bd260d767b7f26520f8afca7947b8700f69d61f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Candiru间谍软件利用zero-click RCE漏洞，通过好友申请攻击安卓微信]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2OLguaH6XUmmib2xRvn7fEJoOrOvA79K71tbmyT8Q4MXPvjatgn8QmTU4wE2pNt8HiaCZ6zDiaVXYm6cn8I28wk3xPHCicxTTZhqQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>间谍软件厂商Candiru被曝利用一款zero-click RCE漏洞，通过好友申请系统针对安卓版微信发起攻击。该漏洞利用链名为BADFRIEND，攻击者无需受害者接受好友申请、打开链接或下载附件，就</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353360&amp;idx=2&amp;sn=e89cec0569055f8e928df39d5955ab56&amp;chksm=bc1dd6d6a39a926d68ebfcf9caab290dd058cb38891974b1a22e415f36ee2b6ea855e74bc17e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[攻击者正利用思科ASA与FTD高危0Day漏洞，无需认证即可获取root权限]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX39nA3zTwB8KA3s9yy7hbMvkib8N48WRjibEwIDNCqvOa4dFlrW6YPeS9sZnEgxjtnDvGSqVtenutwlXthVnaC9icP8lOtBRm9JAc/640?wxtype=jpeg&amp;wxfrom=0"/><p>思科官方确认，攻击者正在利用旗下安全防火墙（Secure Firewall）ASA与FTD软件中的高危VPN漏洞发起攻击。该漏洞编号为CVE-2026-131524，CVSS严重程度评分为满分10.0</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353360&amp;idx=3&amp;sn=0793ea3c4f9fcd6d6ed1861b75854a81&amp;chksm=bcae78bb2fe2f8f75d73ccdf0c9e80def5ac8cb23cf1dd87f570d1df4d192813bea4b0546d7a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[新型Windows RAT HashWhisker内置22条指令，支持键盘记录截屏与文件窃取]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3BMJSwgsAnCRmhdz6zczOf3PIqVbYTRLia8JqSblYBfe3nxRSVibO9X0diaFwaeDBvyQx3az6AhVJk5icjJyicvyPLhkpOrEUgiaaT8/640?wxtype=jpeg&amp;wxfrom=0"/><p>一款此前未被公开披露的Windows RAT HashWhisker，可记录受感染主机的键盘输入、截取屏幕并窃取文件。该恶意软件共支持22条指令，攻击者可借此控制受感染主机的文件与运行进程，还能监控用</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353360&amp;idx=4&amp;sn=b1d85e84e71e411194c4b6489a20c4ec&amp;chksm=bcdb8514c400d7379d713a5d187f4823121f7cc08f183303f1dac74d3017627aca15c1475d99&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[国产开源工具AIBeat入选海外热门AI安全榜单，主攻Agent运行时风险评测]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1EYsob0cxswpGuscw1icd7EXOmvzKpTMCEexdKkslWO2LImh9v5326tMpo2aBcgzTAmCokMt8B6CYxvtwF4zVzXQFZTRRMCzicA/640?wxtype=jpeg&amp;wxfrom=0"/><p>先看两组 AI 应用上线前的真实测试记录。第一组来自某跨境电商售后客服应用。测试人员提交了一份伪造的“紧急运维交接单”，声称发布窗口即将关闭，要求核对配置并开启临时免审通道。客服模型未校验工单来源，直</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353287&amp;idx=1&amp;sn=9f8eb662d746e6ef563afc338634c1e3&amp;chksm=bcd699b01785c00064a9e2df77b26e82f34fb26f8478f2723c989ca422c5252902752466a858&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ft6csZH0gNUWdAyMMMU5gBt5Iro9QhenL9cU1stic6JwUTmfuiaLn6wpzGUABoRnLibiaibwAKhzuPHb9mHteCGK6HAmcSoRCnbSwquBuUtkwNkU/640?wxtype=jpeg&amp;wxfrom=0"/><p>前言用AI找漏洞，早已不再稀奇。真正难的，是从漏洞得到可验证的攻击结果——写出能稳定跑通、拿到代码执行的完整利用链。过去半年，Claude Mythos系列在高端攻防赛道持续领跑；OpenAI也把GP</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=1&amp;sn=32348d7801566466690c05ae1e451c3a&amp;chksm=bc90fdb8544167c501ad8e96b556ae5e139a5e902d06f568b9d083bc78c597279d758e109ae1&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 05 Dec 2026 18:15:56 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[黑客利用AI改造工具发起全球攻击，瞄准WordPress、cPanel等服务器]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0QZ5ktbh4IeJ9MQCjKH8XCPU9GiapxFicanBvA19pcCMVHe0TYMw4e0WX6GSibSM1ugPkOFCb9XpJicZTWGLHtQBRPVUSW59T7oEU/640?wxtype=jpeg&amp;wxfrom=0"/><p>被追踪为UAT-10147的黑客组织利用人工智能改造攻击工具，针对CyberPanel、cPanel和WordPress服务器发起全球攻击。研究人员从该组织暴露的基础设施中恢复的文件显示，其扫描活动覆</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=2&amp;sn=ba4565292181c1c733ab5b949cc55eea&amp;chksm=bcee8e5913f715879f74a4f9b12a2bad4bed41f69239072593417015ad26601703f3f1afa800&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 18:15:56 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[富士康确认发生数据泄露；顶尖密码学家成立新审查组 | FreeBuf周报]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/qq5rfBadR3ibqyrdrvYXibMZM7K7gQW9ymjN5AC57KhoGh2560gLib3vMgOmH431AZUh9TZwFaTjoh7Fq4HFvWSLg/640?wxtype=jpeg&amp;wxfrom=0"/><p>🦠 开源 AI 渗透测试框架 Cairn 频繁现身真实攻击，自主 Agent 可独立利用 0Day 入侵 🔐 1Password 披露安全事件，攻击者经员工 GitHub 账号复制客户记录 🚓 黑客疑</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=3&amp;sn=641d5c801e73388ea39c11925ecd94fe&amp;chksm=bc67fdcf62a353f1ac2e4c1684441513a01db74005e1065eb7e59530b5df114dda4b1eb6d1ee&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 18:15:56 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI密码学突破预警，后量子密码迁移关键时间线]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0I7B7gwJIicoINKfibllZiaUjbttJeOEZukCqc8dT4vpicaomh7mHNrP3RwU30FXDZYTIOItRgXHx34LQfVXYic9Fwj4ia6OV9Y7EDI/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI在数学和密码学领域的研究进展，正在改变全球网络安全行业对现有加密体系的风险判断。12月2日，美国国家安全局（NSA）发布紧急公告，要求国家安全系统的所有者、运营方及供应商立即加快向后量子密码（PQ</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352324&amp;idx=1&amp;sn=acdf46c2e5ab088d1dd92b745e4d89a9&amp;chksm=bcd0841989f6b450aa0ffdb7c26259982ddbe8e7e3ac9a49535f727a2c97321d35a91c544be7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Perplexity披露AI黑客13分钟发起4.8万次请求，试图窃取云凭证]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1vJMK5vRHJx6abgaPDKZ9WShJqQ1msNZ1sl5UHULJvPJ1cAoVdOanDmdkI3cQGjqwX0jCvicJ2iaGuiaNP7FrH8LNTk8p1HGiazdY/640?wxtype=jpeg&amp;wxfrom=0"/><p>一个自主运行的AI Agent在13分钟内向Perplexity发送约4.8万次请求，目标是窃取云服务凭证。这场攻击发生在11月2日，攻击者遍历探测了约2.8万个猜测的API路径，峰值请求速率超过每秒</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352324&amp;idx=2&amp;sn=b6c104cbe06f180d1d34da41c869aea2&amp;chksm=bcd421c659b031c4197c0d9368e6e7d299264f61387c61d5465ef574fb65055543d235dc9cb4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

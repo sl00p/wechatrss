@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Go 1.28构建速度将提升20%，更易于人类和Agent使用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBCJJOYJvCPAOibibJkt2glibvrRg4NWCIgbsr0QYjETMgbWCZzYXW7635yhlcOoNKumogA7MyKBD9QejqpLiboYTUaoK39ibBQzibUl4/640?wxtype=jpeg&amp;wxfrom=0"/><p>Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans a</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627905&amp;idx=1&amp;sn=5303d9ffa9cd7d3d4d60d5df76c78297&amp;chksm=f5c5f9d03819d8c43305e6aae32030dd95c5a14c5c5629e4ff9d2dbf5ab82f5b2d75d59a6e6a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 19:32:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[MDSS v0.5.0 发布：让 AI 照着内部后台，直接写出 Vue 与 AntD]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/v0fVFGmuo32OYQfMFhO8TG6XSJibDKqoLdDU2XmibHgVfibqrrZiaBicmjAQibb4tHwaf2sFzrsQYjUN6pcOvssyjicEWLt2GSTiaFichUrERibvlkUW0/640?wxtype=jpeg&amp;wxfrom=0"/><p>由 OSCHINA 团队开源，面向 AI 工具的开源设计引擎 MDSS 现已发布 v0.5.0，支持带登录态抓取内部后台并生成本地产品档案，保存前自动脱敏；代码输出扩展至 7 种主流前端技术栈，同时提</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627905&amp;idx=2&amp;sn=43a112b98a3709b02e8e310af90a671c&amp;chksm=f5c8790da3da96ef043c221120a6d696a645f7fd91d45c35068823fc71182fb621e4a1c6ccd3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 19:32:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[甲骨文开源虚拟机VirtualBox似乎走到了尽头]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBBAm7K2VJicq3rYV0ZysibmTnRwdp631vvIxibTfIJ8FRCfv4hzyBJJSj04APdZQjLfgnvHgkkKaOtFCmZFrqnWic4GKdMfiaOhaQXQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>如果你在 2010 年代折腾过虚拟机，多半装过 VirtualBox。它免费、跨平台、界面简单，双击就能开一个新系统，是无数人第一次接触"虚拟机"这个词的地方。这个项目的第一版发布于 2007 年</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247627896&amp;idx=1&amp;sn=e8e41706e93d68831553954423a6f199&amp;chksm=f57ff0ae2831c07737a8054bf023ecc7dbd98377aeb9e09e8c383d3fc4a3ca18b97791b43af2&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/BmOTVLPoiaBCJhgA5XmQZv10WOYX2yhCKRiakakR2RkOqXWTQ8ztPgIxVSI6u9foS6LP2MdfVBcYQtdSjNp27GuEib0aL4rriacG0ibSjtwNZW7k/640?wxtype=jpeg&amp;wxfrom=0"/><p>去年，GOTC 2025 在北京落幕：3,000+ 人次现场参会，600 万+ 线上观看，4 亿+ 媒体曝光。今年，我们把镜头推得更近——GOTC 2026 全球开源技术峰会全面升级：从「主论坛 +</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247624455&amp;idx=2&amp;sn=5c8122cd6531d10469d3596efc071a4e&amp;chksm=f597ba09fe701a633a41025d7ec664c02584d5cacb651582a83ec1146e3afb456f312104acf7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 21 Oct 2026 13:42:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[想给PG提个Patch，第一步搭环境卡了？来GOTC这个WorkShop跳过它（懒人友好）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBAVEqRPIP1GuIbswjKoG7axJ7GsYpQOSJyWhugOKcd06yx6HoPAW2ia47Ggt1TibFPUAOemFFeH0Sq9vqLRWa4IP9Ix8udibMf0ib0/640?wxtype=jpeg&amp;wxfrom=0"/><p>1. GOTC 2026：从"听峰会"，到"逛现场"11 月 14 日，GOTC2026全球开源技术峰会将在北京·亦庄 通明湖会展中心开幕。GOTC（Global Open-source Techn</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247624305&amp;idx=1&amp;sn=02d67909d2d989110cc87da57aec7e15&amp;chksm=f5ff606f09b92a11e3c57f002ac7c82ff6aeabc0b6ab300f1b734bc984e2432b99fa0a2acf24&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 20 Oct 2026 11:21:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[11月14日 | 北京·通明湖会展中心 | GOTC 2026 |「开源 × AI 生态创新活动」]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/BmOTVLPoiaBCvp3y9fIx1icIzfvDG6M6CDJPC1MwNczXxD1Nwo1wMC5LZ65ibgmzVw2ChelcIp2IQo85K3iaeFPywyibSSy8PUtR0hXSHJS5MgYc/640?wxtype=jpeg&amp;wxfrom=0"/><p>去年，GOTC 2025 在北京落幕：3,000+ 人次现场参会，600 万+ 线上观看，4 亿+ 媒体曝光。今年，我们把镜头推得更近——GOTC 2026 全球开源技术峰会全面升级：从「主论坛 +</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzY5OTM2NjA4Nw==&amp;mid=2247624305&amp;idx=2&amp;sn=ad2ff66d8354b5202508943f91653ffd&amp;chksm=f58bc95d28ec1bec09f18086f0c53605baa09c6ddc0e4bd04712cc799323c250f735ca10d3f2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 20 Oct 2026 11:21:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

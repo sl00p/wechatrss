@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz906wr1TWM1BGO7VvMVicdfmsDgc2EHqYBXKhe3eyGdp91GaxfsJJUmwfybeYFOzdnwO65OMuIKuCEA22boHMMPwQMS5W3UTNZ8pk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：zilongliu你在输入框里敲下一句「帮我改掉 README 里的错别字」，几秒后，屏幕上出现了「改好了」。看起来是一问一答，但这几秒钟里发生了什么？模型是怎么「看到」这个文件的？如果这时进程</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812211&amp;idx=1&amp;sn=f7a675689d737f06437d4624c8552cf3&amp;chksm=bfb5f54e8a972c6d7680668c8fcf4e4182d57468731c0df0b8c4b0aa6bf335e9591bc2ef9ee2&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 18 Dec 2026 17:42:55 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[对于 personal agent 的一些思考... 我是Shirley，一名来自WorkBuddy的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理主动提醒我申请青年人才住房补贴，居然真申请成功了，这是我第一次实打实用 AI 赚到钱。 另一次，我随口提过在练头倒立，周末它就主动发来一封配有插画的信，提醒我注意安全，还制定了练习计划。 这两件事的共同点是：它做了我没想到要交代的事。我把这种体验叫作「Extra Mile」——主动多做一步。 一个合格的 PA 有三个要素： 1. 主体性，它知道自己是谁：像真实朋友一样有名字、性格、固定的语气和做事方式。我给自己的 agent 换过模型，每换一个就像换了脾气，所以厂商都重视让性格保持连贯。 2. 上下文，它知道我是谁：从连接器获取足够信息，有完整记忆系统，像聪明秘书按老板需求调整。 3. 云电脑：7×24 小时执行，要有带完整 GUI 的桌面虚拟机，方便我在输入密码或付款时随时介入。 真正拉开差距的是三点： 1. 主动性，先我一步：我只提了搬家，它就知道我可能漏掉一项补贴。 2. 情感化，理解高于能力：Instinct 创始人 Noah Shinn 说先别关注能力，只关注可理解性，消息的形状也重要，得把重点放前面，让人在前 30% 就理解核心。 3. 分寸感，读懂言外之意：扎克伯格说这是超级智能要专门训练的能力。比如你怀孕了去订餐厅，想找无酒精鸡尾酒好喝的地方，但不一定想透露怀孕，agent 要达成目标又不暴露隐私，还得自己判断什么敏感。 实现主动性的四个场景： 1. 定时任务，比如早晚报。 2. 日程触发，关联日历做航班提醒、周会准备。 3. 事件触发，基于记忆搜索我可能想知道的信息，比如人才补贴。 4. 任务触发，长程任务实时汇报。 还有个我很喜欢的功能叫点子，它能根据我的 context 生成任务，比如核算减重目标能否达成、追踪某产品的每一次公开点名，像个聪明的实习生。我把这种思路叫作「渐进式披露」：让用户低成本提供少量 context，再通过个性化服务获取更多上下文。 我认为，PA 真正的护城河是 context。连接的应用越多，用户画像越立体，它就越懂得如何帮你。未来有两个方向：一是从被动问答走向主动服务，在合适的时候把事情往前推一步；二是帮助用户摆脱信息过载，不是提供更多选择，而是筛出真正值得关注的信息。 谁能让用户低成本地提供更多 context，谁就有机会形成「数据—服务—更多数据—更优质服务」的正向飞轮。]]></title>
       <description><![CDATA[<p>对于 personal agent 的一些思考... 我是Shirley，一名来自WorkBuddy的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理主动提醒我申请青年人才住</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812204&amp;idx=1&amp;sn=86d8e752facfda3a55c63a2832dfe78a&amp;chksm=bf4d5acb3c7b0fcbbf6fbee4c13e2dd659b9ecb85f9ba2819cc600d81b39b4af552c14fdcd9e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <title><![CDATA[从Vibe Coding到Vibe Worlding：AI开始自己“造世界”了]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz904vkNibpyWYeqF2dXNusMRAxlpFAIlnuvZhNqszTiboLXeH4O4pMBIvSgjkwbjopaicDQDeu8QvurwCRYEZfDiaWRDpm7HA5iaYjPWo/640?wxtype=jpeg&amp;wxfrom=0"/><p>如果说 Vibe Coding 让「写代码」这件事从「敲键盘」变成了「和 AI 对话」，那么今天要介绍的这项工作，可能正在把同样的故事在 3D 世界构建 领域重演一遍。开源地址：项目主页：https:</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803909&amp;idx=1&amp;sn=86e196bd070ef323abc0b62f99bd4cac&amp;chksm=bfc99edf23f6637d92fc2469f9ec4d1e59c38027733fe4dfbec59cc34e16943768171836e947&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 31 Aug 2026 17:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[CubeSandbox v0.7.0 发布：沙箱跨机流动，集群平滑演进]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz90504lPN9H9PprRyPP7lGLJyib92fkWkPSErOX46T6gf085a9S3ib8BtCzq2stDKcqQBiaZCjicyKv4iaKraL9TrxhiaTu16KMMY2tJco/640?wxtype=jpeg&amp;wxfrom=0"/><p>在 v0.6.0 中，我们把 CubeSandbox 送进了 Kubernetes，也交付了兼容 E2B 的 Volume 框架。控制面能以标准工作负载运行，计算节点作为可调度资源纳入集群，存储的选择</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803909&amp;idx=2&amp;sn=75a522e38308f9634ebaf54d7355af29&amp;chksm=bfd88b5e4ccd443cdd652a179b3bb31343cb12371f02cafe28890b0c70ed9ec458405d0889a7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 31 Aug 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
