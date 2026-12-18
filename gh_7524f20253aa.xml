@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[攻击进入机器速度时代，2027年网络安全七大预测]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX3kDmQAtqjFnTk575AbuZ1j0EUsaW0UacKtkj4P7W7WEvhdZHpvMRxrco5m9AKHXjicpiaIujFIe8hRQtrtVzapULribXv6Tl7fGU/640?wxtype=jpeg&amp;wxfrom=0"/><p>SANS技术研究院院长Ed Skoudis指出，AI系统发现、利用软件漏洞的能力持续提升，正在以其入行三十年来从未见过的方式重塑网络安全行业。这一趋势固然带来了巨大的风险，但也蕴藏着大量机遇，令人振奋</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353423&amp;idx=1&amp;sn=4414bfa10856ac45a158c7a840855857&amp;chksm=bc2e8846fd5dd53e7cb908b1fb56cc588b20b6a8833de9af19eda8ab33c0a364f256d7f1f2c7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[博通披露VMware Kubernetes高危漏洞，有限权限可访问全集群敏感数据]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1CGgToUa3FW7yrOUTk293icorTyL11tmVJwibAQ7f5R3WicW7Oo55soqpkbDxibRpOBI8pj7MIuibjRRwViafRFGEevQeHJnBybjicu4/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01漏洞CVSS评分9.9可越权访问全集群敏感数据博通披露了一处Kubernetes高危漏洞，仅拥有有限权限的攻击者，就可以访问受影响VMware集群及其管理的所有Kubernetes集群中的</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353423&amp;idx=2&amp;sn=d802f8161052a7185fe7b923719190e1&amp;chksm=bc7bd0443ab0bc8a77ca71860664c3ddf4fd909314f4c331f24c6888015cc4fd83b8f93e1b36&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[GPT-6.3 Astra可通过视频推测手机解锁密码；微软警告Windows更新可能致PC无法启动｜FreeBuf周报]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/qq5rfBadR3ibqyrdrvYXibMZM7K7gQW9ymjN5AC57KhoGh2560gLib3vMgOmH431AZUh9TZwFaTjoh7Fq4HFvWSLg/640?wxtype=jpeg&amp;wxfrom=0"/><p>📱 GPT-6.3 Astra可通过视频推测手机解锁密码🗄️ Oracle24Shell数据库漏洞存在24年，无需登录就可以执行服务器命令🎯 黑客利用CVSS 10.0分SAP NetWeaver漏洞</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353423&amp;idx=3&amp;sn=0a8340d6ee02a78a29f3e8c35164b185&amp;chksm=bc5eab93ae0ef7703ad0c5681a606f3d92bcef9b741ecf605d2fa19373ebf3abecc19a2b636b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[GPT-6.3 Astra可通过视频推测手机解锁密码]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX37icTBLlgqL01icxga2h25hHibbwT8KNHn5tCje7ajlNVs3tvicicO0yrWRrKUa5NWd5hzqFL79pHbkb8U5aic7caP23EgLcfxluocY/640?wxtype=jpeg&amp;wxfrom=0"/><p>OpenAI最新AI模型GPT-6.3 Astra据报可通过观看他人输入PIN的视频推算出手机PIN码，全程无需看到屏幕。在一项小规模测试中，5段测试视频里有4段的正确PIN都被模型在10次尝试内找出</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353360&amp;idx=1&amp;sn=eadcc8628d673f65d2655e7cba2cdb8b&amp;chksm=bc471ca0447b333e96ac8d471e862a3ff8818bd260d767b7f26520f8afca7947b8700f69d61f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2C4oBPoZvaqWuXMic7jDTCUTiaU8A8oKNjWA30K5Mk7DckBbibopg18dhGP4gzcicW8icR16QI8WL25ZGnKDo8ic30Byib2t5YwW1hzs/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01漏洞影响Netfilter组件无需登录即可绕过防火墙规则Linux内核存在一个严重漏洞，远程攻击者可利用该漏洞绕过部分有状态防火墙规则，向本应无法访问的服务发送流量。该漏洞编号为CVE-2</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352439&amp;idx=1&amp;sn=e98450f689fb27262d6896e524cf8e69&amp;chksm=bcb26d89e48e4088626861df7f36d18593147647b4a9bb6754a870dd95160493bb36a92a1bc6&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 06 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI与Anthropic证实AI发现互联网加密弱点，美政府预警迁移]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX2O8JuzZgp83zYlnWTbiavhjYJf5guSGibyNZA90vPwnKLwGBQkj3AbhEVBTiaxric4kicJrnqUDBGeyibceQvryTzPmvXArwRZUMFSk/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01两机构发现加密底层弱点无即时公众风险OpenAI与Anthropic今日共同宣布，两家机构的研究人员分别发现了近期美国政府预警中提到的加密体系弱点。这些弱点是研究人员近几个月测试未发布AI</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352439&amp;idx=2&amp;sn=978f9a3f670b6977240ff42bb7899229&amp;chksm=bcbd9f917241676eee7a319a7a9b0a656441daf2a571cfb4c0f7eab138eda857a598319fb67f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 06 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[每周PDF资源：SSH免密登录与堡垒机集成的最佳实践；1700 star的开源神器]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1DxvCPIwiby0ia4Q8QNkiaIaxiadANiaU3bc5Oia3OVGiaPpEkTicje5xgib7icKJvDj9EjcDmaWV0tdVHoPS0vuKfEqpKJja2EZqPmWIIw/640?wxtype=jpeg&amp;wxfrom=0"/><p>推荐阅读电报讨论</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352439&amp;idx=3&amp;sn=c2c22b8c1138822266288beec0891e54&amp;chksm=bccc2b8cbb0d00e5ca68880ea7e94ef40316d2a5575a351ff5f4c3a214e91aa7f69b7d7e88f5&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 06 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[扫地僧MopMonk下周开放闭源访问！从“发现Bug”到“漏洞利用”，国产安全大模型强势突围]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ft6csZH0gNUWdAyMMMU5gBt5Iro9QhenL9cU1stic6JwUTmfuiaLn6wpzGUABoRnLibiaibwAKhzuPHb9mHteCGK6HAmcSoRCnbSwquBuUtkwNkU/640?wxtype=jpeg&amp;wxfrom=0"/><p>前言用AI找漏洞，早已不再稀奇。真正难的，是从漏洞得到可验证的攻击结果——写出能稳定跑通、拿到代码执行的完整利用链。过去半年，Claude Mythos系列在高端攻防赛道持续领跑；OpenAI也把GP</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352394&amp;idx=1&amp;sn=32348d7801566466690c05ae1e451c3a&amp;chksm=bc90fdb8544167c501ad8e96b556ae5e139a5e902d06f568b9d083bc78c597279d758e109ae1&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 18:15:56 +0800</pubDate>
     </item>
   </channel>
 </rss>

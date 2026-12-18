@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaWo2IjYjePXOSt5Oes4IvCjpxbRIcQQZ3KbqjaWibOjOoB3JneeEwVGSmMZsC2nvqWxFqZY6p5KZS8TgQA0ZKGfsKdUXZXMOIw/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ 葛妙妙、Tina 12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2.0 协议）。消息传出，社交媒体上迅速冒出“Rus</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299728&amp;idx=1&amp;sn=4f358142b5e5a09c297e6c7db4f8bd9a&amp;chksm=bc6878206fe1ca198d8ec6090ded0e04b4004893d1b31bdebb58bb8fec0f8d0d16045ea2b286&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 10:32:51 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[从取数工具到分析伙伴：星巴克中国如何用语义层与 Harness 构建智能问数 Agent]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgAJrbLB0c8iahNAY6W50buM19P2hibq0nyNWIO6mztzol6nj27fO4oZfBic79PWwrWXQQntiaNOicUs92Jbtv9ibGE2cWibc2QIjj4lw/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ 星巴克中国数据与 AI 团队 以 Harness 约束模型，以语义层承载业务理解，以持续协作的方式成为一位连续在线的分析师。星巴克中国有着深厚的数据决策文化：从管理层到门店经理，每周的经营复</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299728&amp;idx=2&amp;sn=ce5ec8f08783dd5475846bd54b274374&amp;chksm=bcdb0cc66a7af66135cefd718dec8b5cc174ae4c86f110e5b1c8e168dd109225a111b9db8238&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 10:32:51 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[GitHub 放弃 CSS-in-JS、采用 CSS Modules，三年迁移后服务器端渲染（SSR）速度提升55%]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNj6eCTe5Do7LWgGslmp0UIJicIz0UxAd8lefCzjZRMtvWs1ALSGWCibnj3U2c138Ps5YhSJqocsEGJDNAXeRtdkia7VnjjGb8GXr4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Daniel Curtis 译者 ｜ 平川 GitHub 发布了一篇 深度报告，详细介绍了其历时三年将 github.com 从 CSS-in-JS 迁移至 CSS Modules 的过程。</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299728&amp;idx=3&amp;sn=9d3e8b83962b5e28369e6dde94cdfb67&amp;chksm=bcf59900a085f7dc57b3467fb5a49e39af51cf35d93d5e6ccd56e1b11bd666b2f08dcbca8077&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 10:32:51 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjZ8PZmRuzmHfeBpabydfJbNIpB7OnhK9oLF8KviavRqhq8odP588CRSLSzXmZAUH86hMeGGQWkwJk4YzUMp1T9neBGcBPAktLk/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜冬梅今年早些时候的一个周六早上，谷歌联合创始人谢尔盖·布林召集几位 AI 高管开了一场电话会，商量各个项目该分到多少芯片。负责 Gemini 技术研发的三个人，那天一个也没能参会。据英国《金融时</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299662&amp;idx=1&amp;sn=70b3c442342bf389ca76a7e30b1185b1&amp;chksm=bc8b24ea7041fe7100214734438da884bb3827edccdabd8a1b704ee548b68a0f71fd131a1df8&amp;scene=0&amp;xtrack=1#rd</link>
@@ -290,24 +308,6 @@
       <title><![CDATA[企业 AI 的下一场硬仗，在数据层]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgw0tpqsMENicX9oibjiaxZv9ckRA9sBjzz4G0cqRCLXwaxRicTkPBw0bRMbLkoUjksuzNIQTCExd7GUkp3tECJaONXZSt8JqCQHE8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜陈姚戈 编辑｜付秋伟 在计算机行业，处理企业数据大概是最考验耐心、毅力，甚至情商的工作之一。早在 2004 年，数据仓库领域的奠基者之一 Ralph Kimball 就指出，统一企业的数据定义和</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298550&amp;idx=1&amp;sn=0ff341f5f6791caa7dcb8375e725f05e&amp;chksm=bc718917ced72985f34a108fd905d853085c9a4f8cd98bf96d165ae1977f0f2b5b89df9caacb&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 21:05:48 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhnQrm27er7buWEGuTpYvqicgnNsKX5VhAj86RQlU791jyic0CydAhh9zsZdALwQicHzg5TUDfQfibAZxPgBkr9JEDzykvoa89qkh0/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 杨过当 AI Agent 从个人桌面大步迈向企业内网，行业的核心命题早已从“能不能跑起来”转向“能不能规模化、低成本、安全可控地跑起来”。单机蜂群验证了多智能体协作的价值，但真正走进企业生产</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298550&amp;idx=2&amp;sn=bd45a5839c02f458617417f3695cdaf2&amp;chksm=bc0a5a13212281036d2da5bc24f3377e0917e97e63c88188953b3fc7fefa8c2f710986887c92&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 21:05:48 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNj8NWogl35jPp990G32xuCrs2dYpFL5vBiapuZuCXJuRWcLUicRSKBKIuQ3Sj5wGpw60GEEXoibQk0DsfaMHsfqeqlKkdIwg6gyck/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Robert Krzaczyński 译者 ｜ 马可薇 随着 AI Agent 越来越多地参与代码库开发，Anthropic 近日 介绍了 Claude Code 团队的代码评审流程。这套流</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298550&amp;idx=3&amp;sn=b78bd876395a00a11f310621c6ca924e&amp;chksm=bc3c63bf7209ef932f996b49ebb16fb1fdb959a1f64b3aaf806fb4d6f69b49c28f5cd2eec8c9&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 21:05:48 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjzbILB3X0X58tTSTIbaGibCjfic879wNttfbKDEalLFGCibZTwNgT26NSphqkZQ1lwtibJHEnp0Qiaea0Qic4qsKPA951grhNiagjXMc/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026 年最后一场技术大会 · 13 大专题 ·近 60场专题演讲 + 5 场 Keynote，和你一起回答“到底要不要把活交给 AI？”12 月 18-19 日，AICon 全球人工智能开发与应用</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298550&amp;idx=4&amp;sn=eb53805c8d58f7ade0abc063841d3b59&amp;chksm=bc0a78d8ddf8246b8bec541e4165c8982b78bc89521ffb7cf4e0a9b591b17c736f55372d5264&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 03 Dec 2026 21:05:48 +0800</pubDate>
     </item>
   </channel>

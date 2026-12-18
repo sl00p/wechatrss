@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[2026首届上海AI+网络安全前沿论坛成功举办！]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0eh7y1BicrEBXRt6jicVeTRsuVOov0GDV73WeEeAE0O537icEZic1RxbZIj6KhcyzrkIKMdibo8gibgu200ibPUnNeTApM1y5qubo2lw/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年12月18日，「2026首届上海AI+网络安全前沿论坛」在上海成功举办。本次论坛以『AI对抗AI，谁在重写网络安全的攻防规则？』为主题，邀请网络安全领域的技术专家、企业负责人及产业代表齐聚一</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625501&amp;idx=1&amp;sn=4ec77a8ab986bf48262478bbd013b772&amp;chksm=b09cf689467cee423a0e095f99f88d4b6a96f2bea9164e05ec565444d51c3b63dfd64ba3ff80&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 19 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI时代，安全的边界正在消失：从防御攻击到管控智能体]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1Vgcic9RYUicG9fpJicNgyRTb1QkBQUGIjRWicZUuD7TAVo27aBYLEyyS1MvvSMlRiaCMmHU5KI50g0IN0Rge7mBfDr5o0gECp0wlk/640?wxtype=jpeg&amp;wxfrom=0"/><p>想象这样一个场景：企业员工向AI Agent发出一句指令：「帮我整理项目资料，并生成一份分析报告。」随后，Agent自动读取文件、访问企业知识库、调用MCP工具、查询业务数据库，最后生成报告并发送给相</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625465&amp;idx=1&amp;sn=926024a3f549c8d92c5e1d7fc1a5aea2&amp;chksm=b0184bd91450111bf91848114740f3aebc98da1f51b7ce9fbb3ee5c09714d2a052653018649e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ItbR3fcsibiaONcwgiaYvCOgtJXLR05MtfJwgmQYvUbamHPklcry0An8DP5yqxCbPZZabFnkfMFgrX5TMGwYsYib4CY2kRVjkacQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>-写得一手 Frida 脚本，却屡屡被加固检测拦截？-网上找来的绕过方案，没过多久直接失效；-遇到 DexProtect、Promon 这类企业级壳就束手无策；-只会打地鼠式修补，不知道检测究竟从何而</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624657&amp;idx=2&amp;sn=dbce1e15992286f8f4310873235a8e1d&amp;chksm=b0352ab998656c4f89cfb923327eaa75864b0866cc61825e716b886db8d43db973a0846b9c6c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 28 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Python纯协议实现亿级短视频app的直播间弹幕采集]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0fedRDkUhAubFfnn2AtMKksH2SjUPVQfOmQJOpBts8ULy0g6MzEoHuSFcEh8LibLNuoWibPS528T3SIlRF5zTYic0SG4yB2sVDdg/640?wxtype=jpeg&amp;wxfrom=0"/><p>版本：20260923，40.6.0测试需求：纯协议获取直播间弹幕等信息最终效果随机抓包找的10个直播间id，随机注册10台设备信息监控上并且持续接收弹幕等信息从直播间 X-Cylons 到6神设备注</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624654&amp;idx=1&amp;sn=49c52cd612de71a69b69ef4cbbd48c64&amp;chksm=b0ff04dcde5a6c95e788b518918828f6d3107aca86114e1b5622f8291dfdff9f9ed36187aab0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 27 Nov 2026 18:02:27 +0800</pubDate>
     </item>
   </channel>
 </rss>
