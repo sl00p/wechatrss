@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Linux内核Dirty Wrap漏洞，潜伏8年利用仅需数秒]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3h3mwKicw0zrQX4DLst5zetJEMj0yky8F8ozuFKSrVD6WrUMJa6N2KVSV8reLOwbic8ZMqP8Che4USllwwZsKzBgM28fqjowDVQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>名为Dirty Wrap的Linux内核漏洞可使无特权用户在受影响系统上获取r</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353458&amp;idx=1&amp;sn=d0cdd102d4e3a32e1b84fd72f8a20eef&amp;chksm=bc629a7d9e56460b51eef92fa5f6b751f47ca6ebfc1fce5d02df1f434809fb0edc121ce34703&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 20 Dec 2026 18:00:46 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Storm-3358关联团伙利用AI Agent入侵银行，篡改支付系统窃取资金]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX20uahELQiaGnvibDYjxicibfrsZXrNd0mU0sIm65lcQQCzeqVoWe1ibrS9U3zTNrufCVGMk0LBEwNucPm4TLh5hzhIicqsLTxOBGI98/640?wxtype=jpeg&amp;wxfrom=0"/><p>与Storm-3358关联的网络犯罪行动使用AI Agent入侵金融系统，篡改贷款机构和支付公司的出款流程。攻击者负责选定目标、提供收款账户，大部分技术操作由Agent完成。Agent留下了详细操作记</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353458&amp;idx=2&amp;sn=beb21b14deedabf98d61d762372ebbc6&amp;chksm=bc62eab432e2415d6f0a083ed50a6dad356c88db08da8f39b53701fb1c24bac56e7b3505d1d3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 20 Dec 2026 18:00:46 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[每周PDF资源：特殊字符过滤下的注入思路；致远OA安全研究；一条svc指令的“死刑”]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3ibf4YL7KaMxRJldTsnnn7pqHWJCc9QDiaKqbVz7vwS349RnP7kJfVXE2hzWkxEB0fjG6DibKJtWeu5KlqFgGmLWT4cNbHjWPv7s/640?wxtype=jpeg&amp;wxfrom=0"/><p>推荐阅读电报讨论</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353458&amp;idx=3&amp;sn=bcd06e03bc5c20f3c7c889287821b565&amp;chksm=bcdffe081dd4f46db4ccf57797575b94b36e0938ae7f7022548864efb8c875c3cf83cbdac961&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 20 Dec 2026 18:00:46 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[攻击进入机器速度时代，2027年网络安全七大预测]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX3kDmQAtqjFnTk575AbuZ1j0EUsaW0UacKtkj4P7W7WEvhdZHpvMRxrco5m9AKHXjicpiaIujFIe8hRQtrtVzapULribXv6Tl7fGU/640?wxtype=jpeg&amp;wxfrom=0"/><p>SANS技术研究院院长Ed Skoudis指出，AI系统发现、利用软件漏洞的能力持续提升，正在以其入行三十年来从未见过的方式重塑网络安全行业。这一趋势固然带来了巨大的风险，但也蕴藏着大量机遇，令人振奋</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353423&amp;idx=1&amp;sn=4414bfa10856ac45a158c7a840855857&amp;chksm=bc2e8846fd5dd53e7cb908b1fb56cc588b20b6a8833de9af19eda8ab33c0a364f256d7f1f2c7&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0YjUtgYUricq6fDxTapoyfBK2fUS1s2GJyo8rmkW0xOJXkgFwnXTQYEIZHsH6rbTmPeJicnHF7wlgTiayqQgYGib9cNNv4ba7icq8g/640?wxtype=jpeg&amp;wxfrom=0"/><p>微软已证实，攻击者正在利用Microsoft Exchange Server的一个高危漏洞，可通过受害者的Outlook网页邮箱会话读取或发送邮件。该漏洞编号为CVE-2026-145693，于202</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352616&amp;idx=2&amp;sn=2c42148140950b132e5bbffcf393c297&amp;chksm=bc45995596415ba8a79ee8f339dad05c5de90bdcf6dbcaaf011cda6f6ef55b136cb20771c62c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 07 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[iPhone商业间谍软件UltraMob潜入App Store，六个月未被发现]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3yCJrzgGaLeYqztnxrE4drFZaj059gNtyHniaWZ0boZt8Qu8Ngic1ialGkq2PQqvmT8rHUiacdWOo1VXhPOwlsSJsFPryiaBwP3jib4/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01UltraMob伪装工具应用潜伏App Store六个月意大利数字权利组织Osservatorio Nessuno的最新研究发现，一家此前未被公开曝光的意大利间谍软件厂商Robco SpA</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352616&amp;idx=3&amp;sn=f5215734046eacb9186822622efca68e&amp;chksm=bc49011129982c05eead20fb67218b69ce3752b12abc81e4214bdcf7a1577e68b537c09add9f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[ARTEX关联服务器暴露，19个AI黑客技能被用于攻击韩国银行]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3pnPUxx7lqPpoibgozpWj1BdVTZu2jsyBPypOic1Wz1g3gTicdOJyEUJofapUpK1SG3hTBsVyPAtAArLsu4nrvWSfibEuibbhjkxFw/640?wxtype=jpeg&amp;wxfrom=0"/><p>与韩国金融机构ARTEX攻击相关的暴露服务器，共披露19个定制AI skills，覆盖Web应用测试、Android设备自动化等场景。Hunt.io在关联ARTEX控制台的一台香港暂存服务器记录中发现</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352616&amp;idx=4&amp;sn=f1bdef445b2c3cf9366335d58e81cbf2&amp;chksm=bc142871d2a008ee8de147a070505c94767b442da9181df8d0eb3988609da2cc71bc8c34766c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Linux内核存在21年历史漏洞，攻击者无需登录即可绕过防火墙]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2C4oBPoZvaqWuXMic7jDTCUTiaU8A8oKNjWA30K5Mk7DckBbibopg18dhGP4gzcicW8icR16QI8WL25ZGnKDo8ic30Byib2t5YwW1hzs/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01漏洞影响Netfilter组件无需登录即可绕过防火墙规则Linux内核存在一个严重漏洞，远程攻击者可利用该漏洞绕过部分有状态防火墙规则，向本应无法访问的服务发送流量。该漏洞编号为CVE-2</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352439&amp;idx=1&amp;sn=e98450f689fb27262d6896e524cf8e69&amp;chksm=bcb26d89e48e4088626861df7f36d18593147647b4a9bb6754a870dd95160493bb36a92a1bc6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 06 Dec 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
