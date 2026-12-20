@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[业务负债与身体负债]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907mqQ4DjMIWT5EyokPWA11hsiaf6avAMTsAUDlwfD3F1iamsicxMhBP3HAXqMuO05dCqVyC5IniaWvhRgXcFxsTDW54mj92ia0XmCM8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：昊俣今天不讲 AI，聊点更贴近我们每个人的话题：负债。这里说的负债，不只是财务意义上的负债，还包括业务负债，甚至是身体负债。对于业务同学来说，不管是从 0 到 1 完成一个项目，还是从 1 到</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812244&amp;idx=1&amp;sn=5c79862d1b7189481002b166836f5f0b&amp;chksm=bf904846e23445fdc99cfac3ee669cefd78f5c2eaa9006282ef459a3d58ff0cfe4eff7601e47&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 18:09:51 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz906wr1TWM1BGO7VvMVicdfmsDgc2EHqYBXKhe3eyGdp91GaxfsJJUmwfybeYFOzdnwO65OMuIKuCEA22boHMMPwQMS5W3UTNZ8pk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：zilongliu你在输入框里敲下一句「帮我改掉 README 里的错别字」，几秒后，屏幕上出现了「改好了」。看起来是一问一答，但这几秒钟里发生了什么？模型是怎么「看到」这个文件的？如果这时进程</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812211&amp;idx=1&amp;sn=f7a675689d737f06437d4624c8552cf3&amp;chksm=bfb5f54e8a972c6d7680668c8fcf4e4182d57468731c0df0b8c4b0aa6bf335e9591bc2ef9ee2&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz905MRDGK4aTlc8WUEooG4UR2a2Beq4Er4HnZGrGZjjJPQ73Vq8s5n1xsbX4F2gsPMvYqxjcoJ89lMIluRsfs5rvrMttRoF008bk/640?wxtype=jpeg&amp;wxfrom=0"/><p>话题背景你有没有被 AI 一本正经地“骗”过？现在越来越多人开始用 AI 辅助工作和生活，但用得越多，也越容易碰到它“装懂”的时候：编一个不存在的知识点、推荐一本查无此书的书、把错误的代码解释得头头是</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803958&amp;idx=1&amp;sn=9ffde51b32770be812fd7d9743ae7f7f&amp;chksm=bfdb03b93a318febedf155e9acfdd3ad040a9c9f7f994709781c220058331bde33c31c37fdb7&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 02 Sep 2026 18:19:24 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从Vibe Coding到Vibe Worlding：AI开始自己“造世界”了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz904vkNibpyWYeqF2dXNusMRAxlpFAIlnuvZhNqszTiboLXeH4O4pMBIvSgjkwbjopaicDQDeu8QvurwCRYEZfDiaWRDpm7HA5iaYjPWo/640?wxtype=jpeg&amp;wxfrom=0"/><p>如果说 Vibe Coding 让「写代码」这件事从「敲键盘」变成了「和 AI 对话」，那么今天要介绍的这项工作，可能正在把同样的故事在 3D 世界构建 领域重演一遍。开源地址：项目主页：https:</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803909&amp;idx=1&amp;sn=86e196bd070ef323abc0b62f99bd4cac&amp;chksm=bfc99edf23f6637d92fc2469f9ec4d1e59c38027733fe4dfbec59cc34e16943768171836e947&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 31 Aug 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

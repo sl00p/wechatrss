@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX0UPhMy9HsdwHFvmVvzGxBc2MpKvLg1YS2jkZsYBhdom1XPZ857q8fKT3vtibo2C9RruHGA24ad3My7Fq740h62pua2iaqRC0MtQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>过去一年，AI 正在制造一场前所未有的“漏洞爆仓”。借助通用大模型与自动化代码审计，全球安全社区与厂商收到的疑似漏洞报告数量呈指数级飙升。公开行业数据显示，仅 Anthropic的Project Gl</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353489&amp;idx=1&amp;sn=0005115b9af437bf8cd24b7c74a7b06c&amp;chksm=bc3f97d4775ca1259675900c05c73560123da9c2f86690756a01cf122c0782168427bbdd9c6e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 14:08:44 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Linux内核Dirty Wrap漏洞，潜伏8年利用仅需数秒]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3h3mwKicw0zrQX4DLst5zetJEMj0yky8F8ozuFKSrVD6WrUMJa6N2KVSV8reLOwbic8ZMqP8Che4USllwwZsKzBgM28fqjowDVQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>名为Dirty Wrap的Linux内核漏洞可使无特权用户在受影响系统上获取r</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353458&amp;idx=1&amp;sn=d0cdd102d4e3a32e1b84fd72f8a20eef&amp;chksm=bc629a7d9e56460b51eef92fa5f6b751f47ca6ebfc1fce5d02df1f434809fb0edc121ce34703&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <title><![CDATA[美国NSA要求AI实验室暂停AI密码研究，正酝酿更严格管控措施]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1DDmVPlafRyfyx9ia3kIHTicaphrqW4gsqmgZMwnyiahaCpzotibjoy1qK2w3uia112XhNNajY85KYB3ia0Lo9Pyh0q3TVMpnBIrwAs/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01NSA拟收紧AI密码研究管控已要求头部企业暂停工作外界日益担忧，先进AI模型可能很快破解支撑大部分互联网运行的加密协议。在此背景下，美国国家安全局（NSA）正考虑对前沿AI实验室开展的密码</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352616&amp;idx=1&amp;sn=802f28c2a261c62b2031f7a4bc67034a&amp;chksm=bca8ee8f3ad04e72da3117bb1347b71f256557f32676baa2a49a066b7b4abfadeda13e745e20&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Exchange 0Day漏洞遭在野利用，针对Outlook网页邮箱用户]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0YjUtgYUricq6fDxTapoyfBK2fUS1s2GJyo8rmkW0xOJXkgFwnXTQYEIZHsH6rbTmPeJicnHF7wlgTiayqQgYGib9cNNv4ba7icq8g/640?wxtype=jpeg&amp;wxfrom=0"/><p>微软已证实，攻击者正在利用Microsoft Exchange Server的一个高危漏洞，可通过受害者的Outlook网页邮箱会话读取或发送邮件。该漏洞编号为CVE-2026-145693，于202</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352616&amp;idx=2&amp;sn=2c42148140950b132e5bbffcf393c297&amp;chksm=bc45995596415ba8a79ee8f339dad05c5de90bdcf6dbcaaf011cda6f6ef55b136cb20771c62c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 07 Dec 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>

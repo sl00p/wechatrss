@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[最近比较出名的软路由雷达逆向]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2yRDhicCjadyIQlhqVkicT2vKicah8VnnuXEhTzzLGdYwSAD1OwKAbbzvaD5JjTqNgjrGmibPfMfBszNp4UQWl9hs0VXVHJWh7BKY/640?wxtype=jpeg&amp;wxfrom=0"/><p>WD 采集器（wd-log-capture）逆向工程：完整工作原理文档说明：wd-log-capture，路由器侧对局流量采集器，ELF32/MIPS32LE、Go 1.26.0，8,126,657B</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625513&amp;idx=1&amp;sn=6c9947944008455086528989fe648174&amp;chksm=b059c848e0c88645e5ba9a35958afd048da08c10ae0a552e853dbcdb2502ec66b75ca1efaf49&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 18:01:15 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[微信安卓端曝零点击RCE攻击链：Candiru间谍软件可借好友请求植入恶意代码]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2hWURyu7mbCZao0wPibFdjsgM5iaia9ibC0CI1pD3B2xj2icfaULrOVgdeNCibEsrXBY3p2gOm3Mh4yTyOPGnTzEBgyoWLrfsmQBCXw/640?wxtype=jpeg&amp;wxfrom=0"/><p>无需接受好友申请、无需点击链接，甚至不需要下载附件，仅通过微信好友请求，就可能触发一条针对Android用户的零点击攻击链。近日，Citizen Lab 发布研究报告，披露了一条名为 BADFRIEN</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625513&amp;idx=2&amp;sn=e15c91b0f97cb085cb30f7513ff42489&amp;chksm=b01da58bcdab46f8244daae9ab7547ee34ceb09a24644b892dd3219058ca32b26cc0710035c1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 18:01:15 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2bvcQpjzWhR3ZKsVZDBuFalElso4eEiaN9tPZMubqFUUMAMRBHH1A9H1TAK9H9ganBNQLLZpCDFUl792GgU3Tlte23XY47jYzY/640?wxtype=jpeg&amp;wxfrom=0"/><p>系统0day安全在真实的企业安全体系中，防火墙从来不是“绝对安全”的代名词。相反，它位于所有网络流量的最前端，承担访问控制、协议检测与入侵防护等关键职责，是企业边界安全中最核心的一道关口。正因如此一旦</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625513&amp;idx=3&amp;sn=8189cd4cfac9716973a2d3dbd5488d9b&amp;chksm=b0592b676310d28ef4e2dcebe71f01698bb0cba4bfdb4ee9eff82d4c67daf5ae21d9e2dd2a06&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 18:01:15 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[2026首届上海AI+网络安全前沿论坛成功举办！]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0eh7y1BicrEBXRt6jicVeTRsuVOov0GDV73WeEeAE0O537icEZic1RxbZIj6KhcyzrkIKMdibo8gibgu200ibPUnNeTApM1y5qubo2lw/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年12月18日，「2026首届上海AI+网络安全前沿论坛」在上海成功举办。本次论坛以『AI对抗AI，谁在重写网络安全的攻防规则？』为主题，邀请网络安全领域的技术专家、企业负责人及产业代表齐聚一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625501&amp;idx=1&amp;sn=4ec77a8ab986bf48262478bbd013b772&amp;chksm=b09cf689467cee423a0e095f99f88d4b6a96f2bea9164e05ec565444d51c3b63dfd64ba3ff80&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3axmjzV1SBtq9H97RpeCMjuSsI2LPgSvEFqqKGvVb0EzZIrBUbtrJxQPpU75gHPOaRiaRKa2icgVEXbHdkylPfxy68QS63vf9UY/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，Linux 内核 NFS 服务被披露存在一个高危安全漏洞，编号为 CVE-2026-99362，代号 NFS2ROOT，CVSS 评分为 9.8。该漏洞可追溯至 2014 年，攻击者在无需身份认</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=2&amp;sn=ebd3d7d8b75c74bda67828f625ffbb42&amp;chksm=b0ed320efa1ef0158132e1338f1f78e18e6a21ad4886319d77206753a2371a932f94e9050b47&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[今日更新1节 | 当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2bvcQpjzWhR3ZKsVZDBuFalElso4eEiaN9tPZMubqFUUMAMRBHH1A9H1TAK9H9ganBNQLLZpCDFUl792GgU3Tlte23XY47jYzY/640?wxtype=jpeg&amp;wxfrom=0"/><p>今日课程更新Part1在真实的企业安全体系中，防火墙从来不是“绝对安全”的代名词。相反，它位于所有网络流量的最前端，承担访问控制、协议检测与入侵防护等关键职责，是企业边界安全中最核心的一道关口。正因如</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=3&amp;sn=3fa89cf79b05af7ef3caebdd6788b1a3&amp;chksm=b04b2aadd7d469aae87fd779a8c3782e3f0549d97a3d220b67f535c475f549b7a105614328b2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[安卓root方案APatch SELinux_hide mmap ABI漏洞分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K128uIczOsD4oRxsLlu7Q6e24SMUppHUUfAscYm70Ibc9FZygGQ2WsvrSkw69WG7L4SS43oOibib8iclzNAEUbm3jm60ZczsCAxaE/640?wxtype=jpeg&amp;wxfrom=0"/><p>KP 0.13.9 SELinux 隐藏功能漏洞技术分析——/sys/fs/selinux/status mmap ABI 违规分析（检测验证示例见附录）分析对象：KP（KernelPatch）0.1</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624657&amp;idx=1&amp;sn=1414b6655d95ee3d6f624881d5d53838&amp;chksm=b0aacb00b4098784c61f3d52f76a5bb4542ff6bd1b7394e34e82d1f90497792f1288d5672e0a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 28 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[检测大全：Android 检测对抗源码级实战（配套3大自研工具）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ItbR3fcsibiaONcwgiaYvCOgtJXLR05MtfJwgmQYvUbamHPklcry0An8DP5yqxCbPZZabFnkfMFgrX5TMGwYsYib4CY2kRVjkacQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>-写得一手 Frida 脚本，却屡屡被加固检测拦截？-网上找来的绕过方案，没过多久直接失效；-遇到 DexProtect、Promon 这类企业级壳就束手无策；-只会打地鼠式修补，不知道检测究竟从何而</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624657&amp;idx=2&amp;sn=dbce1e15992286f8f4310873235a8e1d&amp;chksm=b0352ab998656c4f89cfb923327eaa75864b0866cc61825e716b886db8d43db973a0846b9c6c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 28 Nov 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

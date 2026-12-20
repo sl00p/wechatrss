@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[3.0版本，基本跑通了（欢迎围观）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXctTpSHv5VtPiaicM9kkz9yF9yhtcxKCad0fxXrVT7YuVQHFYl0HicdRgDuj2xb8ddEXtv06v1mtL7hURfUaWrhBUWVjyCdPEdBuw/640?wxtype=jpeg&amp;wxfrom=0"/><p>贴图号，AI辅助，全流程，经过一个星期的迭代，基本跑通了。整个实践的过程中，有两点感触很深：1. 业务场景，比 AI 技术更重要；2. 手动用AI跑通一次，容易；全自动、长期、稳定地输出，不容易。过去</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982488&amp;idx=1&amp;sn=dfc5098e39b2b3c121ff0cfd19fed7f9&amp;chksm=bca59c3c11a82f8f1ef03cf52e242a6edb72ea15a99d362d05b7d322fa048f3d06b81bb4277f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 17:24:09 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[最近在用AI玩贴图号，试了几天发现：跑通第一次，确实很惊艳；但跑一百次，结果就很拉胯了。想要稳定，高质量，持续交付满意的业务结果，比想象的要难。 花2天就跑通了初版流程，发布了首篇。可多次执行，不是跳步骤，简化步骤，就是做了其实没做，各种问题就出来了。 为什么会这样呢？ 其一，贴图号全流程这个场景，其实比我们想的复杂。 ​ 业务流程长：账号定位、选题策划、内容创作、内容发布、互动运营、数据复盘... 一环扣一环。 其二，每个流程内部步骤也多。 单说内容创作这一步，就得分四步： 1. 全网调研收素材； 2. 设计标题、正文、标签，定贴图数量和每张图呈现什么； 3. 按内容生成图片； 4. 整体复查。 手动跑通一次，容易。全自动、长期、稳定地输出好内容，很难。过去一周，我迭代了三种技术方案。 ​ 方案一：只用业务 AGENT.md，文字描述全流程。​ 优点：上手最快，一个文件写完就开跑。 缺点：全靠模型现场理解，质量忽高忽低，流程一长就乱了。 方案二：AGENT.md + skill，把 know-how 沉淀下来。​ 优点：每个子流程的"怎么做"被固化，质量明显稳定，还能复用。 缺点：只解决了"怎么做"——没有状态管理，没有校验，出了错流程自己不知道，最后还是得人盯。 方案三：AGENT.md + skill + 工程代码。​ 优点：状态机管流程，schema 限格式，test 和校验管结果，证据检查防编造，真正能长期稳定地跑。 缺点：要写代码（当然也是AI写）、迭代周期较长（不断跑案例发现问题，修复），很难一步到位。 我这么一级一级升上来，现在输出基本稳定了。 贴图新号，“沈剑和他的朋友们”，首篇如下： 《<a class="normal_text_link mp_article_text_link" data-itemshowtype="0" data-unique-id="mxvdsx5x-fesf67" target="_blank" href="https://mp.weixin.qq.com/s?__biz=MzMxOTIzNDE2NA==&amp;mid=2247483674&amp;idx=1&amp;sn=6800c8064a24667efbecc27316784557&amp;scene=21#wechat_redirect">为了拿高分，AI会作弊吗？（机制决定了会）</a>》 欢迎大家关注与互动，成为我的精神股东。 未来一个月，会在直播中分享自己的贴图号 AI 实践，并在星球分享所有 PPT、工具、skill、提示词... Ctrl+C Ctrl+V 谁都可以复制。欢迎对 AI 实践与副业感兴趣的童鞋参与。 《<a class="normal_text_link mp_article_text_link" data-itemshowtype="0" data-unique-id="mxvdsx5x-fesf67" target="_blank" href="https://mp.weixin.qq.com/s?__biz=MzMxOTIzNDE2NA==&amp;mid=2247483674&amp;idx=1&amp;sn=6800c8064a24667efbecc27316784557&amp;scene=21#wechat_redirect">为了拿高分，AI会作弊吗？（机制决定了会）</a>》 新贴图号，有些功能100粉才能开，大伙帮个忙。 也欢迎预约直播，一起来玩。]]></title>
       <description><![CDATA[<p>最近在用AI玩贴图号，试了几天发现：跑通第一次，确实很惊艳；但跑一百次，结果就很拉胯了。想要稳定，高质量，持续交付满意的业务结果，比想象的要难。 花2天就跑通了初版流程，发布了首篇。可多次执行，不是</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982480&amp;idx=1&amp;sn=1d85cf2b4b59173fa7ebcd5cd696b3bd&amp;chksm=bcc0af3704f208a35c8b4ed27053d79a63f434cb468954a785784b5094efdf198b82e5ee018b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<p>做了一个《49天企业AI编程实战行动营》项目，一期要结束了，今晚结营，会做一个结营分享。 第一部分：开营问题回顾。 AI发展迅猛，对什么样的人最利好？ 1. 产品判断力，设计判断力，技术判断力，谁</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981807&amp;idx=1&amp;sn=4555571a88bc1038030d62a78b8b15f3&amp;chksm=bcf65a85c692bf9979463737b8f1bbdad2b9fe5c43390c213525579c02eda16c12f5e574021b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 23 Oct 2026 19:10:36 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[架构师之路，25年干货精选（1年，261.3W）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXdKAfs8qEkhFDbXLW5fmia27icF9JyyNZweG6t2zzvgcy1L9JxIDQLmklicYUnlNvjIVIOoqaDqnMe6Ap9VBCyTdNn0D54kibOBKuk/640?wxtype=jpeg&amp;wxfrom=0"/><p>每一年，我都会做一个年终精选，例如：《架构师之路，24年干货精选》《架构师之路，23年干货精选》25年离开职场自己单干了，故极大提高了更新频率，343篇，收获261.3W阅读。25年的内容很纯粹，主要</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981805&amp;idx=1&amp;sn=a8d5fe606427d7274b7e6ea63ef22e76&amp;chksm=bcaa1d67eaa8d8e88fd60dfb753e3ec555a9d0ee875a79606d6bbd7128dea56dd8a51ac1945d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 22 Oct 2026 08:15:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

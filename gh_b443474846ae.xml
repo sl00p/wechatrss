@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[当 Agent 成为研发主体，淘宝如何重构软件生产体系？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNh0KCVL8CrtoJcTYCDg1DvlbdFL80c5UFxiaHzxsWaiba4XAlYibQgvOnbnpS28Ucr54WUoPmYsUuOy17nCQ5hPE3khc4wrasrl0E/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ 姚戈 当一家互联网公司的核心产品趋于稳定，技术团队的工作也会发生变化。基础架构逐渐成熟，从零建设大型技术系统的机会越来越少，更多的工程工作围绕业务迭代、体验优化和系统稳定性展开。AI 的发展</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299830&amp;idx=1&amp;sn=36a219ed76d58e231f333060f0f274bc&amp;chksm=bc2994dde45df571b83e0bc1bd020afcc0e2bd6f810ff3bbecb19bb5f0f15e7999a62f6ec35b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 15:53:09 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[继 OpenAI 之后，Google 也押注决策型 AI 模型]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgZSRd5dVfq4vjxPAribmAWh83bMTWoCGHnGt1FwGQlyKWDea58lorc8DluMcRkPHDudzBcf0fruMVOh2SgMMp9hLBo8fpw4KDc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Hien Luu 译者 ｜ 田橙 Google DeepMind 近日 推出了 Gemini Decisions API 及其底层模型 Gemini Decision 1（gemini-de</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299830&amp;idx=2&amp;sn=a3849ffd27bdcf161349e40b1ddc88da&amp;chksm=bc7dce782d979c777278b1d89e0ffb92486b00efcad367a22f869f5ce9e3341610777fe952e4&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 15:53:09 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[GTA VI 下载峰值达 122 Tbps，按云厂商标价算一小时要 270 万美元？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjk7O1QIOEgYjaVHuH5z0picwmSn45qsVUbVM2PJ5DmhkEEK0y7zibNYTSaXb4v1JKqGH7ggjicLiateRYvRw2QIzRPdia7MI8UFG0o/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Renato Losio 译者 ｜ 田橙 亚马逊云科技近日披露，CloudFront 承担了《侠盗猎车手 VI》（GTA VI）逾 200 GB 游戏下载的大量分发流量。仅游戏下载流量就达到</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299830&amp;idx=3&amp;sn=42d3f305efd04fb9a4308f6db07aa102&amp;chksm=bc803bf76854d86b85cc06087129e1c31d3d68272c63506fbb1e53328a4445991ad22de227a0&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 15:53:09 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjdd2JCBMJHf0NBCQLFBQgXnyCK9FIDlVKRXScWKv36Mia2G9Rg0dOhKbL4YKLtqr83ZOfibMTGibfPjc6vpCyDWbxsXNFiaToHb4U/640?wxtype=jpeg&amp;wxfrom=0"/><p>策划丨 AICon 全球人工智能开发与应用大会 12 月 18-19 日，由极客邦旗下 InfoQ 中国主办的 AICon 全球人工智能开发与应用大会·北京站精彩落幕。来自开发、架构、技术管理和产业一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299760&amp;idx=1&amp;sn=44d2691d3aca58db71c8b73327bf61e8&amp;chksm=bcdfbf41280d8d31880537e87fdbf7bc228d7cac7abee88d21fdfcfa190b30c949fb9dfd6400&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhjraYUaYIztHx3TbrXoaSnYniasacMKrXUEC7icUGE2I6Fx4WM5FTD6FL2xoPb418QaxsYm3ibcQqGibncRwBIgvqYYyT9ibLMBnDI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜Aloudata 创始人 &amp;CEO 周卫林 最近看到一个特别有感受的视频。视频里的场景很简单：老师用 AI 出题，学生用 AI 答题，老师再用 AI 批改。从表面上看，教学链路里的每一个人都用上</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298691&amp;idx=2&amp;sn=35147b598af0d1fbda76f70afcd3e69a&amp;chksm=bcd6b79688745477ec73ceb3f695bff26dc636a7df548130b6e134f97f87dacda0e6c52a68be&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 05 Dec 2026 11:35:16 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[用 AI 审合同，准确率达 91%，但 Uber 却没有让 AI 取代律师]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgTZspKHLH8Y6TRe3yqqq53ibQtRYEADPWOemEOcTbHNb7OxJZyHyVXgUaPYhJRmWIOlia0U7FNvdsJ0lNiaqicjM4B6APyfw9GXPc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Leela Kumili 译者 ｜ 田橙 Uber 表示，其法务合同修订智能体将平均合同审查时间缩短了 20% 以上，AI 生成决策的准确率达到 91%。该智能体集成在 Microsoft</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298691&amp;idx=3&amp;sn=528486af62ed8f5a8e81670ca56712c7&amp;chksm=bc1d1a59aa6dd87afa4863f1b33658de1f95ae1ce86b201674d831b91879603c1f299bdb0a88&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 11:35:16 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[数据采集、AI Agent、系统安全如何协同演进？观测未来大会给出新答案]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhic6sribMPcSoHC6BXx6GGNmOYxIEBZBXpL6Viam054ic9B9WX3nRQ4WoAFdAblEKFz8iajhYA7ApWCIWju5x79gHCyEYTRII9Fz9Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 高梦霞 当 AI Agent 开始进入企业的研发、运维和安全流程，一个新的问题逐渐浮现：系统运行正常，不代表 Agent 完成了正确的任务；工具调用没有报错，也不意味着最终结果符合业务预期。</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298622&amp;idx=1&amp;sn=7cebfbc5e934c3c973243e32339b2b96&amp;chksm=bcba587ca9885ff01ac3440067c07ca9022884d97a1c6f09306edb862890d91c5851d2f143b6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 16:43:42 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从微服务到智能体：分布式系统的下一次演进]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjyswe3ibfhRQm11PvibnY5CDuDjklvk0pNL5mpO5MsXLhpoxRS3Z6iaCjZOgllIP8UGpeGAxLgnchzPjIRLa8pmEc1jdOngpBlbQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Mallika Rao 译者 | 张卫滨 核心要点智能体 AI 系统把分布式系统的设计从编排服务转向在运行时编排决策。与微服务不同，智能体系统引入了由上下文、推理与工具选择驱动的非确定性（n</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298622&amp;idx=2&amp;sn=4bef932958abb2e6a47b519ea6c6490c&amp;chksm=bc7e2c29e559ddb1bb9869737c61b9e1bf30d3cbb30a6841b191096ec92ae78c2def6d9cdf6c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 16:43:42 +0800</pubDate>
     </item>
   </channel>
 </rss>

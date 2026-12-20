@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Mooncrack瞄准AI网关：三条窃密路径直指云端凭据]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOq9mia3KbMBwNaIc2S35rxiaY9vAcpCcYU8EICaEl4SpicYAdNtx7sXYcOCclRbXjWnuMiayN1EqicEGVL2DRfuibecQaH6cgkv4bUHD8/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · AI 基础设施安全Mooncrack瞄准AI网关：三条窃密路径直指云端凭据攻击者围绕LiteLLM代理与MCP工具接口，连续尝试SSRF、Python代码注入和SQL注入，并配合默认令牌</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521842&amp;idx=1&amp;sn=a350c9b99a2800a11f197c30eba1a810&amp;chksm=eb0ba78cbd80644df7b925713954570ca80833107cc7f267279055854ca4cf0fd8f824f4cbe4&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 21 Dec 2026 16:49:01 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[每周高级威胁情报解读(2026.12.11~12.17)]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqibossSUg9xicaYOYna3F9PJmqAruicAsVeY54ICDngq0t5jnPSEibkBvwlQ8pTK3aQeibcSzaJpoIFqtjDQzGbACzTt9xibVumD6qjA/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026.12.11~12.17攻击团伙情报Lazarus组织针对全球94个国家和地区开展大规模金融收割行动Silver Fox利用Telegram钓鱼向白俄罗斯投递ValleyRAT微软披露Secr</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521834&amp;idx=1&amp;sn=40ceda2a4f91adf9650aba0cfafc6ce4&amp;chksm=eb84da52afcae29dc017ecc8dc14aa4c12b416536694c95cb1198aba5d4869f6145ea7887d93&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq8ZIZ8yiaJAX9iaj28HUL1SYnxBtibEDtr0IXQjWErwnxGv4ZqF9biaXNrxib7ia7x1JicPS5Y4dPfy6RRQuiaQvkBC8hsaibNKIhdic8uGE/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报解读 · AI 安全 · 自主复制AI 蠕虫预警15 台 55 美元电视盒子，跑起 260 亿参数模型Anthropic 前沿红队实验证明：小型 AI 模型距“在商用 IoT 设备上自我复制”</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520896&amp;idx=1&amp;sn=4f25137305c30f83f32b95c65f31a6e4&amp;chksm=eb19da5e9edc969fb2b6b937951a96c702041bcd36b782c1b88746227e3e2ed21231ad5c57f6&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 14 Oct 2026 15:09:58 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[半价Ledger的代价：藏在屏幕后的间谍芯片，卷走近亿美元]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOq8E3Ia4d7dJlIXMSXMjt46RFCzc9My4rfXz2AbcaDUEicVm2L4M0wCyRMu0P67vCkIqATY57gbU5tnMpMz9SWibmKQg1yeGNgCPA/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · 供应链攻击 · 硬件植入半价Ledger的代价藏在屏幕后的间谍芯片，卷走近亿美元东南亚经销商 CryptoBilis 渠道售出的部分 Ledger 设备被证实藏有“未经授权的硬件植入物”</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520882&amp;idx=1&amp;sn=2b65d9a3793fe401523f120dc750f0f7&amp;chksm=ebf1cf390fa32e1f69f342083eea1df3d9b21daeddae4fc215af2b42a916d0ad16b2f9eb3477&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 13 Oct 2026 17:21:26 +0800</pubDate>
     </item>
   </channel>
 </rss>
