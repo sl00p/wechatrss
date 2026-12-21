@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fee7xtAmrVwVB3YicY3ZubibHxxibjEQIvMicHYicDR6gqal3X1t7VJDHibm10ibTKFgR6tN0KBH4uTIyGsibpDMsic0nHB2yzP4iaJYMH2j4/640?wxtype=jpeg&amp;wxfrom=0"/><p>论文原文：UBASE: An AI Search Engine for Trillion-Scale Vector Data Management at ByteDance，更多技术细节，欢迎点击文末</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525864&amp;idx=1&amp;sn=8aef15a7db53eac6a22715357d8ba32d&amp;chksm=e8c62be4f67f093228998b9cf4cf3806dc3e1d076296d6221daf152b2fae4546af06e5a2b04e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[基于 OpenViking 搭建的 AI 同事都可以做什么？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FedBB3FPJQd7iactg6GLumEEGY2DenreKk5A8QuX3nGjrNXOSGTFsN3uD7y7VpGwmwGiaaJibJ3RI4cXrBbsNDOxS3AsRZqwgBBrl0/640?wxtype=jpeg&amp;wxfrom=0"/><p>重度用 Coding Agent 的人大概都熟悉这画面：屏幕上挂着三四个终端，两个改不同分支，一个跑测试，一个查日志。同时私聊有人问上周定过的方案，oncall 群又来了一条追问。人能同时盯住的活跃</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525864&amp;idx=2&amp;sn=6d4574eb49af997a5f8f1e8455def48d&amp;chksm=e8634c24b11566982a31cc918ac13fb984a4985dc7632de65b2cdd018a4c6641d318914ce89e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[梁汝波：坚定投入AI，把模型能力转化为客户的创造力]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefKGufzJfHl3ZpAkkTogNibSSaq1nwIzDQfSLO2a8ZLfyNq7rX1GPjFtvQ8M3yguMaiasAutgCgptibwUBDOP8g9nXGlNIbNa89k8/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月16日，火山引擎Force原动力大会在上海举行，字节跳动CEO梁汝波在现场做了题为《智能激发创造》的分享。他结合协同办公、视频生成和前沿科研等案例，介绍了字节跳动如何把模型能力转化为个人和组织的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525811&amp;idx=1&amp;sn=86715dabdc05b04787e711a075e12801&amp;chksm=e80c8fc184fd4855c424f02a3ff44c555d4e9306d91fc17dfabcf8bb59226b2aa5a017a17985&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FefA5tLKBdSy5nm0Ex2lMCibIxOqkhmJexSuEVr0k0DiaQ8mxa570QIGzTT0ICESz4wicVhxABMxGdaTBBKVgJsKrHQzG9ic3czMgRs/640?wxtype=jpeg&amp;wxfrom=0"/><p>从一通不敢回答的电话，到一套跨平台、跨 Agent 的团队知识周三下午，客户在电话那头问了一个再普通不过的问题：这票货没保价，出了问题怎么赔？你刚接手业务不太熟悉，在工作群里问了一句，结果：——老王说</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522837&amp;idx=2&amp;sn=bad9384fcc463a40aca07d4a442c7121&amp;chksm=e84daadb7ed9800f8c3e9b78d211e36d529227afb50e187d7647f6b30b4e763eb08b647fb773&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 23 Sep 2026 18:02:59 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Agent 已经进入工作流，文件还要靠人传来传去？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fefqp207cGwpC5gLoD7PeHw6PInBS9kM0fjO0QoMU2eaREuovNjX3WIEp84vzaiaeznhcRjFlqdQBy8jvoPLFmRicCk2W2ys28t30/640?wxtype=jpeg&amp;wxfrom=0"/><p>让 Agent 整理客户反馈、生成分析报告，已成为不少团队尝试 AI 办公的起点。但围绕这份报告，仍有一系列工作需要人完成：把资料上传给 Agent，把结果下载下来，再发给同事审阅；同事补充最新数据后</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522794&amp;idx=1&amp;sn=f78bb16a0448933da06fcc4d353de927&amp;chksm=e8609d95bfc966b366f967a320853e5a3ead7fbafc2e3b9d7eda0fe927304fa5cff22b17e1ab&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 22 Sep 2026 19:11:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[一图看懂 ADrive 跨产品协作实践：文件通了，Agent 就通了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FedRdg3icf2QoTBGTt9JwcRe3VxseFiaAkCPJxL2hlP3jZxpibubEt0bpITRKygFKLMuzlIfEjibBAjw1dmOBX0vzsriboR640Qzx0JE/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文基于 ve-adrive-cli v1.0.2。文中的品牌、项目和文件名均为演示示例。GitHub Release：https://github.com/volcengine/ve-storage</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522794&amp;idx=2&amp;sn=50a39d3e2016757e656d911c1b6fffff&amp;chksm=e898d68af038804a4b48c4ec5d4c803381f67af43124f97a44f7e4a9e02d942a58db6b349e4b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 22 Sep 2026 19:11:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

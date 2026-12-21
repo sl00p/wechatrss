@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[确认裁员15000人，赔偿N+5！]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXdqfyWhln3C997oFEstjXvs1TJDkWuI1HFWPEY2Uveibe5ibMEpyEaDmfQsOjKNzDDVm2C6AhKXSnZCPs1iaPzgiaicDPic8SuZrGPj4/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年底，快手、三星裁员消息满天飞，大众计划裁减约15000个工作岗位，新浪更是网传裁员75%，阿里财报甚至显示员工减少了110896人。看似就业行情见底、机会变少，其实是：程序员的高价值赛道变了</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982495&amp;idx=1&amp;sn=05669d858539f3e21158312e8e16eefd&amp;chksm=bce8cea17bdbb7f857ad2188b73150ed26518a32800898b70660e55c7f49b5fe7ccd377ee2cb&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 11:46:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[3.0版本，基本跑通了（欢迎围观）]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXctTpSHv5VtPiaicM9kkz9yF9yhtcxKCad0fxXrVT7YuVQHFYl0HicdRgDuj2xb8ddEXtv06v1mtL7hURfUaWrhBUWVjyCdPEdBuw/640?wxtype=jpeg&amp;wxfrom=0"/><p>贴图号，AI辅助，全流程，经过一个星期的迭代，基本跑通了。整个实践的过程中，有两点感触很深：1. 业务场景，比 AI 技术更重要；2. 手动用AI跑通一次，容易；全自动、长期、稳定地输出，不容易。过去</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982488&amp;idx=1&amp;sn=dfc5098e39b2b3c121ff0cfd19fed7f9&amp;chksm=bca59c3c11a82f8f1ef03cf52e242a6edb72ea15a99d362d05b7d322fa048f3d06b81bb4277f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXcsMNibfFcAawdOJt9zP9qBwfOpvZBgZ6Hnrmgicicia7Yyq21SmeybLDkL2ald2MkFHrXzoricxGMspzy31ztjTaITpBdtfcUX39Mg/640?wxtype=jpeg&amp;wxfrom=0"/><p>《Agent原理，架构与实践》第4讲：长任务记忆准备起一个新的系列《Agent原理，架构与实践》。目标不贪心：1. 希望每篇文章有1-2个点能让大家有收获；2. 希望不被骂；本期第四讲，咱们开始。上一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981812&amp;idx=1&amp;sn=72e10c46b44d97a9850a89c22c617002&amp;chksm=bca973fb48e1961c040e3b7e47f3a553611ded6b69d2bbcbc303d82e872f1e4e1d3f171ff8c4&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 24 Oct 2026 12:51:33 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[做了一个《49天企业AI编程实战行动营》项目，一期要结束了，今晚结营，会做一个结营分享。 第一部分：开营问题回顾。 AI发展迅猛，对什么样的人最利好？ 1. 产品判断力，设计判断力，技术判断力，谁门槛更高？ 2. 产品效率提升，设计效率提升，技术效率提升，谁幅度最大？ 3. 职业边界突破门槛，相对来说，谁门槛更高？ 很多人说对技术人最利好，你认同吗？ 第二部分：整体内容回顾。 行动营试图回答一个问题：AI接管执行之后，流程怎么改，人要做什么？ 整体内容设置，就是我们思考之后的答案，研发生命周期里： 1. 写代码之前（规范、工具）→ 2. 写代码（团队组织、从零开发、存量迭代）→ 3. 写完之后（测试与 Review）→ 4. 上线之后（收集问题，问题处理，迭代优化）→ 5. 卖出去（SaaS 商业化） 整体内容，不限定工具，不限定模型，不限定语言，主打一个实操。 知识点涉及：ClaudeCode、Codex、Harness、CCSwitch、Skills、agent、Subagents、Hooks、MCP、SDD、OpenSpec、SuperPowers、Understand-Anything、sub2api、ratelimits、TDD、Repo wiki、refactor、RAG、spec-kit、opendesign、next.js、Vercel、Cloudflare、llmwiki、SaaS... 今晚，会再次对所有内容进行一个回顾，欢迎大家参与。 第三部分：学员案例回顾。 看下在过去49天里，学员们参与直播，查看图文，阅读资料，Coding作业，都做出了一些什么呢？ 第四部分：二期规划。 AI编程能提的提升，不是一蹴而就的，而是需要长期的实践，咱们项目的二期，又有什么升级，什么规划，什么福利呢？ AI时代，一起携手前行！ 今晚21:00，欢迎预约直播，不见不散！]]></title>
-      <description><![CDATA[<p>做了一个《49天企业AI编程实战行动营》项目，一期要结束了，今晚结营，会做一个结营分享。 第一部分：开营问题回顾。 AI发展迅猛，对什么样的人最利好？ 1. 产品判断力，设计判断力，技术判断力，谁</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981807&amp;idx=1&amp;sn=4555571a88bc1038030d62a78b8b15f3&amp;chksm=bcf65a85c692bf9979463737b8f1bbdad2b9fe5c43390c213525579c02eda16c12f5e574021b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 23 Oct 2026 19:10:36 +0800</pubDate>
     </item>
   </channel>
 </rss>

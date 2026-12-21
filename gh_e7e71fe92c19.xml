@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[逆向初步分析华为万兆光猫HN8145X6N：纵深防御拆解、伪壳穿透与特权分发链]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0CiciciaicQO1u84cqJIQLia4H2fjRY6DJD44s9N93DtvDSe21Mv4Vg5ib8icXpLZGfq6ibDbRWpUr3Kv7jibn7Dcw8EkfBddj8MPbsAQo/640?wxtype=jpeg&amp;wxfrom=0"/><p>目标设备：华为 OptiXstar HN8145X6N（电信定制 10G-EPON 网关）核心硬件：HiSilicon SD5182H 双核 ARMv7-A 处理器固件基线：Dopra Linux V</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625523&amp;idx=1&amp;sn=fbe09eaecbb026f05453587cdb2c4d42&amp;chksm=b008fbeb1a1a950364e227400565e8c9001db394b5310306ee98f60ac737ab4e400203b64c95&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[苹果修补 iPhone 零日漏洞：疑已在定向攻击中被利用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1D5zJK7553zPvOlgia3VP28wYEXSibV7pkhkt1ywJp62Ty29e00UwU0p5gO4CWrU8481zHnNEIdJnyHMVqQK09Kld27Mu6C2WvQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>12 月 21 日，苹果同时推送 iOS 27.3.1、iPadOS 27.3.1、macOS 与 Safari 等更新，修复 MobileBackup 零日、WebKit 的 IP 泄露以及 Bor</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625523&amp;idx=2&amp;sn=a5481e89bb03f4a29e943e21c7241eb6&amp;chksm=b0f5eb7c04a81bf31a9dc8b4fdbb9c5ef27419c874fff557d47f364e4c544d1d13b1e8728327&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[30小时玩转 CTF！名校冠军讲师带队，真材实料内容输出]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0gr5Gy0AEXgffYI9KIDQuibonTv2WQTI0k18FB07rIoHLTOia3ZBUwKR1mkn9GIbM8g3Y9ia7UXfUeRU6R38LyaiaaxOjdx8IQuE4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作为CTF初学者，在学习的过程中你是否遇到过以下问题：下定决心想要学习CTF，不知道如何入门从哪开始；知识点太过零散，没有一个明确的学习路径感到非常困惑；学完理论知识后，却找不到一个适合的实操环境来巩</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625523&amp;idx=3&amp;sn=3e8c5ff9016607579a152332a710cc4e&amp;chksm=b0e11fb86c52c53e8c4dffdd3a5cb7d65ee9c89b5e08a0a7ce1a8190d36e81464b96eb476cd8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[最近比较出名的软路由雷达逆向]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2yRDhicCjadyIQlhqVkicT2vKicah8VnnuXEhTzzLGdYwSAD1OwKAbbzvaD5JjTqNgjrGmibPfMfBszNp4UQWl9hs0VXVHJWh7BKY/640?wxtype=jpeg&amp;wxfrom=0"/><p>WD 采集器（wd-log-capture）逆向工程：完整工作原理文档说明：wd-log-capture，路由器侧对局流量采集器，ELF32/MIPS32LE、Go 1.26.0，8,126,657B</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625513&amp;idx=1&amp;sn=6c9947944008455086528989fe648174&amp;chksm=b059c848e0c88645e5ba9a35958afd048da08c10ae0a552e853dbcdb2502ec66b75ca1efaf49&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2yianwAsbSwl0Miayn6oic55MrSumwrvFAN528TVibX9dAquhdBv1JUqTUTF3sAlCF3bapr0fm86wIQSl3UOoja1ibCGfDDibGWkZwU/640?wxtype=jpeg&amp;wxfrom=0"/><p>一款伪装成手机信号检测工具的 iPhone 应用，在苹果 App Store 上架长达半年，却被安全研究人员发现暗藏间谍软件。该应用能够调用手机麦克风进行录音、追踪用户位置、获取照片和联系人信息，甚至</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=2&amp;sn=033b028419aab3730c94421d8811a93d&amp;chksm=b069c9e77bff49f674615417c0bb2cfb41547bcca211bd758640cdc14e262acb53db55fd8dfa&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 01 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[『本周更新1节+彩蛋』冰与火的战歌：Windows内核攻防实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0YbujPnu9sg9oyiaXRJWeKSvNVCW4ljDg56S7hgPVvibw49jNvoL1ngg5zVLdjVOARxfVzsibFbDP5IQB7dgwkibicwdwOKOkibu3MA/640?wxtype=jpeg&amp;wxfrom=0"/><p>彩蛋课堂：OEP注入本周更新在技术迭代如潮的今天，Windows内核依旧是系统安全与开发领域的“兵家必争之地”。它深藏于系统最底层，掌控着内存管理、进程调度、硬件交互的核心权限——既是系统“防火墙”，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=3&amp;sn=29675989c1e7cdc4c3cc342fe46a22fa&amp;chksm=b087dee632a8decbbb82871acdc8a4d1969b7d3d35f032aba72317c5c6ada343c6886b639218&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SDC2026 议题回顾 | 代码迁移中的安全隐患： Android 框架中 Java-Kotlin 并行实现漏洞的分析与挖掘]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1bWLtj90dM79p9TnspLMDLLksEXibngLON5QFHRicwL6icumIicRaA0a97FYR0WJIoYZpMqdpmLDcxLtlyvtRzXaTMr5vs4icqkhiaI/640?wxtype=jpeg&amp;wxfrom=0"/><p>SDC2026 议题回顾在Android框架逐步从Java向Kotlin迁移的过程中，同一系统组件可能同时保留两套实现。这两套实现虽然服务于相同的功能，却可能因为实现细节的不同而产生语义差异。这些差异</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=1&amp;sn=69ddf4d51c4a57d2c6eef3214d4cc73e&amp;chksm=b074ced6569736be2374f6fbfd5b3c335d55f276dd5015ba2c8c19afeaf793af2abc58f224b3&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Linux内核惊现潜伏12年高危漏洞：无需认证，远程拿下Root]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3axmjzV1SBtq9H97RpeCMjuSsI2LPgSvEFqqKGvVb0EzZIrBUbtrJxQPpU75gHPOaRiaRKa2icgVEXbHdkylPfxy68QS63vf9UY/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，Linux 内核 NFS 服务被披露存在一个高危安全漏洞，编号为 CVE-2026-99362，代号 NFS2ROOT，CVSS 评分为 9.8。该漏洞可追溯至 2014 年，攻击者在无需身份认</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624863&amp;idx=2&amp;sn=ebd3d7d8b75c74bda67828f625ffbb42&amp;chksm=b0ed320efa1ef0158132e1338f1f78e18e6a21ad4886319d77206753a2371a932f94e9050b47&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

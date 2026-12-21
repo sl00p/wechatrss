@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从 IIS 异常到批量 .sorry：复盘一次“无明文勒索文件”入侵]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOqibicdZ6gLbicPiczsmMibIagxzfzIOvZ9gfwBuSvWIscTwSY390ib8Yico6WV5xaWcHoUMGibMabl9NiaGDU0sDDiaEEtrmR2BghFazJAibQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>勒索软件 · 内存驻留 · 受信工具滥用从 IIS 异常到批量 .sorry：复盘一次“无明文勒索文件”入侵攻击者借助 NemesIIS（CVE-2026-142748）相关利用活动分四波投递载荷，解</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521857&amp;idx=1&amp;sn=ada9b06f5d6bab486d5ac173a4a0b35f&amp;chksm=ebcaf0e1e74564177cda5cb88d756548452f4d8f1e8fc96748bd40eb91538dcb222f699196ae&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 15:49:05 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Mooncrack瞄准AI网关：三条窃密路径直指云端凭据]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOq9mia3KbMBwNaIc2S35rxiaY9vAcpCcYU8EICaEl4SpicYAdNtx7sXYcOCclRbXjWnuMiayN1EqicEGVL2DRfuibecQaH6cgkv4bUHD8/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · AI 基础设施安全Mooncrack瞄准AI网关：三条窃密路径直指云端凭据攻击者围绕LiteLLM代理与MCP工具接口，连续尝试SSRF、Python代码注入和SQL注入，并配合默认令牌</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521842&amp;idx=1&amp;sn=a350c9b99a2800a11f197c30eba1a810&amp;chksm=eb0ba78cbd80644df7b925713954570ca80833107cc7f267279055854ca4cf0fd8f824f4cbe4&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9NXd0vAjUGgXRb9bVa05rRKic8iavrQQTPFIStAvkapiaPGvdhh0beicv4ib40fu45m2UtukF3FxbZDSAZ65btfuibPFljtbIib9RXJk/640?wxtype=jpeg&amp;wxfrom=0"/><p>漏洞分析 · AI 网关安全 · LLM Gateway一把普通账号钥匙，打开 AI 网关的大门LiteLLM两大高危漏洞深度解析Check Point Research 披露最流行的开源 LLM 网</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520934&amp;idx=1&amp;sn=bb8b0ad66415622209dc02c9845737bb&amp;chksm=ebdf6eda06db33c4921a736923dffaf25e2abfd0cddad8f328895aaa646523c4dae3e1bf376d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 15 Oct 2026 15:09:07 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI 蠕虫预警：15 台 55 美元电视盒子，跑起 260 亿参数模型]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq8ZIZ8yiaJAX9iaj28HUL1SYnxBtibEDtr0IXQjWErwnxGv4ZqF9biaXNrxib7ia7x1JicPS5Y4dPfy6RRQuiaQvkBC8hsaibNKIhdic8uGE/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报解读 · AI 安全 · 自主复制AI 蠕虫预警15 台 55 美元电视盒子，跑起 260 亿参数模型Anthropic 前沿红队实验证明：小型 AI 模型距“在商用 IoT 设备上自我复制”</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520896&amp;idx=1&amp;sn=4f25137305c30f83f32b95c65f31a6e4&amp;chksm=eb19da5e9edc969fb2b6b937951a96c702041bcd36b782c1b88746227e3e2ed21231ad5c57f6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 14 Oct 2026 15:09:58 +0800</pubDate>
     </item>
   </channel>
 </rss>

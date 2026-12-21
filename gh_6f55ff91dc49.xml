@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[GPT-6.3 Astra 被这帮人玩疯了，GitHub 上有人整理了 700 多个案例。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU3jgiaVNKb6OROmHcG01riakUxgfzRuqx5LWDD9CoV00zfXCNrKvXByLoaUnD5BmGG6270QUxFlTS9ydfyUAgib7c7Bt9OdDgmPds/640?wxtype=jpeg&amp;wxfrom=0"/><p>前段时间我不是给大家分享过一个开源项目嘛，叫 Awesome Fable 5.2。这个项目里面收录的小游戏，《黑神话：悟空》的制作人冯骥当时也玩了好几个。不知道大家还记不记得，有一个是骑着自行车在梵高</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539295&amp;idx=1&amp;sn=21fd16526ddfa760d80a911cc46856a0&amp;chksm=f8deb057fcb1db2989e6eda1c407d6334f32ed63f24b7aaa7cc367eb8aa4ca88ec68502a34bb&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 11:13:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[一周涨了 1.2 万 Star，这 7 个项目里，最火的竟然是个开源任务管理器。。。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU1G0k3Q82gTjpCmqqgcE36pnJsClkaRJiafgco8l703Av0EdcXbKD9jQRx9OwH3KBe6ghe3veC9b9K3xq5mh1CfxwicEbtyu5aZI/640?wxtype=jpeg&amp;wxfrom=0"/><p>01给ClaudeCode和Codex省点上下文Context Mode 是个免费插件，能帮 Claude Code、Codex 这类 Agent 工具省下不少上下文。平时你让 Agent 读网页、跑</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539294&amp;idx=1&amp;sn=ba44b92ebf166aaf515618e74205b72b&amp;chksm=f8efa8f24829449e9ebd16d4661a62e4daf110d5be2ebfef675d43baa2b228a282d66bf692f1&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU085m37YqaryWQvrvMe15uicYDX4Jia3sPKJick0iaCbz8SVFgffzEDkvZhlseJk3lsAJkLo2bGTsOEOx3ib5OxaNicopHfW9cg7bjJ4/640?wxtype=jpeg&amp;wxfrom=0"/><p>01桌面太乱，拿块地毯盖住笑死。这个叫 Desktop Cleaning 的项目，直接给 Mac 桌面铺了一块地毯，专门用来盖住乱七八糟的文件图标。鼠标拖过去，把那些文件一遮就清净了。你看，这块地毯还</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537707&amp;idx=1&amp;sn=1331f4af944d2e655349efed37bab588&amp;chksm=f826442d3af49c523fdd7d82b185a71781ae847d7652029fb888545c7ed867dcb8fc84318260&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 12 Oct 2026 12:41:39 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[最近逛 GitHub ，挖到 3 个给力的开源项目，第一个比较硬核。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU1oj6osVliceDPVGSyWnzDibGKLe0cUE0XzEIQiclgUcF57icyW0upqicM4vP0vg41IsXkoPD2fHic7BCg9eon3Vr2zDUGhoTMDIVC6U/640?wxtype=jpeg&amp;wxfrom=0"/><p>01给你的 Agent 赋予 CAD 超能力text-to-cad 给 Claude Code、Codex 等 Agent 工具增加了 CAD 建模能力。CAD 就是用电脑设计工程图和三维模型，机械专</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537705&amp;idx=1&amp;sn=33d14b64d048e4941f677c6800ea90f3&amp;chksm=f81ac9efa4a00d9df2f4e6cf0824017ef29d0e50cd5ce1103bcd74aa558759c169f42f2eb689&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 11 Oct 2026 16:54:53 +0800</pubDate>
     </item>
   </channel>
 </rss>

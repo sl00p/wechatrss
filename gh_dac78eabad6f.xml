@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[微信团队的Harness实践：不改模型参数，准确率拉高20%～30%]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr4SqqG2ftjtwj9sweqCbk6ghKpJ3etvSADicle06xK7ibegyIica8rJUcnIs2znhx7UZHqneZakCIGXOK5MXFzkTphwo4JEITcd8k/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告客服、审核等纯文本类任务场景，任务准确率通常提升 20%～30%；视觉问题检测在多项指标上全面提升 +</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698741&amp;idx=1&amp;sn=7ec82255fa4ca63352380a7cc656a5c5&amp;chksm=eb16b35ad3d37d173a727b1f2efca879698166f7e8e95199424220508c2c0f29e6937e77c752&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 08:45:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[抖动转瞬即逝，现场如何保全？OC 正式开源持续性能剖析工具 systop]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr7Trc6vYhcW7hNJmdK1UJBibBZOLicCA0lAibcc4DVXTw5el3U6KvhzInVtaB0wtFP304Aso39kL6ibichXbd5iaoBFHSdBa28QoUbbM/640?wxtype=jpeg&amp;wxfrom=0"/><p>凌晨三点，监控告警：某业务 P99 延迟突刺，持续不到半分钟。值班工程师登上机器时，负载已经回落，top 里的各项指标都处在正常区间。故障已经过去，现场没有留下来。这类偶发问题难查，根源在于现场不可复</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698741&amp;idx=2&amp;sn=ea813d35c3c9322fbea2837d37164b34&amp;chksm=eb9ab4c39cfdde357579c9de0916d9b142c4de333c1d5aa7163b915f21162d34b3e0ecf37c17&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 08:45:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[10本把AI用出生产力的实战书单！]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr4kEMFDhvJE6XJfwHHJleIfpyTicHbafSS8DkDY43icxLbcicuSKKUBrg1tOs2xh84DtkppWicBjuuApBNN492xmgic6JpThic1TDwtQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告2026 年，AI 圈最热的词从 Prompt 换成了 Skill 和工作流。Agent 从"会聊天"</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247698694&amp;idx=1&amp;sn=c16671582a3308230884d98913ef2da6&amp;chksm=eb74fefa79069f97eded3627da1388d2001eb3a4f3df8c3b2ecd91e78ffb1ab29f5a7533540b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr4hMNJ8fBu2QvM2RL6XSah2nRlChz1nnc0Wx0MciafR29eHFnIQBVdn3lpznVOvlBbsXD897xpW5OhibNibJicSkEkekbc0MXHuxLU/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告TL;DRLLM 这几年的演化可以压缩成一句话：先把"一个模型包揽一切"推到极限，再按职能拆开。JEV</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697634&amp;idx=1&amp;sn=022fbaed7d8c0612ad874c717c92419e&amp;chksm=ebf809cd604076d6c10bca56143efad98b6ea20eadedfd66ffa1effb196d9f8444cca12f1df1&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 24 Sep 2026 08:45:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI写得快 ≠ 真正提效：一文讲清Harness“记忆”和“验证闭环”]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/ZRhjO8xAWr7zVnbiawHgYMbBpSibIf7gomDfxJ4q0Z8B4g91ZZ2ueNg8o8RddicCenUEiaqNWhB6wiaCv9DN6zyGfcVO9gZP9Wibl37lXujkgK5NA/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告用 AI 写代码，"写得快"和"真正提效"是两件事。我踩的坑集中在三处：一是 AI 没有记忆，每次新会</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697619&amp;idx=1&amp;sn=24b9b00aeb06f6a9d348f01c3b9688e6&amp;chksm=eb971445e71b247a3d7e0ddca8c797981b70e93911866a94717f6ec509628e82bdaa75855071&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 23 Sep 2026 08:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[边开飞机边换引擎：Harness如何解决验证难题]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ZRhjO8xAWr4SfOLt4kanZltp5Dbd5fybqibwLJcqlf2XQlcsucMKtnicQVqyjvw0PPbYLuUbfDneiaPgUjkvX7DS27OHrfXbUs8djqMSs9IZok/640?wxtype=jpeg&amp;wxfrom=0"/><p>关注腾讯云开发者，一手技术干货提前解锁👇开发者公众号专属群聊扫码加入获取更多一手教程、科技前沿报告01背景AI 写代码已经成为日常开发中的常见能力，但在大型系统改造中，代码生成并不是交付的最后难点。真</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&amp;mid=2247697613&amp;idx=1&amp;sn=4c178e5576c825739bb225fc8b4ab87e&amp;chksm=ebeb9a806a564bfc122777ff7a2d5711cba4cd21ac04cb8815e1601079c5a46f302c11e40342&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 22 Sep 2026 08:45:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

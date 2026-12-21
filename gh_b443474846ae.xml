@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[当代码和执行不再昂贵，软件工程需要怎样的新范式？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhJCD9q59YRPZlFnhdjKVa4pYEKIPrSGBJANBTwXC4RtD53PQUeVMgNCxgF4bnU8BN0biaZYOwNOV8icYnqjiaTXSVIDDMOyOjpps/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 姚戈 “如果程序员自动化了一切，却不自动化自身的工作，这是不道德的。”（It would be immoral for programmers to automate everybody b</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299965&amp;idx=1&amp;sn=7e892456c607fb9f545711961bf8682a&amp;chksm=bcd3c68746934c44e67b7a40c93c41a6ab1e95dbd6c1eca609ea086a9904a6022defb5b83e8d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 18:09:58 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNh4PJicoOhv7Yu4ZOFAnjbHvhgiasXvl79uJGytT6rWVsWZ3fvjUHBIDmBrS8oRE7zPv3rEe4JA6dclnlEH7vtUnia9xwdq0aKFMo/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Omer Dogan 译者 | 明知山 多年以来，每天打开你应用 40 次的用户就算是你最好的用户。加入一个按使用量计费的 AI 功能后，他们可能会变成你成本最高的用户。大多数团队要晚好几个</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299965&amp;idx=2&amp;sn=9a0d1edf7378d5eaf1db208adeb5fbd5&amp;chksm=bc14da3b0f4895cc394c815dea89c8255bcc4dd9dd9f2d2a62928f213e54a0a3dc6e512385fb&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 18:09:58 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhMpIuEwvmibka1EvRUB5AIesjrOhUn7nsZEndIiatQrcaGugDHgWN8gCVOqDmtnBuvKeNCzR6tlyLVbW6GYNJT5VSmIYAy13CfU/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Daniel Curtis 译者 | 平川 e2e（原名 TesterArmy）是一款开源的代理式测试框架，其开发团队近日 宣布了 0.23 版本。该版本允许开发者通过现有的 Claude</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299965&amp;idx=3&amp;sn=b069edad170dd29fe18ca97e206e8efc&amp;chksm=bccfd290b66fec907f4a05d5712a88e9ed75af2dcf763df3a4bfe8fed687ae5b7db6d4897951&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 18:09:58 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[当 Agent 成为研发主体，淘宝如何重构软件生产体系？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNh0KCVL8CrtoJcTYCDg1DvlbdFL80c5UFxiaHzxsWaiba4XAlYibQgvOnbnpS28Ucr54WUoPmYsUuOy17nCQ5hPE3khc4wrasrl0E/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ 姚戈 当一家互联网公司的核心产品趋于稳定，技术团队的工作也会发生变化。基础架构逐渐成熟，从零建设大型技术系统的机会越来越少，更多的工程工作围绕业务迭代、体验优化和系统稳定性展开。AI 的发展</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299830&amp;idx=1&amp;sn=36a219ed76d58e231f333060f0f274bc&amp;chksm=bc2994dde45df571b83e0bc1bd020afcc0e2bd6f810ff3bbecb19bb5f0f15e7999a62f6ec35b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/lYDricib2fsm5MRBemXOqbLRS6oGPfwV7dkjK1apo27RS4W2HgGvgGuHAXU9Ib3bGjN9AX0vjcroRwiblN0t2aibxDMFicWsVYBuMyQ2OGLzdyMg/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 飞野、青和 编辑 | 四月 眼下国内大模型厂商正面临严峻的英伟达高端算力短缺，买卡和海外租卡的通道接连收窄。12 月 1 日，硅谷 AI 数据服务商 micro1 发布了一篇报告，名为《Pr</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298717&amp;idx=2&amp;sn=f3e83d06a379cd54cceafb78538723c1&amp;chksm=bcb0c37d4a7a93cfd05014108dae97d9f4b12cedbb5ce86ca0f525b4b9a83a093601c90f7a49&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 06 Dec 2026 10:15:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNhdUrSHBUj9RHa0UumeTNfHJmc9URAKO4c9Gia847gJFBIAicmO86RI9Pd4WoYe4YYIQ9Cic6z6ib00HXIfialoUdoz7ibjzTUln6iads/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Daniel Curtis 译者 ｜ 田橙 GitHub 工程团队发布了一篇 详细文章，介绍其如何重构 GitHub Copilot 应用中的 Diff 界面，使其能够打开包含 2200 个</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298717&amp;idx=3&amp;sn=18dde4a633250199b85fac8104c1667e&amp;chksm=bc127e289c0c384197147c73529cb4c83a682ff51d412327b344639a49b15c99a86d8648f71b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 06 Dec 2026 10:15:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjqniaQTC0iaD0DEKBhJCHCDseMOXIkNWHxIDwJVblKzhBcHAGNkqiafDtVlnToS8iaqGNPqGnDYOSoSYIFZQOCmdKvDI9HhXMfCMU/640?wxtype=jpeg&amp;wxfrom=0"/><p>​作者 ｜ 褚杏娟 在印度小镇滕卡西，每年都有一场名为“非毕业日”的盛大仪式。主角是一群 20 岁左右的年轻人，他们没有印度理工学院（IIT）的显赫文凭，甚至连大学校门都没迈进过。但在经过两年免学费、</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298691&amp;idx=1&amp;sn=2668b39f970d89129ebed6baa7daa38a&amp;chksm=bcde7830fe6d82f4bc4578a85f6ea2ef715425092609d1e4e82736d40e72019bae3fefc3f6af&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 11:35:16 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[2026 是个人提效年，2027 是组织提效年：企业 AI 落地的下半场怎么走？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhjraYUaYIztHx3TbrXoaSnYniasacMKrXUEC7icUGE2I6Fx4WM5FTD6FL2xoPb418QaxsYm3ibcQqGibncRwBIgvqYYyT9ibLMBnDI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜Aloudata 创始人 &amp;CEO 周卫林 最近看到一个特别有感受的视频。视频里的场景很简单：老师用 AI 出题，学生用 AI 答题，老师再用 AI 批改。从表面上看，教学链路里的每一个人都用上</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298691&amp;idx=2&amp;sn=35147b598af0d1fbda76f70afcd3e69a&amp;chksm=bcd6b79688745477ec73ceb3f695bff26dc636a7df548130b6e134f97f87dacda0e6c52a68be&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 11:35:16 +0800</pubDate>
     </item>
   </channel>
 </rss>

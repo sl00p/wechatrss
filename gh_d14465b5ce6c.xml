@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz9061ht29ib2LicCN98pBZaR6a9dj1GacO0kHmibGbrokpavJbAs9fZrAIgnKcvajbKtF1wQhovQ4ybShXmZEkK6PAbV3OYcnhMZNGE/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：sarlmolchen把大模型推理吞吐提升 100%，过去需要工程师盯盘几周；如今，用户在手机上发一句话，Agent 就能在云端自主完成调研、部署与压测。从一年前只会调工具的"聊天机器人"，到如</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812289&amp;idx=1&amp;sn=b452590bfc0dc45dcd47720af5193cb9&amp;chksm=bffb8e0e1e08fbe4906b07d3f29182c7103b0dca6f1c2796d61743eadfad5658cd8394c315be&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 22 Dec 2026 17:46:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[业务负债与身体负债]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907mqQ4DjMIWT5EyokPWA11hsiaf6avAMTsAUDlwfD3F1iamsicxMhBP3HAXqMuO05dCqVyC5IniaWvhRgXcFxsTDW54mj92ia0XmCM8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：昊俣今天不讲 AI，聊点更贴近我们每个人的话题：负债。这里说的负债，不只是财务意义上的负债，还包括业务负债，甚至是身体负债。对于业务同学来说，不管是从 0 到 1 完成一个项目，还是从 1 到</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812244&amp;idx=1&amp;sn=5c79862d1b7189481002b166836f5f0b&amp;chksm=bf904846e23445fdc99cfac3ee669cefd78f5c2eaa9006282ef459a3d58ff0cfe4eff7601e47&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz9059KpjhBYVZJFoTj2taXgkc4nibrTCJyM6EtxibbezGFezTPUM2SGl6l9PdQHvGTtwZbJvUSBdbgYAhNlrsJr8z0uRTZib933Glk8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：lss233DeepSeek Harness 的"一切皆插件"背后，跑的是一个叫 Cordis 的框架——原本服务于第三方 QQ 机器人，如今被 DeepSeek 用作整个 Agent 运行时的</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803959&amp;idx=1&amp;sn=9d18ecc2139e8ab90a44515ca64b0db5&amp;chksm=bf92759adc83f6a6a4b531ea0642333ebea82c9ab9131ea5584ab947e8a8133d02201270b05d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 04 Sep 2026 17:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[鹅厂员工都是怎么被AI“糊弄”的？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz905MRDGK4aTlc8WUEooG4UR2a2Beq4Er4HnZGrGZjjJPQ73Vq8s5n1xsbX4F2gsPMvYqxjcoJ89lMIluRsfs5rvrMttRoF008bk/640?wxtype=jpeg&amp;wxfrom=0"/><p>话题背景你有没有被 AI 一本正经地“骗”过？现在越来越多人开始用 AI 辅助工作和生活，但用得越多，也越容易碰到它“装懂”的时候：编一个不存在的知识点、推荐一本查无此书的书、把错误的代码解释得头头是</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803958&amp;idx=1&amp;sn=9ffde51b32770be812fd7d9743ae7f7f&amp;chksm=bfdb03b93a318febedf155e9acfdd3ad040a9c9f7f994709781c220058331bde33c31c37fdb7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 02 Sep 2026 18:19:24 +0800</pubDate>
     </item>
   </channel>
 </rss>
