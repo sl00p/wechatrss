@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FedSFBiar7Ke4n1eB4g2IEpXObKD0D44FAqplC1MUVYx5myvZUIibTficibanemejtNfOoibPkCWrCkCFdJ1ZCLs8zwIfHHnia7YtLiawM/640?wxtype=jpeg&amp;wxfrom=0"/><p>"把昨天那份报告中的销量更新到今天，图也重画一下。"对用户来说，这只是接着做昨天的工作。对 Agent 来说，昨天执行任务的沙箱可能已经回收。要更新销量、重画图片，Agent 得找到原始数据、画图脚本</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525890&amp;idx=1&amp;sn=bffd4f4cb47aa2d7a9b2a34563e4a381&amp;chksm=e8c0e74e8b1f89a00a316394693f5df1e43739f2a796eb7d54fa7a59a49872d864dc62f77e34&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fee7xtAmrVwVB3YicY3ZubibHxxibjEQIvMicHYicDR6gqal3X1t7VJDHibm10ibTKFgR6tN0KBH4uTIyGsibpDMsic0nHB2yzP4iaJYMH2j4/640?wxtype=jpeg&amp;wxfrom=0"/><p>论文原文：UBASE: An AI Search Engine for Trillion-Scale Vector Data Management at ByteDance，更多技术细节，欢迎点击文末</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525864&amp;idx=1&amp;sn=8aef15a7db53eac6a22715357d8ba32d&amp;chksm=e8c62be4f67f093228998b9cf4cf3806dc3e1d076296d6221daf152b2fae4546af06e5a2b04e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -302,12 +308,6 @@
       <title><![CDATA[TWIST 入选 ACM CCS 2026：面向云上大模型服务的隐私保护新方案]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9Fee70O1Qjca2ZQArA8X3kkqicA21s672Qyg2UzbFQlaPk7H9tZ7yEfryhgOT20RjaYHvgvEt31GKrehHLfS8W3ibBBCXr4m4P0tdU/640?wxtype=jpeg&amp;wxfrom=0"/><p>随着大模型在智能客服、代码助手、知识问答、办公协同等场景中加速落地，越来越多企业开始将模型以 MaaS 形式部署到云上，以兼顾性能、成本与运维效率。但在这一部署模式下，租户向云端发送敏感提问（如未公开</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522837&amp;idx=1&amp;sn=9a517deecee420b33ef098ae4fc00802&amp;chksm=e88c3b59fc461510392646eef30a3c01aae5a08aaf69a9729c22384671675aefcf98ec933ede&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 23 Sep 2026 18:02:59 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[OpenViking × LLM-Wiki：让团队文档不再“各说各话”]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FefA5tLKBdSy5nm0Ex2lMCibIxOqkhmJexSuEVr0k0DiaQ8mxa570QIGzTT0ICESz4wicVhxABMxGdaTBBKVgJsKrHQzG9ic3czMgRs/640?wxtype=jpeg&amp;wxfrom=0"/><p>从一通不敢回答的电话，到一套跨平台、跨 Agent 的团队知识周三下午，客户在电话那头问了一个再普通不过的问题：这票货没保价，出了问题怎么赔？你刚接手业务不太熟悉，在工作群里问了一句，结果：——老王说</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522837&amp;idx=2&amp;sn=bad9384fcc463a40aca07d4a442c7121&amp;chksm=e84daadb7ed9800f8c3e9b78d211e36d529227afb50e187d7647f6b30b4e763eb08b647fb773&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 23 Sep 2026 18:02:59 +0800</pubDate>
     </item>
   </channel>

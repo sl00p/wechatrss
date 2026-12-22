@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AI实践，稳定输出比跑通一次难多了（1/20）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXeWk7RMqC7gdVUMhrdLKibYVTypTK49KTG25OlXxxzriaA8781blia6rStNP6ZZzfNe6ZhAZUibGYecufr52zJib0fveH5byaxM1Q1A/640?wxtype=jpeg&amp;wxfrom=0"/><p>《AI实践系列》第一讲前几个月做了两个系列：《Agent原理，架构与实践》《mini-agent实践》分享了Agent相关的内容。大家反馈，听完还是不知道Agent能干嘛，对副业有什么帮助。准备新起一</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982521&amp;idx=1&amp;sn=0bd5b31dbafe7e4aec103f8a2a8805d9&amp;chksm=bcc6149ddfc0f268f17ce7d8d63262c1ab3ab5562b6bfc602f71e0dadcf2f87f494d12f1d861&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 11:51:52 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[确认裁员15000人，赔偿N+5！]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXdqfyWhln3C997oFEstjXvs1TJDkWuI1HFWPEY2Uveibe5ibMEpyEaDmfQsOjKNzDDVm2C6AhKXSnZCPs1iaPzgiaicDPic8SuZrGPj4/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年底，快手、三星裁员消息满天飞，大众计划裁减约15000个工作岗位，新浪更是网传裁员75%，阿里财报甚至显示员工减少了110896人。看似就业行情见底、机会变少，其实是：程序员的高价值赛道变了</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982495&amp;idx=1&amp;sn=05669d858539f3e21158312e8e16eefd&amp;chksm=bce8cea17bdbb7f857ad2188b73150ed26518a32800898b70660e55c7f49b5fe7ccd377ee2cb&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXfKKHUGIrq15pDJX5qERcDg3Gzovic8zBWgmXRlL6090UDvxCic8Ue6d5VKuWzdtM27bez0CDeLcByibwH4EkCwo00v6AM5F4kVaY/640?wxtype=jpeg&amp;wxfrom=0"/><p>《Agent原理，架构与实践》第5讲：Agent的本质准备起一个新的系列《Agent原理，架构与实践》。目标不贪心：1. 希望每篇文章有1-2个点能让大家有收获；2. 希望不被骂；本期第五讲，咱们开始</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981818&amp;idx=1&amp;sn=de45e1e5b54bc00fb6994757b632ba05&amp;chksm=bc5542d5443d4c852b6d81e29f1b8b6744ebafc2f8c81b58f17d37635a350658237309f67db8&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 25 Oct 2026 13:45:51 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Agent的长期记忆要怎么做？RAG是不是最好的选择？（4/12）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXcsMNibfFcAawdOJt9zP9qBwfOpvZBgZ6Hnrmgicicia7Yyq21SmeybLDkL2ald2MkFHrXzoricxGMspzy31ztjTaITpBdtfcUX39Mg/640?wxtype=jpeg&amp;wxfrom=0"/><p>《Agent原理，架构与实践》第4讲：长任务记忆准备起一个新的系列《Agent原理，架构与实践》。目标不贪心：1. 希望每篇文章有1-2个点能让大家有收获；2. 希望不被骂；本期第四讲，咱们开始。上一</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981812&amp;idx=1&amp;sn=72e10c46b44d97a9850a89c22c617002&amp;chksm=bca973fb48e1961c040e3b7e47f3a553611ded6b69d2bbcbc303d82e872f1e4e1d3f171ff8c4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 24 Oct 2026 12:51:33 +0800</pubDate>
     </item>
   </channel>
 </rss>

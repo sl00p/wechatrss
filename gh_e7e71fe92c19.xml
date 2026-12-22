@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[逆向银狐病毒]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K02oXGC2USKicBxhG4793Lx99FJCbos2lialGGzPOgHOiaJzoL1gPp9HrXA1qujp8bzk10IyYQ02T7X9DtT854vIy18hvk5SYbOV8/640?wxtype=jpeg&amp;wxfrom=0"/><p>样本：chat-deepseek.exe，2,085,620 字节，x64，无签名。样本下载在最后面。SHA256 68ae0cabadce8467534f8a41e9ca139b4b9a066aa2</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625575&amp;idx=1&amp;sn=098e51c018829e239046e58138e13769&amp;chksm=b0d93599e7ba1581ea34686d57d7c1b541f099bc499bff89816a3272d5f6e4b774a297f6135f&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 18:00:40 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[W3C 遭入侵：公开 HTML 校验器被利用，账号密码哈希被窃取]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2UKCIsP1dneiaN0jP08zSMWX3OdeAro1wamHJKNpvUdHURE4226wVa5SXl55Xb6sgVQia57vTYuLMy6ucZYVNSAkf9IyoWy6KfA/640?wxtype=jpeg&amp;wxfrom=0"/><p>万维网联盟（W3C）昨日披露，其网络遭攻击者入侵，入口是对外公开的 HTML 校验器，存放账号密码哈希的目录被复制，该组织已重置全部账号密码。事件经过攻击发生在上周末，攻击者在内部系统活动约 32 小</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625575&amp;idx=2&amp;sn=f146f98b59c69a97e91fd5fd4611c9c3&amp;chksm=b039c316f3d22ce12aa1a8bb6bb7d59336eeeedbb986c2ce22843a6287652bef8e2afa3f7a20&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 18:00:40 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[利用AI人工智能辅助逆向分析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0dGo5xSFy2fj4vQpV51hfyibozIhn4NnFC43kHiaPmShDDWcZrvniaBYA4GcVWgoic5MW9Eq6kHJyGsCR0icHjxljfnPYbDvqe7XUA/640?wxtype=jpeg&amp;wxfrom=0"/><p>手动分析、逐行调试、重复排查……在攻防对抗中，效率就是生命线，可当恶意样本指数级增长，人力终究有极限。这时候，如果AI能成为你的“外脑”，把低效劳动交给机器，而你专注攻克核心难题，那效率是否直接翻倍？</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625575&amp;idx=3&amp;sn=493a3963e5c6362fafcbad9bdd7c5522&amp;chksm=b0e0ce2800204f2bf8fac12533ec0a569ea19883492f974d7005444072787596fbba0b80f043&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 18:00:40 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[逆向初步分析华为万兆光猫HN8145X6N：纵深防御拆解、伪壳穿透与特权分发链]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0CiciciaicQO1u84cqJIQLia4H2fjRY6DJD44s9N93DtvDSe21Mv4Vg5ib8icXpLZGfq6ibDbRWpUr3Kv7jibn7Dcw8EkfBddj8MPbsAQo/640?wxtype=jpeg&amp;wxfrom=0"/><p>目标设备：华为 OptiXstar HN8145X6N（电信定制 10G-EPON 网关）核心硬件：HiSilicon SD5182H 双核 ARMv7-A 处理器固件基线：Dopra Linux V</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625523&amp;idx=1&amp;sn=fbe09eaecbb026f05453587cdb2c4d42&amp;chksm=b008fbeb1a1a950364e227400565e8c9001db394b5310306ee98f60ac737ab4e400203b64c95&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K06aWLFrukzV5oVmbLYnjhPiahxfTRKiaVCmyMas5hFGlmiaQyL3j8dtT7QtFe555cQOC8N9hLcSLHicTiapItMOia8xOSRUjwMgUuUw/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，微软披露一起利用AI辅助安全测试框架实施的网络入侵事件。攻击者通过PHP应用获取服务器访问权限，进一步窃取数据库凭据、查询ISP用户信息，并向其他服务器扩散恶意脚本。整个过程中，攻击者在短时间内</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624964&amp;idx=2&amp;sn=c4c9e53e772cace18f4e7d32718a145e&amp;chksm=b0d10101e7fbd7bb90c3e3f46d1fadeda899a2dab36e4b6cc824d353b515a401295cd5a9123d&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 02 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[10节课学：Deepseek大模型安全应用开发]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/1UG7KPNHN8EEzlUx4bJpPEDMPMw4yTBwMpC34QVMiaIzMWodjmibhXxf9fNicY0R2OMyC6IH7rLelxPHESayVjnsA/640?wxtype=jpeg&amp;wxfrom=0"/><p>在攻防对抗不断升级的今天，传统安全工具已难以应对海量漏洞和新型攻击手法。而大语言模型正以惊人的推理和生成能力，为网络安全领域注入全新解题思路——但如何让AI真正落地安全实战？如何将ChatGPT变成你</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624964&amp;idx=3&amp;sn=9fbb4eaa22ad5568ac95beed8573a4fb&amp;chksm=b0624934522dfd1b00cd298cf5de31e2954069d08eec4c4172a739f4c6d21f7e269fab2a486d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 02 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[浅谈ios的风控检测与对抗]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1iaSLvtv0jYyMrLcVfs1XjZKPePjqd6LtcR8wmhns6DHBtrbWic45Bf6DOAGrRYemC663BE8kEFpOoPj1OdmiasNDX1Up4xxvNkw/640?wxtype=jpeg&amp;wxfrom=0"/><p>开始分析一个 iOS 应用时，最先遇到的往往不是复杂算法，而是几件很具体的事：进程能不能正常启动，Frida 能不能附加，脚本执行以后，业务还能不能继续。接着，问题会变得有些反直觉。越狱路径已经查不到</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=1&amp;sn=64b33a48636d071a11eea23b5c3c4564&amp;chksm=b02385e5e2729c0ab0450225d31c20980625b9b9c72cb7d105ba6b2c7e0751ae035bf124a0ac&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[伪装成手机检测工具，竟能秘密录音、窃取聊天记录：苹果应用商店曝间谍软件]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2yianwAsbSwl0Miayn6oic55MrSumwrvFAN528TVibX9dAquhdBv1JUqTUTF3sAlCF3bapr0fm86wIQSl3UOoja1ibCGfDDibGWkZwU/640?wxtype=jpeg&amp;wxfrom=0"/><p>一款伪装成手机信号检测工具的 iPhone 应用，在苹果 App Store 上架长达半年，却被安全研究人员发现暗藏间谍软件。该应用能够调用手机麦克风进行录音、追踪用户位置、获取照片和联系人信息，甚至</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624876&amp;idx=2&amp;sn=033b028419aab3730c94421d8811a93d&amp;chksm=b069c9e77bff49f674615417c0bb2cfb41547bcca211bd758640cdc14e262acb53db55fd8dfa&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 01 Dec 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

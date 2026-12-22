@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[一个真人 INTJ，开发了一个 Agent，叫做 openINTJ]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz906DXWsbYW587ibR9LgQFB78rtggoTzib0icwj7PaOMzakD0DNaLElR5bNtIhmrVyzsGb5JlNHgguLL3SW0gftvIViaBOsT0ZSZRfEc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：benja从 3 月到 12 月的 Agent 研究与实验一、我是一个 INTJ，我认为 Agent 应该像我一样 Work我是一个 INTJ。按照 MBTI 的描述，INTJ 通常喜欢独立思考</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812346&amp;idx=1&amp;sn=f0bbb5ad5431a460bac5d2187f047846&amp;chksm=bfd446bc4d99d8cf4aae78f7822ab8ff78b9fcfd0a21247e089a52b50228b9c601f8682d371d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 17:55:50 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz9061ht29ib2LicCN98pBZaR6a9dj1GacO0kHmibGbrokpavJbAs9fZrAIgnKcvajbKtF1wQhovQ4ybShXmZEkK6PAbV3OYcnhMZNGE/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：sarlmolchen把大模型推理吞吐提升 100%，过去需要工程师盯盘几周；如今，用户在手机上发一句话，Agent 就能在云端自主完成调研、部署与压测。从一年前只会调工具的"聊天机器人"，到如</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812289&amp;idx=1&amp;sn=b452590bfc0dc45dcd47720af5193cb9&amp;chksm=bffb8e0e1e08fbe4906b07d3f29182c7103b0dca6f1c2796d61743eadfad5658cd8394c315be&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz907lFcEWnO7UB5kXK6OnF4kt3HGzib9Cg36BNUl78cp7Ndsw0kRE7aOBfK1KXf0pqpUofUorXWvWAhIHlVm50nTzH2ddfvA0P5rw/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：ivanxxie、davoszhang今天的 Agent 系统看起来很像一套小型操作系统：它们管理子 Agent 进程，维护长期记忆文件，通过工具驱动接触外部世界，还要处理权限、隔离、恢复和观测</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803963&amp;idx=1&amp;sn=ec0730b1274a0b52382df956d8583215&amp;chksm=bf9b5cc5d4f5338acccb14bd2bfd925703731b42c511c85498e9604cb29695efc42a6d97ac20&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 07 Sep 2026 17:36:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[DeepSeek Harness背后的“心脏”：Cordis 到底是什么]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz9059KpjhBYVZJFoTj2taXgkc4nibrTCJyM6EtxibbezGFezTPUM2SGl6l9PdQHvGTtwZbJvUSBdbgYAhNlrsJr8z0uRTZib933Glk8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：lss233DeepSeek Harness 的"一切皆插件"背后，跑的是一个叫 Cordis 的框架——原本服务于第三方 QQ 机器人，如今被 DeepSeek 用作整个 Agent 运行时的</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803959&amp;idx=1&amp;sn=9d18ecc2139e8ab90a44515ca64b0db5&amp;chksm=bf92759adc83f6a6a4b531ea0642333ebea82c9ab9131ea5584ab947e8a8133d02201270b05d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Sep 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

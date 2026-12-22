@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Claude 团队发明了新语言，才 2 天就有人用它搞出了一个 3D 神器。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU0sJf4W4IcBzB9Ovz1LqicUkdplYib6DAStqnn52xpibbia3QX6uGQgHFGFWJmcsJTFIh2w0cm5oediaMviciaIRKS466MM8U38KbicVP8/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近被全网喊打的 Anthropic，搞了一个事情。他们在 GitHub 上开源了一门新的编程语言，叫 Rattle。以前设计一门编程语言，默认写代码的、看代码的都是人。如果以后大部分代码都是 AI</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539304&amp;idx=1&amp;sn=edc59c8947fb6e1a405c0cc42ce256dc&amp;chksm=f821baf3cf23eb9eb8b8ac47eb9792c13ed21a86a27641197442711ad8f0fd5ff85f0f85e620&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 11:15:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[GPT-6.3 Astra 被这帮人玩疯了，GitHub 上有人整理了 700 多个案例。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU3jgiaVNKb6OROmHcG01riakUxgfzRuqx5LWDD9CoV00zfXCNrKvXByLoaUnD5BmGG6270QUxFlTS9ydfyUAgib7c7Bt9OdDgmPds/640?wxtype=jpeg&amp;wxfrom=0"/><p>前段时间我不是给大家分享过一个开源项目嘛，叫 Awesome Fable 5.2。这个项目里面收录的小游戏，《黑神话：悟空》的制作人冯骥当时也玩了好几个。不知道大家还记不记得，有一个是骑着自行车在梵高</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539295&amp;idx=1&amp;sn=21fd16526ddfa760d80a911cc46856a0&amp;chksm=f8deb057fcb1db2989e6eda1c407d6334f32ed63f24b7aaa7cc367eb8aa4ca88ec68502a34bb&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2MRder9Jocu1aY5vEBmDg6bYLD4uhZvqo9gLLcKmehAIlrAA0SNpL7YVoyl5bMCibTya9aUiaSvWgMQoNrwjdQzPrmOkDsPKvicQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>01《深入理解 AI Agent》《深入理解 AI Agent：设计原理与工程实践》这本书挺不错的。这个开源项目包括 PDF、配图、EPUB 和配套实验代码，现在有 4.9 万个 Star，还在持续更</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537712&amp;idx=1&amp;sn=0a65b2d17e6b825013c0a4630baa3bc2&amp;chksm=f8992b61702e16c1ee998daeb48030db1e4931f5556d1fbf07e58fad1fc4781d848798a19bd9&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 13 Oct 2026 14:43:55 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[5 个 GitHub 上开源的稀奇古怪小玩意儿，这一届网友真天才。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU085m37YqaryWQvrvMe15uicYDX4Jia3sPKJick0iaCbz8SVFgffzEDkvZhlseJk3lsAJkLo2bGTsOEOx3ib5OxaNicopHfW9cg7bjJ4/640?wxtype=jpeg&amp;wxfrom=0"/><p>01桌面太乱，拿块地毯盖住笑死。这个叫 Desktop Cleaning 的项目，直接给 Mac 桌面铺了一块地毯，专门用来盖住乱七八糟的文件图标。鼠标拖过去，把那些文件一遮就清净了。你看，这块地毯还</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537707&amp;idx=1&amp;sn=1331f4af944d2e655349efed37bab588&amp;chksm=f826442d3af49c523fdd7d82b185a71781ae847d7652029fb888545c7ed867dcb8fc84318260&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 12 Oct 2026 12:41:39 +0800</pubDate>
     </item>
   </channel>
 </rss>

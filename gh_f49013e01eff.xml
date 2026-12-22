@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AgentCore Memory 记忆隔离：Agent 长期记忆的数据边界与跨会话复用]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/3Xrv1bwNrT4lSTGdNUULSYbH6fxibNB4WQmkkJrRwjSl5icD3HhKdubCWrNVleYZTTGO6GBJUApQw9g1LMUsU3liaTLwqX8mkESfgPZGoaqpGs/640?wxtype=jpeg&amp;wxfrom=0"/><p>文章简介：介绍阿里云 AgentCore Memory 从记忆空间到业务归属与标签的分层隔离设计，结合控制台实操展示多用户与多租户下的跨会话记忆复用。企业将业务流程接入 Agent 后，员工往往希望下</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517867&amp;idx=1&amp;sn=6a03a91c52283bd17904df9f214c8974&amp;chksm=f422bdba6ecd253347f2a2c7ad8fa3d9386e49bdd47b27c064a29c6b72b8a673a7424fab1f31&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 17:05:05 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[实时语音接入大模型：WebRTC 与 WebSocket 的弱网实测对比]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/3Xrv1bwNrT5YPibpngnnMvdrgAsWJf0fJrib2ryJia9pMgibNeLiaPH92KkAmx5qLGQ82k2dFY9GqL939iahfMQ3pC3vwka2qlScD1ibSD0yQjcpJc/640?wxtype=jpeg&amp;wxfrom=0"/><p>对着浏览器里的语音助手说一句话，它隔了一两秒才回应；地铁上网络一抖，AI 的回答卡成几段。而换到桌面端，Codex 一边听你说话，一边就把代码改了。同样是实时语音，体验差别很大，很大一部分取决于音频用</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517857&amp;idx=1&amp;sn=910bf022ec4de913d787496837ee68ca&amp;chksm=f4a3a3df4f59644d3662c7c1596a5688d1b2a3f36de321f8ecc2b91c5f6b8ea94ea945edf75d&amp;scene=0&amp;xtrack=1#rd</link>

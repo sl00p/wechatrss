@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[一个AI小子把「作业机」挂上了公网，还没设密码]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqibkaaFK230GMTRJ2nItxiakHMfMlnbhIGk5TC1vVdvdqkSo5bicvlMwXtTE9hpstfwuqribianL1XvFCm52sgRrlDVOEHwwlQYCp3U/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · 开放目录取证一个AI小子把「作业机」挂上了公网，还没设密码一台被攻击者用来当「作业机」的机器，HTTP 根目录被人完整采了下来：2,307 个文件、45 个文件夹——侦察报告、攻击脚本、</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521869&amp;idx=1&amp;sn=d4581ef226dd64e768b9ec8bef088d8c&amp;chksm=eb1ec42dc0be7380748ce151194aca99726905166872bce6982077a8bfa2a52d903787ec9420&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 23 Dec 2026 11:39:58 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从 IIS 异常到批量 .sorry：复盘一次“无明文勒索文件”入侵]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOqibicdZ6gLbicPiczsmMibIagxzfzIOvZ9gfwBuSvWIscTwSY390ib8Yico6WV5xaWcHoUMGibMabl9NiaGDU0sDDiaEEtrmR2BghFazJAibQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>勒索软件 · 内存驻留 · 受信工具滥用从 IIS 异常到批量 .sorry：复盘一次“无明文勒索文件”入侵攻击者借助 NemesIIS（CVE-2026-142748）相关利用活动分四波投递载荷，解</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521857&amp;idx=1&amp;sn=ada9b06f5d6bab486d5ac173a4a0b35f&amp;chksm=ebcaf0e1e74564177cda5cb88d756548452f4d8f1e8fc96748bd40eb91538dcb222f699196ae&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOqicDibWWxgpZ3PnONHlpQoicTA2hpFHibISALDicqjq8OrPFyyTrebGfF2DLL0hRw46aKVe3uexTcAP0envHBDh7BaS1DrFS5a8bMyI/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026.10.09~10.15攻击团伙情报Kimsuky 的 GitPower 间谍行动针对乌克兰疑似 TraderTraitor 利用植入木马的 Terraform Provider 投放跨平台恶</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520935&amp;idx=1&amp;sn=8c4ebf54ba2432f8de1857bd8a6971f4&amp;chksm=ebc89e4a4c86440faac8b232d25769d45a3b41570724a190edf3ae38f800a4e3601e018bf60c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 16 Oct 2026 14:33:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[一把普通账号钥匙，打开AI网关的大门：LiteLLM两大高危漏洞深度解析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9NXd0vAjUGgXRb9bVa05rRKic8iavrQQTPFIStAvkapiaPGvdhh0beicv4ib40fu45m2UtukF3FxbZDSAZ65btfuibPFljtbIib9RXJk/640?wxtype=jpeg&amp;wxfrom=0"/><p>漏洞分析 · AI 网关安全 · LLM Gateway一把普通账号钥匙，打开 AI 网关的大门LiteLLM两大高危漏洞深度解析Check Point Research 披露最流行的开源 LLM 网</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520934&amp;idx=1&amp;sn=bb8b0ad66415622209dc02c9845737bb&amp;chksm=ebdf6eda06db33c4921a736923dffaf25e2abfd0cddad8f328895aaa646523c4dae3e1bf376d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 15 Oct 2026 15:09:07 +0800</pubDate>
     </item>
   </channel>
 </rss>
