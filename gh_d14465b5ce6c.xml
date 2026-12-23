@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从0到1手搓一个 Agent Harness]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz905icibGGibA5otHXfe3wAgLF102DLjSSG1Jxu9icc9NIbBXlibdYdMfeZR3ebltH2K1UaRxPvJmDzcVibo1x7dsheWq89jibGTu2Fib5K8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：xiangxxiaagent loop、tool call、MCP、subagent、上下文压缩，这些词很常见，但我并不清楚它们的底层代码，总感觉理解不够深刻，于是参考 dsh 从 0 写了一个</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812348&amp;idx=1&amp;sn=777283e18e45bce159d330ea0e69e891&amp;chksm=bf41b0ba2e37d5c06dd12667e30199994f8126b7b717475f7e33448a4cbca5517343da63e03d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 17:31:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[一个真人 INTJ，开发了一个 Agent，叫做 openINTJ]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz906DXWsbYW587ibR9LgQFB78rtggoTzib0icwj7PaOMzakD0DNaLElR5bNtIhmrVyzsGb5JlNHgguLL3SW0gftvIViaBOsT0ZSZRfEc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：benja从 3 月到 12 月的 Agent 研究与实验一、我是一个 INTJ，我认为 Agent 应该像我一样 Work我是一个 INTJ。按照 MBTI 的描述，INTJ 通常喜欢独立思考</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812346&amp;idx=1&amp;sn=f0bbb5ad5431a460bac5d2187f047846&amp;chksm=bfd446bc4d99d8cf4aae78f7822ab8ff78b9fcfd0a21247e089a52b50228b9c601f8682d371d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz905rIedw6Hibnoqg5DWvQbWyCQtjvQauBjJ1RctmljFVTlEkgNvIHaN0RWbOyY81jO1fGPuJNwKcbyEnbcYBS5nRz8RCZGtYMrhg/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：腾讯程序员yukiDSH 这么好玩，但是只能在电脑上玩太可惜了，于是我用 Kuikly 框架做了一个 APP，一码三端的跨端原生 app，按官方 Host 协议跟电脑上的 DeepSeek Ha</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803972&amp;idx=1&amp;sn=f8a3ce4b624eaba417331b2ece4cba4e&amp;chksm=bf008cdd2c679eb1ecd0f0b71080eda22678bef38763dfaa5e900cc5b4ec5549e358a2f79545&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 08 Sep 2026 17:56:34 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从一次 LLM 调用到完整 Harness，Agent 到底经历了什么？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz907lFcEWnO7UB5kXK6OnF4kt3HGzib9Cg36BNUl78cp7Ndsw0kRE7aOBfK1KXf0pqpUofUorXWvWAhIHlVm50nTzH2ddfvA0P5rw/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：ivanxxie、davoszhang今天的 Agent 系统看起来很像一套小型操作系统：它们管理子 Agent 进程，维护长期记忆文件，通过工具驱动接触外部世界，还要处理权限、隔离、恢复和观测</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803963&amp;idx=1&amp;sn=ec0730b1274a0b52382df956d8583215&amp;chksm=bf9b5cc5d4f5338acccb14bd2bfd925703731b42c511c85498e9604cb29695efc42a6d97ac20&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Sep 2026 17:36:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

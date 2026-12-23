@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从1.0到4.0，垂直业务AI架构，和大家讲讲过程（代码拿走）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXdicKAzrXecvrgLKlQnV1DKVmpNqM7t3VkH7j12BLR4ovWK4tb6lGmiahW6WyibU5XbibcEkNV9FyN5gVCzfROg7gu8Q97XyzIOOdg/640?wxtype=jpeg&amp;wxfrom=0"/><p>学 AI，就是得找业务场景实践。贴图号，AI 辅助，自动化，全流程，基本跑通了。我不断尝试和优化，先后迭代了四版方案，方案演进历程如下，一些实践和心得和大家分享。版本一：AGENTS.md。只用业务</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982552&amp;idx=1&amp;sn=bdfbd6db476a0389684adba676129413&amp;chksm=bc7bf76149ac60f75de4541b10cd28d92dcb8ce7d95bfc534094a89de4651b9d7d50b4d4e3d3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 11:46:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI实践，稳定输出比跑通一次难多了（1/20）]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/O1HUibMqqHXeWk7RMqC7gdVUMhrdLKibYVTypTK49KTG25OlXxxzriaA8781blia6rStNP6ZZzfNe6ZhAZUibGYecufr52zJib0fveH5byaxM1Q1A/640?wxtype=jpeg&amp;wxfrom=0"/><p>《AI实践系列》第一讲前几个月做了两个系列：《Agent原理，架构与实践》《mini-agent实践》分享了Agent相关的内容。大家反馈，听完还是不知道Agent能干嘛，对副业有什么帮助。准备新起一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651982521&amp;idx=1&amp;sn=0bd5b31dbafe7e4aec103f8a2a8805d9&amp;chksm=bcc6149ddfc0f268f17ce7d8d63262c1ab3ab5562b6bfc602f71e0dadcf2f87f494d12f1d861&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXdf6Gn0O6rccGxCys7KsuckPuicySkQla8y8SLnrjVmOcZLu3EhMhnnJhdskzhdFgUlNgAuZDPF3icCmMQM5UaXzMacmsBAXBJ0w/640?wxtype=jpeg&amp;wxfrom=0"/><p>《Agent原理，架构与实践》第6讲：Agent工具设计准备起一个新的系列《Agent原理，架构与实践》。目标不贪心：1. 希望每篇文章有1-2个点能让大家有收获；2. 希望不被骂；本期第六讲，咱们开</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981823&amp;idx=1&amp;sn=2ba9cf9509327c53be8154da49615019&amp;chksm=bce798d39062f1b1b3e4aa92800218bde330f2dfc33ab04abd33746168e76eb5bd9c066d6cfd&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 26 Oct 2026 11:51:28 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[做个Agent，首先得知道什么是Agent！（5/12）]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/O1HUibMqqHXfKKHUGIrq15pDJX5qERcDg3Gzovic8zBWgmXRlL6090UDvxCic8Ue6d5VKuWzdtM27bez0CDeLcByibwH4EkCwo00v6AM5F4kVaY/640?wxtype=jpeg&amp;wxfrom=0"/><p>《Agent原理，架构与实践》第5讲：Agent的本质准备起一个新的系列《Agent原理，架构与实践》。目标不贪心：1. 希望每篇文章有1-2个点能让大家有收获；2. 希望不被骂；本期第五讲，咱们开始</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYxMDA5OQ==&amp;mid=2651981818&amp;idx=1&amp;sn=de45e1e5b54bc00fb6994757b632ba05&amp;chksm=bc5542d5443d4c852b6d81e29f1b8b6744ebafc2f8c81b58f17d37635a350658237309f67db8&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 25 Oct 2026 13:45:51 +0800</pubDate>
     </item>
   </channel>
 </rss>

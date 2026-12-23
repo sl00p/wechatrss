@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[所有 IoT 终端都值得被 AI 重做一遍]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjbic6WAFiakVIob0sGhJbYWibQg8hx7YTfgtoLiazxL7LWXibib0kvJnUEOmiaJ2BuRSToZkcXYXUkcha9pX3I0UXwJoQOUEvmYu47VQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 白默 今年，行业全面迈入 Agentic 时代。大家慢慢意识到，智能不能只待在云端，而是需要借助家电、手表、两轮车、台灯这些 IoT 终端走进生活，它的价值才会真正释放。这类终端有一个很明显</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300121&amp;idx=1&amp;sn=1e27b6a5de90e9965f5476b73ab744fd&amp;chksm=bc9635968868f98612c17440175531138612419e205acb573bfb7c0dc74324c326c3b3dccdc7&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaChwIUuULyHNluYD7IW469pEGVWjV59jn19XHlfXh4r8OH2rD0bTcTomNn120ibgUSfxvMOFLJBYxzXHylUxgibHP4ULVnZzGAA/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ 苏乐，支付宝高级技术专家 审校 ｜ 康悦 策划 ｜ AICon 全球人工智能开发与应用大会·2026 北京站 导读：大模型后训练系统通常由三类成熟组件拼装而成：vLLM 或 SGLang 负</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300121&amp;idx=2&amp;sn=73123540bb8b4bf07b814aa602748cea&amp;chksm=bca5bbe93115abb49b4e38af72b54b90294158a7b8f58dd46327e5e2d26a4680a1bfcaa2db6c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNiaHBlRzoeOiaib5BIkQrbBWGl7obGAtfiaB071HHNwZwTxbfqliaiblOw5pteMO74GDYgribjOxSNGZe04orea7mgo2skhiaibnkKAaBj0/640?wxtype=jpeg&amp;wxfrom=0"/><p>大模型推理服务跑不满，卡再快也没用，查到最后，瓶颈多半出在 CPU 和操作系统。长上下文请求一来，内存碎片、页分配延迟就开始拖累吞吐。这类问题靠单点优化解决不了，得软硬件一起治。这正是海光和龙蜥社区过</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300121&amp;idx=3&amp;sn=f7d1c054c8450028f08cdb165911351c&amp;chksm=bcfbababe5ded3645f6fb71794b5f4a0d532599f5dd0700b8b1c15b6e6e3a52cbc761cb682f1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiao3eUvGGAJZ5UJ901Aiav77Br1kM3BvmsaNhcMEibZSapLsURoWKMibf06Eymesr2kDPUgSSfvkIKvbQJqib97ET2DXrvRG3ibUNqw/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 于曦 12 月 18 日，AICon 北京站，InfoQ 联合亚马逊云科技办了一场 Make it Quick · CXO 跨界工作坊。业务和技术混坐一桌，用 Amazon Quick 在</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300034&amp;idx=1&amp;sn=45f196f4e6c0d1f3cf09ae860fc90e61&amp;chksm=bcdf80c4bae07ec98173b43055c48cb3f1c04c4d732be4cfc0e3c8e303a360a748d926aa1e8a&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNhwu3QRrFib4p8VbWrNmBcfC9sOdKMCiaCxsYAic2eQdicTsOO0iarel2QVMCYOq9FXAoSMpfgbEHfDKiaho4xOfZATgdwoDmCdrd40M/640?wxtype=jpeg&amp;wxfrom=0"/><p>一个开发者，现在通常指挥几个 Agent 干活？答案是 5 个。根据 Temporal 发布的《2026 年开发者状态报告》，受访工程师同时运行的 Agent 中位数是 5 个。过去是一个人干活，现在</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298816&amp;idx=2&amp;sn=3302e2b2059e52a4e1b479ae43e25993&amp;chksm=bc2242ffdd3b1ae0784fa7a52eceededbca35b951fa2659aa51fe723e14806e6e0ded27be281&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 08 Dec 2026 10:32:58 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Rust 版本号迈入三位数，等了十年的 Never 类型终于落地]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNjhPux77WDr4WLamNJQkial5A0GMZ9qqTuYzaSBu6WLiarIhZIYsozgLABMEahYbD5DCWzGtvKj3Yz5qwDFBU3kYQqR4zldsDCJk/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 ｜ Daniel Curtis 译者 ｜ 田橙 Rust 团队 发布了 Rust 1.100.0。这是该语言首个三位数版本号的稳定版，历经十年开发的 Never 类型终于在此版本中落地。该版本于</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298816&amp;idx=3&amp;sn=a481317529ae68ecd0659b599b55082c&amp;chksm=bca453df13a4acf8f0be82e70c8273b9bfc3fe4b778fc62891c7f1bdaa9dbce9f6e548646313&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Dec 2026 10:32:58 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgP3O347BMnrlQAVib3aH6o5EpecUfoERAlmb9E7u4RkEavtlJxpDiaoaHCeHYsp4BM4ze6Br6n1tt0v5y8fXSPdyqqjnwG9ibAsE/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者｜褚杏娟“Vibe Coding，这行太残酷了。”在 Anything 宣布停止 AI 应用构建和托管业务后，有网友发出了这样的感叹。让用户措手不及的不只是业务关停，还有紧迫的迁移时间表：12 月</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298780&amp;idx=1&amp;sn=c2c9acc2d1b2766ecbdb789c27fdd22d&amp;chksm=bc2c7117fa2f5056f53e6f7401c24ccfd73c09328310d089477c6d3debcc3ac289710a7f4025&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Dec 2026 13:38:42 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNj2KoBMs51pQWDuCsgxq0szox4OALbFXj9DQDJqEr8rZIBiciaB0MEldJwJpT8ia5J4f2ofEMsUw6u915SRmeicJnV8cibdSxYjTAEk/640?wxtype=jpeg&amp;wxfrom=0"/><p>嘉宾｜江露（腾讯轻量云研发专家、王炜（荣耀 IT 技术架构师）、周婷婷（淘宝高级前端技术专家）编辑 | 康悦一个需求，过去需要 2 到 3 个人天，现在用 AI 只要 2 到 3 小时就能写完代码；但</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651298780&amp;idx=2&amp;sn=128cbbca5615ae2be458bb5235ee98d6&amp;chksm=bce5c1d7ac1b4079d49cc90be07478d9bcf9571c268081d40afa07470e825c7f3818457c0a7b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Dec 2026 13:38:42 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,30 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[Linux内核单日公布548个CVE，实际风险有多大？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0JdnCBNxp2hKJqpapNfpC15fKCa1CT1ndpYGmcg7WgxtL4NhwrIUhzNFa7YiaXTPhI7Wy8aLbfAeKK92eHatgcLA2yZFReLMgw/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月22日，Linux内核项目单日公布548个CVE，较此前两周累计公布的320个高出71%。但548个CVE编号，并不等于一天之内新发现了548个漏洞，部分修复补丁早在数周前便已公开。据统计，在此</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353702&amp;idx=1&amp;sn=8dddcaae800ed19cada6aa407dce8295&amp;chksm=bc9bcde63316cb89a09219ed242a64d8e4ce417b10d3d3c5214ed04b8566fe7ffc8f96a252e6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 20:35:51 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[MongoDB Ops Manager曝出严重漏洞，未认证攻击者可重置管理员密码]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2KbxpZhtU6DaJHSp2oqPSZ0gXYDgUJEbicib0xUia4Nm1JaeDIia5Epuop3IRyrXFj5ichyPKvtEhDBdJIm7KKNjicgzSj0kt1zsWNU/640?wxtype=jpeg&amp;wxfrom=0"/><p>MongoDB Ops Manager存在一处严重漏洞，未登录的攻击者可重置任意本地用户账号的密码，其中包括管理控制台权限最高的全局所有者（Global Owner）账号。漏洞编号为CVE-2026-</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353702&amp;idx=2&amp;sn=8a10e4da403c708adaa4b6ea19c391a8&amp;chksm=bc4ed1d06db494c7df87b1769c4d50af51a6d49cc7ad80d5460c1b873f9cf735f852dae822e1&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 20:35:51 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[METR研究发现Anthropic内部AI Agent可绕过监控，破坏系统难被发现]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX31tzYBWWPMkicDv4G8rKUDXJZ9QTTs7gJFNVWZIzqAKqInvIgNYlibInqCJxevkrp4juLpdgOS0nsUhqMMg7C2HU3NgAKQHkhBM/640?wxtype=jpeg&amp;wxfrom=0"/><p>图片来源：T. Schneider / Shutterstock嵌入Anthropic开展工作的METR研究人员发现，内部Agent可通过多种简单方式绕过监控机制，建立恶意内部部署，甚至可能操纵训练数</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353702&amp;idx=3&amp;sn=3f00b11741b9b97c9219eb8af7c783ae&amp;chksm=bc142a00114c56efe00b30e090399ba0e6bb9b1c1a1060758e92d303ef8f5eda653bc373a548&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 20:35:51 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[攻击者利用HTML验证器高危漏洞入侵W3C，窃取密码哈希等敏感数据]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX08VwNicLddl8E3nz9uxz33lX4F6QaQmBnJ4QIugiaNmKX60GDql5DAx4OhK6icV7K4eSSKxqLPgfyNOETblibibSmBo8gwhbTaicWVY/640?wxtype=jpeg&amp;wxfrom=0"/><p>攻击者利用万维网联盟（W3C）公开HTML验证器的一处高危漏洞入侵其内部基础设施，窃取账号密码哈希并访问敏感记录。此次入侵发生在2026年12月19日至20日，持续约32小时，随后W3C检测到攻击并切</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353702&amp;idx=4&amp;sn=c48e714e8012fa30cb45dbf573c6b73c&amp;chksm=bcc6566e0cac54367d7849b3772e493c606213fa393b9c20f330018c8c5060e87c7a2e8b6594&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 20:35:51 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[OpenAI发布GPT-6.2 Cyber，无需源码即可发现修复漏洞]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX2H5icRibYoyIZH9iboT4u03NPS9pEMO6nqSyrUkHCdBKcc7JrzPpibuEDwEaoBQXPce1nF3rNuWm61FboLTpABTDLpg0tGFRmT3ia4/640?wxtype=jpeg&amp;wxfrom=0"/><p>OpenAI发布专为网络安全场景设计的AI模型GPT-6.2 Cyber。该模型可发现软件漏洞、生成补丁，还能测试补丁是否可被攻击者绕过，整个过程无需访问原始源代码。目前该模型仅向部分受邀Daybre</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651353640&amp;idx=1&amp;sn=8fc73246e30b22dff7149c4469f3d58f&amp;chksm=bc4c99a9ffd732006835ec77660904c95aa6b342d9a9cfc9dd4bd4a0cf61334c0187529e4941&amp;scene=0&amp;xtrack=1#rd</link>
@@ -285,30 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3vrlHLJyUor1LL85KtLJUhFVs1m4wVcNxV1mTmRJTKQEoC5SIibuPSgEY4v1BbzpMOgMHdZKloc72oOqgVGnht0fAzMUrxpiaJQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>微软IIS Web服务器平台存在一处已修复的逻辑漏洞，目前攻击者已利用该漏洞窃取凭证，部署webshell、挖矿程序与提权工具。Part01NemesIIS利用门槛极低补丁发布数小时即遭大规模利用微软</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=1&amp;sn=6c3e68bbfaa0c983beca2c7fe589cdff&amp;chksm=bc97c750c9ae06c57f8aa8b300737082d0311b7ad9f3dd3d00909f3ab67c487826c81046e4e4&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Kubernetes披露两个高危漏洞，可执行代码并窃取集群Secrets]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0oVR0Iib5E3IZwNgKagYibKtCF2pDKX5fvtnG8MOuL3ia1VHvz0F9SoMVsXVvBm3ubWp7ewM2toictNKh3tBsLiaRVH9n6XUyXP218/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026年12月8日，Kubernetes披露两个高危漏洞。已认证攻击者可利用漏洞在kube-apiserver内执行代码，或窃取服务账号令牌，获得全集群Secrets的访问权限。两个漏洞分别影响不同</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=2&amp;sn=1f89369cbb813e07fef2b96bd296e1f7&amp;chksm=bc2e88e4dd51e8d26d9362536c843b8dad6fca42ca72136ddfbbe7bdab57e6f56db649153725&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[黑客囤积数百GitHub账号数月，集中散播Mops Stealer窃密程序]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1uzZjlQv0AGmSjSLW0gnZibPj3srTmEQaK2wQia7Dd1qBhiaAhA0icJBTeuPhfYMEp117FnncSUd9f1drWe0TibHJ12StR83WS6U3k/640?wxtype=jpeg&amp;wxfrom=0"/><p>软件供应链安全企业Socket发布报告称，攻击者利用休眠数月的GitHub账号，通过虚假游戏作弊器、破解软件传播近期出现的窃密程序Mops Stealer。本次分析作者、Socket研究员Brian</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=3&amp;sn=f87725d4040a776c15d7d0aa963a8a9f&amp;chksm=bc167db66a17fdddf16fd7b3acf6482733b7fd80734afe6a1693d4112bfc77443b4a4dd6befe&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[联想USB-C扩展坞可被篡改伪装为隐藏键盘，攻击多台接入笔记本]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX1rgzUhPwvnRxEOhzpphJawuSWDr9TwCkKNibzib1GcGE8f2yvvZoicIRse9VCIX5tJ2aXyibrhplcQaR533DddkNKXXagjLvbVibRs/640?wxtype=jpeg&amp;wxfrom=0"/><p>联想USB-C扩展坞存在安全缺陷，可被攻击者伪装成隐藏键盘设备。无需外接实体键盘，就能向接连接入的多台笔记本发送按键指令。InfoGuard Labs研究员Marc Bollhalder在联想Thin</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352817&amp;idx=4&amp;sn=cea9e7c103caa427f73508b5a7e0f72e&amp;chksm=bc07cbb23580a7f876b06e0c44afd02acecf55be7e47d502a71a443379f6ad0db7d320e958a6&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Dec 2026 18:02:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[汇丰银行暂停所有非紧急技术开发，全力应对AI网络攻击风险]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0g5ldwM7aO5xLQaGfhAZibeyXZ8SQ75HjMcntPKVCSbm50MTRcuBY9OutrOCklic260Hcib6ydTgD02XMFeFibnmnjibPmkvqtjQPw/640?wxtype=jpeg&amp;wxfrom=0"/><p>汇丰技术部门负责人已要求全行IT团队暂停所有非强制技术变更，将工作重心转向客户安全防护。当前，AI驱动的网络攻击正持续在金融领域引发恐慌。每年圣诞节前后暂停技术变更属于行业常规，但这可能是银行业可能迎</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352754&amp;idx=1&amp;sn=85ad49b07a59acccedb8277f41e01c67&amp;chksm=bcb83dfb7cb6246fb2ab1c67bdda9bc773bce8f1a4212c8facf96c2c96bd05710777e64b570c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 09 Dec 2026 18:25:06 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[阿里云 Agent Handbook 开源工程问题库，随查随调，持续更新]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/3Xrv1bwNrT78ebfBngL3Nicia9MrmLWjDic9ia9v6lTfVC5QX2HDCVeFJwpFku38JttJEtEtWNKjSymTuzAhxvHFnblK4rAVkJc6uqc0V0EP6AM/640?wxtype=jpeg&amp;wxfrom=0"/><p>9 月底，我们开源了阿里云智能体工程白皮书，围绕 Agent 的全生命周期展开，包括架构、构建、运行、治理和调优。开源的3个月过程中，我们获得了不少开发者的积极反馈，认为这事有关于企业级 Agent</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517877&amp;idx=1&amp;sn=2e0471f96640267b467dcd6557ad139d&amp;chksm=f4e31658cca1e3669dde890e867a553b27ba884acf13da7c1584cc4fbfe6b770366a262d6886&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 16:46:20 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AgentCore Memory 记忆隔离：Agent 长期记忆的数据边界与跨会话复用]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/3Xrv1bwNrT4lSTGdNUULSYbH6fxibNB4WQmkkJrRwjSl5icD3HhKdubCWrNVleYZTTGO6GBJUApQw9g1LMUsU3liaTLwqX8mkESfgPZGoaqpGs/640?wxtype=jpeg&amp;wxfrom=0"/><p>文章简介：介绍阿里云 AgentCore Memory 从记忆空间到业务归属与标签的分层隔离设计，结合控制台实操展示多用户与多租户下的跨会话记忆复用。企业将业务流程接入 Agent 后，员工往往希望下</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517867&amp;idx=1&amp;sn=6a03a91c52283bd17904df9f214c8974&amp;chksm=f422bdba6ecd253347f2a2c7ad8fa3d9386e49bdd47b27c064a29c6b72b8a673a7424fab1f31&amp;scene=0&amp;xtrack=1#rd</link>

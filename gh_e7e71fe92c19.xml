@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[程序反调试检测的设计进阶]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3baNicZhO1Vt6fu1ZXXPTXIN8c3IW2eGpn360tKiczGke4Y7RibibvqxASGcBz7lVMAHWticViaWJibVlqfJHJIAHxicuNdzOZH1icW0Zc/640?wxtype=jpeg&amp;wxfrom=0"/><p>我在 Windows 测试程序 AntiDbgtest 里主动设置 PEB 的 BeingDebugged 和 NtGlobalFlag，再观察这两个字段是否被改写。在这组附加测试中，附加后的首个检测</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625601&amp;idx=1&amp;sn=7142390951b5619c4dab3610102d6294&amp;chksm=b01d11476cb53b3750580e217ef76255430ed023fb57611a8f7b1a2d9d665eadf273da3ec37a&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 18:00:54 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic公布AI安全扫描成果：两个月提交8.5万份漏洞报告，推动修复超2.1万个问题]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1wUaPW7YeiauVl7ibl4rTvESHfSbI36UVr4NlKnbOB85Dl1sSFicPlr7zV8VNqNJu2nXIUVAu2ZibcCtnkibuLKn3N88eLwtTDMZTk/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月23日，Anthropic发布OSS Scanner项目阶段性报告。报告显示，自2026年10月推出以来，该工具在约两个月内已向开源项目维护者提交85,077份安全问题报告，其中21,337项已</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625601&amp;idx=2&amp;sn=b2b1f0076510334575a04e5168872c3a&amp;chksm=b06ad2e8e1b14687fe23e7fbbdb03cff71044fc0dd99256ebbbb3c11b822e27411fd22407558&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 18:00:54 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[今日更新2节！0day 11：主流企业防火墙漏洞挖掘]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2bvcQpjzWhR3ZKsVZDBuFalElso4eEiaN9tPZMubqFUUMAMRBHH1A9H1TAK9H9ganBNQLLZpCDFUl792GgU3Tlte23XY47jYzY/640?wxtype=jpeg&amp;wxfrom=0"/><p>今日更新在真实的企业安全体系中，防火墙从来不是“绝对安全”的代名词。相反，它位于所有网络流量的最前端，承担访问控制、协议检测与入侵防护等关键职责，是企业边界安全中最核心的一道关口。正因如此一旦出现漏洞</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625601&amp;idx=3&amp;sn=f7479b539428e0f34903c28dce604199&amp;chksm=b0d6177a57365a78b8e0a09d30e657e6480b9bc1d71eeb2d126eddd129819bf5d7c261cfe40d&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 18:00:54 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[逆向银狐病毒]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K02oXGC2USKicBxhG4793Lx99FJCbos2lialGGzPOgHOiaJzoL1gPp9HrXA1qujp8bzk10IyYQ02T7X9DtT854vIy18hvk5SYbOV8/640?wxtype=jpeg&amp;wxfrom=0"/><p>样本：chat-deepseek.exe，2,085,620 字节，x64，无签名。样本下载在最后面。SHA256 68ae0cabadce8467534f8a41e9ca139b4b9a066aa2</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625575&amp;idx=1&amp;sn=098e51c018829e239046e58138e13769&amp;chksm=b0d93599e7ba1581ea34686d57d7c1b541f099bc499bff89816a3272d5f6e4b774a297f6135f&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3Ij44xJViaEw5rCicdnAJKwibMQQkV1zk1yibyLRl6NlHEvBIFjqRDMfjKfRyHO5DntQ101dEcficrAjAtqNuyylRrIsyoTrU8YNfk/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，全球电子制造巨头富士康（Foxconn）确认部分服务器遭到未经授权的访问。一个自称 WhiteArmor 的黑客组织声称窃取了超过3万份文件，并向富士康索要1500万美元（约合人民币1.07亿元</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625160&amp;idx=2&amp;sn=152c1cf3911d070d827706b1a969834b&amp;chksm=b08e46bf789f2fb985eb08c59963c8d6d00559310c1603b145b0e2b1c11a2ee2198a890f7c88&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 03 Dec 2026 18:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[系统0day安全-AI驱动的Windows内核漏洞挖掘与Fuzzing实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0AGRUIZw5yaRTv129o0ETDicrDciaItOic4rH7xJlibZIeofC7uzu4F72AEAR55tf5icsFWbeUNxXXLKnL10sun3ylY8rFqS2kP7xw/640?wxtype=jpeg&amp;wxfrom=0"/><p>做Windows内核漏洞研究，你是不是还停留在：一个人、一套WinDbg，靠经验、靠运气挖洞？一周的审计工作量全凭人肉硬啃；AI给出漏洞假设，但分不清哪些是真相，哪些是幻觉；Fuzz跑了无数崩溃，却很</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625160&amp;idx=3&amp;sn=fddc18f147fed37c91d0e3f62e827f92&amp;chksm=b03deefe710a835e22a520df6c541275b476230dd8293668014a73b8d665697bfc093dc43d7f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 18:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从黑盒到可交互画面：极域 V6.0 连续投屏与远程操控协议逆向]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3v1s7WG95tgEaq46IuyC3V0hyFUvNEOpzKd3q68J88pwibhFwMAZakedNrzjd6ZVkuwQdl0fph48hUTCKPDAkUxVOfnfmnV5PI/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文记录 2026.07.31 研究预览版中连续屏幕观看与远程操控链路的逆向过程。结论来自 IDA Pro 静态分析、官方教师端/学生端真实流量对照、逐字节重放和运行日志验证。本文只讨论隔离实验环境中</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624964&amp;idx=1&amp;sn=158b70f275124aed2c0be193a2b41e29&amp;chksm=b0610b56f72ad7ab763f82b33284550d5385e17f7c8ae055b03ab268baed7c56b791f7e14b18&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 02 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[微软披露AI辅助攻击事件：Linux服务器遭入侵，用户数据面临泄露风险]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K06aWLFrukzV5oVmbLYnjhPiahxfTRKiaVCmyMas5hFGlmiaQyL3j8dtT7QtFe555cQOC8N9hLcSLHicTiapItMOia8xOSRUjwMgUuUw/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，微软披露一起利用AI辅助安全测试框架实施的网络入侵事件。攻击者通过PHP应用获取服务器访问权限，进一步窃取数据库凭据、查询ISP用户信息，并向其他服务器扩散恶意脚本。整个过程中，攻击者在短时间内</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458624964&amp;idx=2&amp;sn=c4c9e53e772cace18f4e7d32718a145e&amp;chksm=b0d10101e7fbd7bb90c3e3f46d1fadeda899a2dab36e4b6cc824d353b515a401295cd5a9123d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 02 Dec 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

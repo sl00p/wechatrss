@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[好家伙，GPT-6.3 Astra 写代码生成视频持续火爆，原理是啥？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2XJ7AVh6QvhktHksjI8PWeJVCGmictjaqyNDbUoCx01xa2AlCeicyHqKPDHz0MOHgV7ZxQb1RGazicgE4pMswLGfGz9U9b8MWv3s/640?wxtype=jpeg&amp;wxfrom=0"/><p>前两天，我刷到了一个短片，大家先看一下。这个视频的作者说，他是用 GPT-6.3 Astra 写 C++ 代码做出来的。以前说起 AI 生成图片、生成视频，大家接触得比较多的，可能是基于 Diffus</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539305&amp;idx=1&amp;sn=f11d887be0ac8e7560aea8e83d96f7f4&amp;chksm=f8895268acb11163a3fddaf078f2646d97cec9e4a6d43ecd52b217c0ef51ddd450ebfcd5cf66&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 24 Dec 2026 14:24:19 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[Claude 团队发明了新语言，才 2 天就有人用它搞出了一个 3D 神器。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU0sJf4W4IcBzB9Ovz1LqicUkdplYib6DAStqnn52xpibbia3QX6uGQgHFGFWJmcsJTFIh2w0cm5oediaMviciaIRKS466MM8U38KbicVP8/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近被全网喊打的 Anthropic，搞了一个事情。他们在 GitHub 上开源了一门新的编程语言，叫 Rattle。以前设计一门编程语言，默认写代码的、看代码的都是人。如果以后大部分代码都是 AI</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539304&amp;idx=1&amp;sn=edc59c8947fb6e1a405c0cc42ce256dc&amp;chksm=f821baf3cf23eb9eb8b8ac47eb9792c13ed21a86a27641197442711ad8f0fd5ff85f0f85e620&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2PKShcXvibk5wHiaFH6X1DAtdATy2B7sLKNDoNj1iboR0m6BHUBNrppt86cEho7BxnPkGd2c8DibMOuEy2ndYnMrQgNjibNMEdSnAM/640?wxtype=jpeg&amp;wxfrom=0"/><p>给 AI 一张图片，你就能用上下左右键在图片的画面里走动，转头看看周围，声音也会随着视角变化。Noiz AI 的 HelixWorld，正在尝试生成这样的交互式世界，目前已经开源了。先看这几段演示，建</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537714&amp;idx=1&amp;sn=fbda944a2de14753068dba37265e6897&amp;chksm=f82b4fd68fe5a1c619b31007cab22a2b9fa89c8bd124dc3b6b0b13f2e2532f673bbae690364c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 14 Oct 2026 14:45:20 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[这 6 本 GitHub 上的开源 AI 宝典，那是相当有真东西。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2MRder9Jocu1aY5vEBmDg6bYLD4uhZvqo9gLLcKmehAIlrAA0SNpL7YVoyl5bMCibTya9aUiaSvWgMQoNrwjdQzPrmOkDsPKvicQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>01《深入理解 AI Agent》《深入理解 AI Agent：设计原理与工程实践》这本书挺不错的。这个开源项目包括 PDF、配图、EPUB 和配套实验代码，现在有 4.9 万个 Star，还在持续更</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537712&amp;idx=1&amp;sn=0a65b2d17e6b825013c0a4630baa3bc2&amp;chksm=f8992b61702e16c1ee998daeb48030db1e4931f5556d1fbf07e58fad1fc4781d848798a19bd9&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 13 Oct 2026 14:43:55 +0800</pubDate>
     </item>
   </channel>
 </rss>
