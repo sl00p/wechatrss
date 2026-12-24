@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[这一年，和MiniMax重造沙箱]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/W41dM10xkaAB7zaedoVnFWvrQlJklmLn8Jtllu5v3hNVMmrmVO8g0yKwyqZCTXVtR58k19iaL0A0a8nYL8V13dicKdaJR2gRUhXIutiavtZzUE/640?wxtype=jpeg&amp;wxfrom=0"/><p>今年，MiniMax从M2.5一路迭代到M4。在这几代大模型的后训练过程中，MiniMax在腾讯云上累计创建的沙箱规模超过十亿级。最多的一天，创建了超过上千万个。每个沙箱就是一台独立的虚拟计算机，大模</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDgwMzc4MA==&amp;mid=2654910926&amp;idx=1&amp;sn=68c20c52bbf74d620889eb342d563234&amp;chksm=bc10b4f3393efdf77066813dad0003e9010c1473d1c6a7d043481554474e1c2c60eeec267397&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 12:40:02 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[混元Hy4.1 flash，快]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/W41dM10xkaBa4ffntk9vYdYFgX8dG89vJ2NyuGtHiaMOA9BmJnZ9urP8ak9n5xpTqZhXfq5nhE7qMSTad7Sh2AibKlotNQjibDZRMKYbu8BHBY/640?wxtype=jpeg&amp;wxfrom=0"/><p>今天，腾讯混元发布并开源新一代flash模型Hy4.1 flash，API同步上线腾讯云TokenHub。相比Hy4 flash，新模型在日常办公、前端编程、电脑操作上进步显著，尤其适用于高频生产力任</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDgwMzc4MA==&amp;mid=2654910910&amp;idx=1&amp;sn=41cde75590205865b782b5283020c61b&amp;chksm=bc2ef2f7d4f17e316b4da6e0b22505f18a2c0b79ee29dc93ddd18b5e3b8a1baaa7c920c5ab74&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/W41dM10xkaBLqNJ7etQcEQ3uE07TicUWZgPvQXibRzBqRDYSnbBQp7AlF99IvdPzYrnWAJOPKG5CT7AwS23fk7ibE4wAx3YDVkiaFLEnUEzvMNQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>向大家汇报，WorkBuddy在医疗健康行业的最新入职情况。这两天，华大、海王先后与腾讯健康达成合作，WorkBuddy又多了一批新同事。随着越来越多医疗健康机构用上WorkBuddy，它的工作也在不</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDgwMzc4MA==&amp;mid=2654909173&amp;idx=1&amp;sn=c5a27f21375bce003ce544410fac5698&amp;chksm=bcee75685f9b6bbc6ba68b0750959ca065fe0beda9ca13d77ba944ae9f0587500ebc670c24f0&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 09 Sep 2026 16:30:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[腾讯文档「AI工作台」上线！全面接入WorkBuddy Agent底座]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/W41dM10xkaCfNGP82vFxjWAPCBGfMtmYx3QdJJXA1Fp0WpCJquknu2VfgkwZy4Jb9EI042ibQyIajPe4ZbvlqvjlPQV3RHkV0QqPtRDH6SVc/640?wxtype=jpeg&amp;wxfrom=0"/><p>过去，用AI办公，我们更习惯「让AI帮我做一件事」：写内容、做总结、生成PPT… 但一项工作，往往远不止一个动作。资料要整理、内容要修改、团队要协作、文件还要归档。AI帮你完成了一步，但工作并没有因此</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDgwMzc4MA==&amp;mid=2654909151&amp;idx=1&amp;sn=12621df113224de945377efc5b8ad47b&amp;chksm=bc3cf94125ff478e9378729df0dfb2e9bf7acb7a65b8796b237942a7a456cacbcdabcd9b918b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Sep 2026 11:59:52 +0800</pubDate>
     </item>
   </channel>
 </rss>

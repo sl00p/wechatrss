@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[TTP 已死？AI 黑客的脑洞让每单都重新投胎]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq8MyxBeW10MIrSYXSJTkD1rTibtBIuNFJmdliaamfZHTATtprZHOXJWRl8qt6c5ZXAyqFl0lnMt0FaVvNwN762Tic5TSVV4JpVzvk/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 攻防 · 年度案例大赏TTP 已死？AI 黑客的脑洞让每单都重新投胎Gambit Security 调查了“数百起 AI 参与或完全自主的攻击”——看完这些案例，最直观的感受不是“AI 好快”，</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521928&amp;idx=1&amp;sn=b5dba12355eef5605654e34bbf922829&amp;chksm=eb2e7b5be1fbcdd60410414331b15c542e51cd9a19bf441303fe68724e730ae91451e90c9797&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 10:47:20 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[首轮861次模拟攻击注入，0次被人工标记：METR复盘Anthropic内部智能体控制缺口]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOqicP7hohXY0GyYIvx2tDeoZWf7doMic64wS1cxEHRHeeqTY45oIQZsyWu4DvHygMRfgvKmPJCCqicP1wguT9nusicV4pQBBBBziarPc/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 安全 · 红队评估复盘首轮861次模拟攻击注入，0次被人工标记：METR复盘Anthropic内部智能体控制缺口METR 对 Anthropic 内部智能体控制体系的嵌入式评估：861 次模拟攻</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521889&amp;idx=1&amp;sn=1b1cae3f1922650cb61b5b5b32e8a09e&amp;chksm=eb8f2723bf760fab4d66eb082a01ecf5ebce3104bb6daf5111921da32b1a92a9b4ef533c8856&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/odcL3w4qOq8WuAFaYEb1PsEuic4FueA8wUDP9L6d0194vTA7aX7e0boicwvI8Swzog0oibR4ADOib4O67ZOT9Q4jMCQwLqfW4jJwbWjjok53mdc/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI 代理 · 自主攻击 · 事件分析23小时、50美元：一名黑客如何把入侵百家企业的活儿"外包"给了AI从一次意外暴露的控制面板，看自主AI代理攻击的真实水位Cairn 平台 · AI 代理自主攻击</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520959&amp;idx=1&amp;sn=ff4b7ec83feeab2d47766cd7ded54d7f&amp;chksm=eb9d788305b746365ac990869f9385752500aa9c3918d06e5a3dcd754e3a4aa9abd557be3da4&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 20 Oct 2026 15:00:21 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[从一封“密钥泄露”邮件说起：OpenCode 蒸馏攻击事件全解析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/odcL3w4qOq9A8KHOocAhH5tBQw5fQuG28LwXMSXPXmD8XupOJIH6U73JyQaNeMIKNCCD98ansk5LLquIZZhozKQhbVeTVd16RHfaKzyteNY/640?wxtype=jpeg&amp;wxfrom=0"/><p>威胁情报 · AI 供应链安全 · 事件分析从一封“密钥泄露”邮件说起OpenCode 蒸馏攻击事件全解析开源 AI 编码工具 OpenCode 的托管服务 OpenCode Console 遭入侵，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247520943&amp;idx=1&amp;sn=5c950426f02eff0ae6768e1def0b2447&amp;chksm=eb533eebf698a56a0a5727aeaa3dd814a750302f2fd0d46ec32c13089024cd6932f60e4b96a4&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 19 Oct 2026 15:14:40 +0800</pubDate>
     </item>
   </channel>
 </rss>

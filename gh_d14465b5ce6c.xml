@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[边界比能力更早决定 Agent 的成败]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz904nawFMCBUFJE3lNpGZ9lpMPCBtMHkCZFXqAOj2rLib4lD5S0ic3JWZrEBNJibYcTB1iaFlRiaibS9wdwDSTKABEN0D45SSDcv0Osia94/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：yannisyang、ethanytzhou搭一个能跑的 Agent，今天两个小时就够了。难的是搭完之后，说不清当初为什么这样设计。想过但没留下来，于是后面每一次调整都退化成"再加个补丁试试"。</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688&amp;chksm=bfa4800056757b7acafe84c8a3db7756cff7f160fa539a44cb05d16827f8cdedfeb676d68276&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 17:42:39 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从0到1手搓一个 Agent Harness]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz905icibGGibA5otHXfe3wAgLF102DLjSSG1Jxu9icc9NIbBXlibdYdMfeZR3ebltH2K1UaRxPvJmDzcVibo1x7dsheWq89jibGTu2Fib5K8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：xiangxxiaagent loop、tool call、MCP、subagent、上下文压缩，这些词很常见，但我并不清楚它们的底层代码，总感觉理解不够深刻，于是参考 dsh 从 0 写了一个</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812348&amp;idx=1&amp;sn=777283e18e45bce159d330ea0e69e891&amp;chksm=bf41b0ba2e37d5c06dd12667e30199994f8126b7b717475f7e33448a4cbca5517343da63e03d&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz9054USI7sg9tfRfzcCU3lN7AJiaBGe3PPUicqvT3ibeibESvuteo9brqlPzd9zgh8w8ayqbbJrBheOoc1ce7bGzXvGKT0Sj08XWWtvI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：腾讯WorkBuddy团队很多人在使用 WorkBuddy 时，都可能遇到过：对话一长就开始出错；只想聊思路，但直接生成了文件；技能装了不少，真正要用时反而不知道怎么选……此前，我们已经整理过一</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804002&amp;idx=1&amp;sn=87e1bb073eab81af45c12f054b430b17&amp;chksm=bf6194a1a987508e8f878bcbca3489d68392106ed897d1b948c492aba15e7b7b97f67cf978af&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 09 Sep 2026 18:20:54 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[我用腾讯 Kuikly，把 DeepSeek Harness装进了口袋]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz905rIedw6Hibnoqg5DWvQbWyCQtjvQauBjJ1RctmljFVTlEkgNvIHaN0RWbOyY81jO1fGPuJNwKcbyEnbcYBS5nRz8RCZGtYMrhg/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：腾讯程序员yukiDSH 这么好玩，但是只能在电脑上玩太可惜了，于是我用 Kuikly 框架做了一个 APP，一码三端的跨端原生 app，按官方 Host 协议跟电脑上的 DeepSeek Ha</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649803972&amp;idx=1&amp;sn=f8a3ce4b624eaba417331b2ece4cba4e&amp;chksm=bf008cdd2c679eb1ecd0f0b71080eda22678bef38763dfaa5e900cc5b4ec5549e358a2f79545&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Sep 2026 17:56:34 +0800</pubDate>
     </item>
   </channel>
 </rss>

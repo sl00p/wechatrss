@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[狩猎ARTEX：腾讯云安全中心Agentic SOC 的AI攻击防御实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/iczOE5KEJun7kgjk8KxAMwS66sDuzng0uxqMciaa361dHH80FLGYJlL3LQujfpydjgEBm1IztCWFutjNWdm0LvzAMvck56z7PS0kk927CmjgY/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、AI攻击框架正在改变传统攻击模式今年 10 月，韩国首尔警察厅通报了一起大规模网络入侵案。据警方估算，涉案人员借助生成式 AI 和自动化渗透测试框架 ，在 44 天内攻破了约 60 家机构。韩国案</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531567&amp;idx=1&amp;sn=554bc9fc3f9ebe3064b9a8aa36142c30&amp;chksm=c180df27e6b69519b9c78b3df99d29977cb5e4bd36ff18f34cbc4eb15cc46d91f1a00fe9acd3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 17:08:47 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[skills.sh 遭大规模恶意 Skill 投毒，传播 Windows 窃密木马]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/jHUbrwW0VwUWRQgtyXnibrfy9zMKnSgESiag02j8p5IyXNzGcxAGEKwVM0pQggj70IQKq3xoVztzDQ0f9ddBcDKRH66eTg2YIQ7O7cC9T1IHg/640?wxtype=jpeg&amp;wxfrom=0"/><p>引言近日，腾讯安全发现，skills.sh 正遭遇大规模恶意 Skill 投毒。超过 1 万条恶意技能通过 surge.sh 免费静态站点和 GitHub -kit 仓库两路渠道扩散，并借助异常安装量</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531555&amp;idx=1&amp;sn=10b61d423e0a41eef43c4db46d77c22d&amp;chksm=c18b8d6cd6964d887f5830e22df90b66e4b5839ec2ac60614fc2e2b330b53fc0cea2ba28f005&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun7P3xQxR68DzXpS0E8WLERArUuF10jCeI7syrTFe4zGPB4X8O4Z414PjKbEUYYiccPazepLEtFbML6vIzFKrlTwwQ47Zc175sibM/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI Agent时代三大安全盲区AI Agent正在接管越来越多的工作：帮你写代码、调API、访问大模型、读云上的数据库……它替人干活，效率翻倍，但问题也跟着来了——当Agent代替你打工，谁来替你盯</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529522&amp;idx=1&amp;sn=3233101c5682aa56f529c34f9a102286&amp;chksm=c13b22b7652bfdb58d25f6b68012f7e52001ccc965d65ebdd62bcb1e955f8abb9d9ab2af297a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 27 Apr 2026 18:01:06 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[决赛排名出炉！第二届腾讯云黑客松智能渗透挑战赛收官]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/iczOE5KEJun5JR9fqJT2KvP5gJHmlNPBtgueYPn8GC0zZynkUYCgDUnzs4acOUxiacdmxc7XjI8UvW5Kmg3MHtvQnLM1Ft2RibLb4B30icQKP7c/640?wxtype=jpeg&amp;wxfrom=0"/><p>4月25日，第二届腾讯云黑客松智能渗透挑战赛决赛暨腾讯安全沙龙在北京圆满落幕。来自企业、高校及个人开发者的十强战队，经过激烈的角逐，最终来自绿盟的“ai小分队”从国内外610支战队中脱颖而出，夺得冠军</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529514&amp;idx=1&amp;sn=d8d6f0eb8f9ae2cdbd926dff6d7f512a&amp;chksm=c1fc62cdf64594417b3bc296dbc41a016f61fc0854cb80f463ea2c243afe396b8ffb93dda0a0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 26 Apr 2026 19:54:45 +0800</pubDate>
     </item>
   </channel>
 </rss>

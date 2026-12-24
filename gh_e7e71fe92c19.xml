@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[学习某Desk远程，实现windows自动登录]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1YeuAPJIROcr2Ul5UptOFsibvthTWMrwaCdnyarkGptibWia7wRGPvUQQwEiaV2QMSlptoibabUxE27mXfF9lmGUHMibib0EdUiaTEfWM/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近发现某Desk远程桌面产品有一个很不错的功能，在软件上保存好目标计算机的密码之后，下次远程可以实现自动激活锁屏界面-自动输入密码-实现自动化登录，用起来很是舒畅，于是学习了一下相关的资料，实现了关</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625687&amp;idx=1&amp;sn=1126185a3930d6e584da1f2a3aaf827b&amp;chksm=b089dd2ea75581b5baf2056e128260c0245bd0edfdebc39908e369405b1579d1eb5a8a2a9949&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 18:01:26 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[周五求职专栏 | 高薪岗位更新汇总]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K24c8IMk0kCh8LBV7SyUpMUeO2UqB36nWms1KdS4sPk6JN8KwxqFKHUvKBYvEVkvXHiaL98VjNCYuzGfHIOxMuILoPY8icfDLafk/640?wxtype=jpeg&amp;wxfrom=0"/><p>每周五招聘专场上线！扫码查看岗位，一键投递岗位状态实时变动，感兴趣尽快沟通✦上海弦盾未来信息科技有限公司✦小于15人 · 上海/广州Web2安全研究员薪资：面议工作地：上海·漕河泾应届毕业生 / 本科</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625687&amp;idx=2&amp;sn=544fcd74cb4bc31c09db9ebc21c23f52&amp;chksm=b03f5f9ef3a3a9540a0728572df0a6c91758abdeb80265ae52e2e9b4d56e1909475cf46bafac&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 18:01:26 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA["仅限联系人"也挡不住：零点击 AirDrop 攻击可隔空控制 iPhone]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K2kJ7ic1H67kgasHoWlJF4qxEHS1gExVvmrVHz8LwwymjibMdicCPQvJ5Ovn8hBNK0Da4YKsywjyNB6ZX1vJ8yicBYcvPIbCrHvW18/640?wxtype=jpeg&amp;wxfrom=0"/><p>安全研究机构 Calif 公布了一条针对苹果 AirDrop（隔空投送）的零点击攻击链：测试机即便把 AirDrop 设为"仅限联系人"，仍在无人触碰屏幕的情况下，自动接收并打开了一份恶意 PDF。目</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625687&amp;idx=3&amp;sn=674108833fcadc3a385bce28292db069&amp;chksm=b0c17f530e420c8a46e248d567056ec0304142e9339f10d0a9125d718b13c96a38c0c7103bfe&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Fri, 25 Dec 2026 18:01:26 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[程序反调试检测的设计进阶]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3baNicZhO1Vt6fu1ZXXPTXIN8c3IW2eGpn360tKiczGke4Y7RibibvqxASGcBz7lVMAHWticViaWJibVlqfJHJIAHxicuNdzOZH1icW0Zc/640?wxtype=jpeg&amp;wxfrom=0"/><p>我在 Windows 测试程序 AntiDbgtest 里主动设置 PEB 的 BeingDebugged 和 NtGlobalFlag，再观察这两个字段是否被改写。在这组附加测试中，附加后的首个检测</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625601&amp;idx=1&amp;sn=7142390951b5619c4dab3610102d6294&amp;chksm=b01d11476cb53b3750580e217ef76255430ed023fb57611a8f7b1a2d9d665eadf273da3ec37a&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2zlBIYhfmUxy9wgh8FtRtYHpbWiaonbevZFVP6sLKLhDCPWW0OHSM9XEFAJjuSbqPiaJlpiacy9RNcFQNWSc2IGNWtJ4TxIgSjk8/640?wxtype=jpeg&amp;wxfrom=0"/><p>在量子计算对传统密码体系构成长期挑战的背景下，抗量子密码迁移正从学术讨论进入机构行动阶段。12月4日，由格尔软件股份有限公司组织的“量子威胁与AI加速：双重变量下的密码安全”研讨会，邀请华东师范大学密</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=2&amp;sn=cc56d35087b5025168177c08f534fb76&amp;chksm=b02aefb1336fd2f298bffbe947564d23823bbe14d54b41756942709da50454b2441926fc0465&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[本周五求职专栏！高薪岗位更新汇总]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K24c8IMk0kCh8LBV7SyUpMUeO2UqB36nWms1KdS4sPk6JN8KwxqFKHUvKBYvEVkvXHiaL98VjNCYuzGfHIOxMuILoPY8icfDLafk/640?wxtype=jpeg&amp;wxfrom=0"/><p>每周五招聘专场上线！扫码查看岗位，一键投递岗位状态实时变动，感兴趣尽快沟通✦上海弦盾未来信息科技有限公司✦小于15人 · 上海/广州Web2安全研究员薪资：面议工作地：上海·漕河泾应届毕业生 / 本科</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=3&amp;sn=f01b2b3f498620da387691afb5cbb6c0&amp;chksm=b0fbfa6b6ff332797eb5fb592c43bb7bc95d7c1086f1d230b1d242155139bf90c76d5cfcb6d2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[基于 VMProtect授权锁架构的RSA算法另类Bypass思路]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2QrYeV3sOWt495S77g4e7aNV2uDLIichPsdK5IRGiaR6kyEdxibwrIyKtyPP0wxULTZu05Rw78q7FAHshMPgwu6ml0PiaqBTfHY7U/640?wxtype=jpeg&amp;wxfrom=0"/><p>VMProtect (下面简称VMP) 提供的授权锁机制，本质上是一种基于 RSA 算法的代码级授权绑定保护手段。具体而言：在未加壳的原始程序中，被打上授权锁标记（如 VMProtectBeginUl</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625160&amp;idx=1&amp;sn=ff73d608bbad11a2f6b631359da5eb05&amp;chksm=b0e0820d51e865b900a9ddf2429178c8c759dedf311375e6e97a4b2f96a5ef438d98c58c3ab8&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 18:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[富士康确认遭黑客入侵：攻击者索要1500万美元，威胁公开数万份文件]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3Ij44xJViaEw5rCicdnAJKwibMQQkV1zk1yibyLRl6NlHEvBIFjqRDMfjKfRyHO5DntQ101dEcficrAjAtqNuyylRrIsyoTrU8YNfk/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，全球电子制造巨头富士康（Foxconn）确认部分服务器遭到未经授权的访问。一个自称 WhiteArmor 的黑客组织声称窃取了超过3万份文件，并向富士康索要1500万美元（约合人民币1.07亿元</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625160&amp;idx=2&amp;sn=152c1cf3911d070d827706b1a969834b&amp;chksm=b08e46bf789f2fb985eb08c59963c8d6d00559310c1603b145b0e2b1c11a2ee2198a890f7c88&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 03 Dec 2026 18:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
