@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[CVE-2025-54068 实战：打穿 Livewire 站点并落地 WebShell]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3LCiafC7Q75NgZib5gkXnQjujQXxYvh1aDFcFsAiacWz5txsRicyicuxBB0TXMG0T99fy6GQ9D0VDODBB7mfLe42cLA16A8JmTDWAU/640?wxtype=jpeg&amp;wxfrom=0"/><p>目标：https://target.example.com（共享主机，PHP 8.3.36）漏洞：livewire/livewire v3.4.11 — CVE-2025-54068，属性注入导致任意</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625690&amp;idx=1&amp;sn=66f0dbe324c116465e0c559c8e43b750&amp;chksm=b0d23f3dcd049b4f56fd3428c6c71e4dd3b0499aa6ee4270c8a1fe44d452dbc2480c5af3fe48&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 26 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[【火热招生】冰与火的战歌：Windows内核攻防实战]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0ickT3mGFz6NmeM4OMxKibh0LyWTJZkwTiagKuQxkicibr7wIngu496Zl586M9PXD89yxPRHicw9uG9bvKxNlcpia3TjiaDAMdBKylwlI/640?wxtype=jpeg&amp;wxfrom=0"/><p>彩蛋课堂：OEP注入在技术迭代如潮的今天，Windows内核依旧是系统安全与开发领域的“兵家必争之地”。它深藏于系统最底层，掌控着内存管理、进程调度、硬件交互的核心权限——既是系统“防火墙”，也是攻防</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625690&amp;idx=2&amp;sn=a0997507dfe440f2dd0c004ceef6f2d1&amp;chksm=b0197aaf750a359c7d3d5e68e58de7ffbfc101861040d2a44574fcf8b47bb062d5682478e852&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 26 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[学习某Desk远程，实现windows自动登录]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1YeuAPJIROcr2Ul5UptOFsibvthTWMrwaCdnyarkGptibWia7wRGPvUQQwEiaV2QMSlptoibabUxE27mXfF9lmGUHMibib0EdUiaTEfWM/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近发现某Desk远程桌面产品有一个很不错的功能，在软件上保存好目标计算机的密码之后，下次远程可以实现自动激活锁屏界面-自动输入密码-实现自动化登录，用起来很是舒畅，于是学习了一下相关的资料，实现了关</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625687&amp;idx=1&amp;sn=1126185a3930d6e584da1f2a3aaf827b&amp;chksm=b089dd2ea75581b5baf2056e128260c0245bd0edfdebc39908e369405b1579d1eb5a8a2a9949&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0gr5Gy0AEXgffYI9KIDQuibonTv2WQTI0k18FB07rIoHLTOia3ZBUwKR1mkn9GIbM8g3Y9ia7UXfUeRU6R38LyaiaaxOjdx8IQuE4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作为CTF初学者，在学习的过程中你是否遇到过以下问题：下定决心想要学习CTF，不知道如何入门从哪开始；知识点太过零散，没有一个明确的学习路径感到非常困惑；学完理论知识后，却找不到一个适合的实操环境来巩</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=2&amp;sn=aee56d52df26b0c7fc341316479967be&amp;chksm=b0ee1f27c1960a161b98045528587f4a557b59689501d38c1ba82b6f0b9df6d1cfad65b1d6bb&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sat, 05 Dec 2026 18:10:36 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Android逆向实战：客户端逻辑分析与签名校验研究]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1iaEe5cbCIlMIAwbMWE3W3b4gDf6PB5yn5liaicWkY0Eia4LJxbeJFCUntX8g0J4BgeticuAvYcZ72PrPwR0h9XMYZsHysltD55GKg/640?wxtype=jpeg&amp;wxfrom=0"/><p>直接应用商场下载，MT看了下没加固：打开提示要更新，而且没有关闭键，是强制更新，这不得看看啥逻辑。绕过强制更新因为弹窗在app启动就检测了，通过了才加载主页，那基本上就是启动开始阶段就去调用了，现在看</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=1&amp;sn=db5de60f760c985820decfb770065b46&amp;chksm=b0cc76a6f9831510d0c5c1922124c8cf6ba7bf01e0478ee1f84c1296650dacf4450b9cf8effe&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[“产、学、研、用”四方共话抗量子密码迁移提速]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2zlBIYhfmUxy9wgh8FtRtYHpbWiaonbevZFVP6sLKLhDCPWW0OHSM9XEFAJjuSbqPiaJlpiacy9RNcFQNWSc2IGNWtJ4TxIgSjk8/640?wxtype=jpeg&amp;wxfrom=0"/><p>在量子计算对传统密码体系构成长期挑战的背景下，抗量子密码迁移正从学术讨论进入机构行动阶段。12月4日，由格尔软件股份有限公司组织的“量子威胁与AI加速：双重变量下的密码安全”研讨会，邀请华东师范大学密</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625166&amp;idx=2&amp;sn=cc56d35087b5025168177c08f534fb76&amp;chksm=b02aefb1336fd2f298bffbe947564d23823bbe14d54b41756942709da50454b2441926fc0465&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[这 10 个新出炉的 GitHub 开源项目，一个比一个有意思。。。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2Tykb827gthvRMweLQNa9mExrHYFGIrVbWHHs7GicgiaKBvUqKw9SLYmpsuxZhfexCWYObBgwSmtWv5w7wzsxmEmKibptlh8OuMQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>014 个 Skydive 的开源平替前两天我写 Skydive 的时候，就说过这么一句话。看到这个东西，想都不用想，24 小时之内，GitHub 上肯定有人搞个开源版出来。结果今天看了一下 GitH</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539306&amp;idx=1&amp;sn=31c77718645b1fe50b0cd7ccdb4834d0&amp;chksm=f885c7fd1a03d703683899c0abd2c2ca20b838bd131e8d087629d1e0e818838babb44468311e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sat, 26 Dec 2026 12:52:26 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[好家伙，GPT-6.3 Astra 写代码生成视频持续火爆，原理是啥？]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU2XJ7AVh6QvhktHksjI8PWeJVCGmictjaqyNDbUoCx01xa2AlCeicyHqKPDHz0MOHgV7ZxQb1RGazicgE4pMswLGfGz9U9b8MWv3s/640?wxtype=jpeg&amp;wxfrom=0"/><p>前两天，我刷到了一个短片，大家先看一下。这个视频的作者说，他是用 GPT-6.3 Astra 写 C++ 代码做出来的。以前说起 AI 生成图片、生成视频，大家接触得比较多的，可能是基于 Diffus</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539305&amp;idx=1&amp;sn=f11d887be0ac8e7560aea8e83d96f7f4&amp;chksm=f8895268acb11163a3fddaf078f2646d97cec9e4a6d43ecd52b217c0ef51ddd450ebfcd5cf66&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU34f4F3pGcw9CarIYlPdCYYEugmdjXWOtJpExo0AjFbLaOkVdQRDZlmbfCyapIHFwWicqxzeHFyqXh7suDVIHznEKkQv0jZBQTw/640?wxtype=jpeg&amp;wxfrom=0"/><p>逛 GitHub 的时候，看到了一个叫 PilotDeck 的开源项目，Harness 领域的开源小钢炮。它是由清华大学 THUNLP、面壁智能、OpenBMB 和 AI9Stars 联合开发的开源</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537716&amp;idx=1&amp;sn=b88d7aec28cf8cc8bbb217813d392f91&amp;chksm=f852dba1c46d4ad5600d09850e3153ae2469c5f4a14da8a1abe6def07ffa3782c0ecc640b18f&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Thu, 15 Oct 2026 14:02:01 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[分享一个还挺好玩的 GitHub 开源世界模型，能实时生成可交互世界。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2PKShcXvibk5wHiaFH6X1DAtdATy2B7sLKNDoNj1iboR0m6BHUBNrppt86cEho7BxnPkGd2c8DibMOuEy2ndYnMrQgNjibNMEdSnAM/640?wxtype=jpeg&amp;wxfrom=0"/><p>给 AI 一张图片，你就能用上下左右键在图片的画面里走动，转头看看周围，声音也会随着视角变化。Noiz AI 的 HelixWorld，正在尝试生成这样的交互式世界，目前已经开源了。先看这几段演示，建</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537714&amp;idx=1&amp;sn=fbda944a2de14753068dba37265e6897&amp;chksm=f82b4fd68fe5a1c619b31007cab22a2b9fa89c8bd124dc3b6b0b13f2e2532f673bbae690364c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 14 Oct 2026 14:45:20 +0800</pubDate>
     </item>
   </channel>
 </rss>
