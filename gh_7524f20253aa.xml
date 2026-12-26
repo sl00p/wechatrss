@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[两个Linux内核旧漏洞被串联，无需认证即可远程获取root权限]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3NDnrF8Qf34iaVib3oy7ePpnK1HHsCYuEqMFxmktibcMwxBzhlwAHqICA3P58POzibz6ib5ONO52cZX46rHGFQw6g4IgmDFFEpARJA/640?wxtype=jpeg&amp;wxfrom=0"/><p>Part01无需登录即可远程提权这次测试验证了什么？安全研究员Hyunwoo Kim在测试中串联了两个Linux内核旧漏洞，无需登录就远程取得了root权限。测试机只需运行普通TCP监听服务，无需依赖</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651354112&amp;idx=1&amp;sn=b8d83f2cd1573b55e9e9cb304c0d67e4&amp;chksm=bc89d88290091b7ed649e7344078fc4a7e299d087ada4ef42b94fa8a586f7df7071c159274f9&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 27 Dec 2026 19:22:50 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[意大利支付集团Nexi遭黑客入侵，约4.2万笔交易受影响，部分银行卡CVV被盗]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX3ZGoeGXXeS6gWF0eeGMntY7JxSVicHs2qJfAiaR1scuzHE0RLoiaNrIJXvPFMnIsibUK25Sl1q2nNja9Z5l70bOcqGsJibqSH3UAfY/640?wxtype=jpeg&amp;wxfrom=0"/><p>意大利支付集团Nexi证实，黑客入侵了该公司的一套系统，窃取了与约4.2万笔交易相关的银行卡数据。部分被盗记录中含有银行卡安全码（CVV），另有少量用户的联系方式被盗。Nexi于2026年12月10日</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651354112&amp;idx=2&amp;sn=b3400a7a3c321cc8ef04daeff9d639bc&amp;chksm=bc905913739f7e05786399bf94d103c2bef66a2c5f6ee99a7b95f7867817ef7448c761b78745&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 27 Dec 2026 19:22:50 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[FreeBuf知识大陆｜AI智能体内部监测、OpenHack深度拆解、BBOT实战测试等10份热门优质PDF资源精选]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0QicsxAhH1gcShrGicIfrKttvEDyDlBicv3riaF3gyNHqI4FxGQfwLo574pnMtfYJKJmpg6DBNvaEkjloaRQVqTNc5OJI4LM2p5v0/640?wxtype=jpeg&amp;wxfrom=0"/><p>推荐阅读电报讨论</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651354112&amp;idx=3&amp;sn=85a6c776c5da456c98b2727f7f2b977d&amp;chksm=bca62510b81e55a6907c17bcf73335ce1dbe0feb6f111b9882d6c726636bfeb925c3958e9956&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Sun, 27 Dec 2026 19:22:50 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[金融行业密集预警，银企直联正被集中攻击]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX3A1jU8SiaHqicEPmMHTDrrec7Blw7pyadWia2JjyBUuNcedD7hAwZC6bOYYneuS7IEwgXAqGGBNmibn4HCILibW26Hn7TdaJZUZFxY/640?wxtype=jpeg&amp;wxfrom=0"/><p>据人民银行及多家银行总行下发的风险提示，近期出现多起不法分子入侵企业OA、ERP、司库系统，伪造转账订单，经银企直联、司库通道非法划转资金的案件，已有企业出现千万级损失。用友于12月24日、金蝶于12</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651354028&amp;idx=1&amp;sn=68949441ac23cb6fa36c237819f237b0&amp;chksm=bc562734d67f99289efecbe7b6700decb35638be38abf6e430ea3c44f508b62d44ffdf06577e&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX0kLexGMTw6uMz4ppG83L9KGksogRtfXACzIMLqu6mjcqxngcmRcJibKFiaic5AU30trhSJHjVXZFtY3VAalBxEibqRL6ich6kbHG0Y/640?wxtype=jpeg&amp;wxfrom=0"/><p>六个国家的护照、签证及移民系统存在严重安全漏洞，导致数百万份申请记录暴露。一名安全研究员还获得了原本仅供边境官员使用的工具的访问权限。在埃塞俄比亚和加纳，未授权用户能够直接修改签证审批结果。在尼日利亚</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352949&amp;idx=1&amp;sn=59eb185e50704836c452c321fc4a2c75&amp;chksm=bcc3127b34a69515e30f3546cb0382547c14a62053c68b451116c1dbcff1e2125c3b3b1df21a&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Sun, 13 Dec 2026 18:09:26 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Citrix披露NetScaler Console严重漏洞，可远程执行代码获取root权限]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX3VdAzUfFtm5j8sVzVw58gkz1oW1pqwqBGCljncUrn5WuiaImC46vb1Rj5xKBfQiakWlUA32mz4Qm15xHhNcqm9NjiaPZAFoUd7GU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Citrix披露NetScaler Console与NetScaler Console Agent存在两个严重漏洞。攻击者可利用这些漏洞远程执行代码、中断服务，甚至获取root权限。两个漏洞编号分别为</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352949&amp;idx=2&amp;sn=102fb410cbc09eb0a272a330268ce833&amp;chksm=bc797a53f989f22e9358de969ab3a536940b614a4c5b95bbd21e896a5be29837a727afd1ad4c&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 13 Dec 2026 18:09:26 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[每周PDF资源：WAF分块传输绕过；750欧元SRC赏金报告；闲置GPU挖矿分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/icBE3OpK1IX22oW393HFEufPmkaUYmmLeYicNhwCHWonRR0cA02DMMHBiaHtB6E61XccCvrNlFpIW9zh2GtjU4jxOaD9AGQ0FeukYHhUcS4MOI/640?wxtype=jpeg&amp;wxfrom=0"/><p>推荐阅读电报讨论</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352949&amp;idx=3&amp;sn=528c1c2ac0555ae455d09163819069c2&amp;chksm=bc9f468dd1cd05fdc56dbfb7e00d1eeab9e77bd0108bdd7675fec1221962380b52e160d3b6a7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 13 Dec 2026 18:09:26 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[“扫地僧”现世，国产大模型实现漏洞从“发现”到“利用”的关键跃升]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/icBE3OpK1IX1jzGgU1znSnTFXer4jDz5JsJqyEUiaTOLzicOOMQ3PicVQqLxkbhm9BVUzHnsK1O9JYS2DESaaExyZ2Ej10tAibzjdg013icE6DcKQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>“扫地僧”——在武侠影视剧中常以绝世高手的形象出现，并且行踪隐秘，行事低调。近日，一个来自中国代号为“扫地僧”（MopMonk AI）的安全团队，正式打破了美系大模型在安全能力方面的垄断。今年以来，C</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&amp;mid=2651352902&amp;idx=1&amp;sn=b07052accc48a8e8411eb4b56166c7bd&amp;chksm=bc7f7e8d4bdd1e930f41b63b532b77e74d773a2738420d909ef8b38e2d9c9708841aa7036ad7&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
