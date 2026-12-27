@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[腾讯云推出「AI免费安全体检」计划：先攻击者一步，给系统做一次全面体检]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/iczOE5KEJun5zsswtJCSUw0ziakC2R35cZ2SaCr5Od0vibtU8HJ2fThSrI6oS7Yl1kQY9JCD3n7EibwJibpQEOgedy4UEN2REia5JKGxHlicDeiaHlw/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月28日，腾讯云宣布推出「AI免费安全体检」计划，限时向中国内地企业开放AI自主渗透测试产品「无境」的免费体检额度，帮助企业对外部资产开展全方位主动体检，让暴露面在攻击来临前提前发现并修补。针对境</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531576&amp;idx=1&amp;sn=f9b91e3ad4eb376f0122b86a9f974cd7&amp;chksm=c1b981c2b416d405dafc1b25b8b87f0ffd3711643f0f2f295bb71ed65f6d8146e989d2d98b8e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 18:25:23 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[狩猎ARTEX：腾讯云安全中心Agentic SOC 的AI攻击防御实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/iczOE5KEJun7kgjk8KxAMwS66sDuzng0uxqMciaa361dHH80FLGYJlL3LQujfpydjgEBm1IztCWFutjNWdm0LvzAMvck56z7PS0kk927CmjgY/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、AI攻击框架正在改变传统攻击模式今年 10 月，韩国首尔警察厅通报了一起大规模网络入侵案。据警方估算，涉案人员借助生成式 AI 和自动化渗透测试框架 ，在 44 天内攻破了约 60 家机构。韩国案</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247531567&amp;idx=1&amp;sn=554bc9fc3f9ebe3064b9a8aa36142c30&amp;chksm=c180df27e6b69519b9c78b3df99d29977cb5e4bd36ff18f34cbc4eb15cc46d91f1a00fe9acd3&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun7P3xQxR68DzXpS0E8WLERArUuF10jCeI7syrTFe4zGPB4X8O4Z414PjKbEUYYiccPazepLEtFbML6vIzFKrlTwwQ47Zc175sibM/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI Agent时代三大安全盲区AI Agent正在接管越来越多的工作：帮你写代码、调API、访问大模型、读云上的数据库……它替人干活，效率翻倍，但问题也跟着来了——当AI Agent代替你打工，谁来</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529542&amp;idx=1&amp;sn=426eb271cbad221009e14f70a9611f36&amp;chksm=c1abd7fdc5829b0d86a5eed0e8e10a8fb1d17cca8432da8a650b48d229429b8333e0a7fd533c&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 28 Apr 2026 17:32:30 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[腾讯云安全升级「流量沙箱」，让AI Agent安全运行在透明玻璃房]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/iczOE5KEJun7P3xQxR68DzXpS0E8WLERArUuF10jCeI7syrTFe4zGPB4X8O4Z414PjKbEUYYiccPazepLEtFbML6vIzFKrlTwwQ47Zc175sibM/640?wxtype=jpeg&amp;wxfrom=0"/><p>AI Agent时代三大安全盲区AI Agent正在接管越来越多的工作：帮你写代码、调API、访问大模型、读云上的数据库……它替人干活，效率翻倍，但问题也跟着来了——当Agent代替你打工，谁来替你盯</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg5OTE4NTczMQ==&amp;mid=2247529522&amp;idx=1&amp;sn=3233101c5682aa56f529c34f9a102286&amp;chksm=c13b22b7652bfdb58d25f6b68012f7e52001ccc965d65ebdd62bcb1e955f8abb9d9ab2af297a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 27 Apr 2026 18:01:06 +0800</pubDate>
     </item>
   </channel>
 </rss>

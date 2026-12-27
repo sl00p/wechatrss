@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[AI 编程时代的降熵方法与工程实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907MyNHw8znfHWJhPtMA70FTV2AEcMlEQrXx89IBdhDjmvE7LDFQIc8R59zsDxBxhvicicjMfW6a6WPVkSjlRIarbl9wHrt4Ua1P0/640?wxtype=jpeg&amp;wxfrom=0"/><p>丨 导语 人类既审不动 AI 写的海量代码，也管不住 AI 维护的庞大文档。作者：刘振华随着 AI 编码工具进入日常研发，软件工程的瓶颈正在发生转移。代码生成速度大幅提升之后，团队普遍面临一个新的结构</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812419&amp;idx=1&amp;sn=98c5e4ca3748fac76b2bad74f06afc11&amp;chksm=bf62ece7f5bf39ecc6f9edb2c0f6cf6cd6a6beac908ea83cff02695cf6c5a0d4efa2ca4de95b&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 17:43:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz906Ef6jaCd20syicVWLC0yiczicAyy2HznzdcVS8bQjh29QIbK8FO0UmfdDQmF9qicLBgjSUbAsYI8N0neQiaaUt2E1KeIWPJRuWsLa8/640?wxtype=jpeg&amp;wxfrom=0"/><p>元宝搜索 Skill 已经上架 GitHub，复制一句提示词发给你的 AI 就能装好：https://github.com/Tencent/TencentYuanbaoSearch🆓 免费领取每月 2</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812419&amp;idx=2&amp;sn=2c9a1781fb12b067dc0e7c88f7182c5b&amp;chksm=bf86a47eb8a68fb9322881704934bf4e339b0b4842a04905d3e46b684407f9508b2bcc1fc167&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 17:43:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[边界比能力更早决定 Agent 的成败]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz904nawFMCBUFJE3lNpGZ9lpMPCBtMHkCZFXqAOj2rLib4lD5S0ic3JWZrEBNJibYcTB1iaFlRiaibS9wdwDSTKABEN0D45SSDcv0Osia94/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：yannisyang、ethanytzhou搭一个能跑的 Agent，今天两个小时就够了。难的是搭完之后，说不清当初为什么这样设计。想过但没留下来，于是后面每一次调整都退化成"再加个补丁试试"。</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688&amp;chksm=bfa4800056757b7acafe84c8a3db7756cff7f160fa539a44cb05d16827f8cdedfeb676d68276&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz906uHaxER7m5qibgr9fVEgqmHnwuSQLknXW3Z5lazl2qAg3yyQuIGCPicRaQt4Yfib5zs7oMGgqibgicRrNrREwicFm4lyJSRZ9kRQsn8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：mason，Principal Research Leader丨 导语 最近看到了一个挺有意思的东西，就是TypeSafe AI 做的 Jev。Reddit 上很多人用它玩 DOOM，也有人拿它</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804208&amp;idx=1&amp;sn=42392abb524c9a6d137042a4adbc903b&amp;chksm=bf5f63aaea3628e86ffaed8191658c0968ae0608cb9d87f65653f631e6950c6f3306c33aefa9&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 21 Sep 2026 10:22:35 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[iPhone Duo来了，腾讯 Kuikly 助 App 从容适配]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907F5nBxDiaKDDKjpQRYYqOyicu2GaXao7Csa3eJfZuUqEf57huiaaic04CmnnkkLSN9I1K5yVlCQWuRKyX3RMiaZTj8va9HeD0O28oU/640?wxtype=jpeg&amp;wxfrom=0"/><p>Kuikly 是腾讯开源的高性能跨端框架，基于 Kotlin Multiplatform 技术，覆盖 Android、iOS、HarmonyOS、H5、微信小程序、Mac 六大平台，支撑业务日活用户超</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804073&amp;idx=1&amp;sn=cb50dfd70925eaa04a791e9a1b03b382&amp;chksm=bfeac34cdaa3085a37bc29244bd5e720a6e903b1d9d84619eae12135ee8dda7ca43e0bc969e1&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Sep 2026 12:02:04 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[10个技巧，让你的Workbuddy比别人好用！]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz9054USI7sg9tfRfzcCU3lN7AJiaBGe3PPUicqvT3ibeibESvuteo9brqlPzd9zgh8w8ayqbbJrBheOoc1ce7bGzXvGKT0Sj08XWWtvI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：腾讯WorkBuddy团队很多人在使用 WorkBuddy 时，都可能遇到过：对话一长就开始出错；只想聊思路，但直接生成了文件；技能装了不少，真正要用时反而不知道怎么选……此前，我们已经整理过一</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804002&amp;idx=1&amp;sn=87e1bb073eab81af45c12f054b430b17&amp;chksm=bf6194a1a987508e8f878bcbca3489d68392106ed897d1b948c492aba15e7b7b97f67cf978af&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 09 Sep 2026 18:20:54 +0800</pubDate>
     </item>
   </channel>
 </rss>

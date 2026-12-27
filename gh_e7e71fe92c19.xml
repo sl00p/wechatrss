@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[第一次真实病毒分析实践：某 Gh0st RAT 样本三层加载链静动态分析记录]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ZYGLny8xPvlibMibyICRqLDOwWz0wKrqE8es8j0XHunWm4UTibwMCZP1j5wQwBp1OeQhJk89doBJOWYTyic2kywOj5EG0rxv2poA/640?wxtype=jpeg&amp;wxfrom=0"/><p>写在前面：我是刚入门病毒分析的同学，这是我第一次上手分析真实在野的 Gh0st RAT 样本。之前直接发了一版偏“工作总结”的概览，缺少步骤。重新编辑，将我在虚拟机里的步骤全部写出。受限于内层 VMP</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625748&amp;idx=1&amp;sn=33e9d02ad0cfca5c67be0b3ea66c7177&amp;chksm=b05a667dd1b045d15269436f601ab49008210486aa9290c3894b830b75fe182074116ddc04dc&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[HaloPSA 无登录利用链公开，厂商紧急下线全部托管平台]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K2ib9U2hibKlAEwyraeVudAJZuCpv46Ymkl6rXCqVUopnf4CFNDG9o3ia0iaQOR64Mt7YeMsYvREIB6wv9Pc43tNEMaT4Xrm26oMxQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>安全研究人员公开了一条针对 HaloPSA 的无认证利用链，命名为 Halo2Shell，配套可验证 PoC 同步发布。攻击者可在不登录的情况下在目标服务器执行代码。HaloPSA 面向托管服务提供商</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625748&amp;idx=2&amp;sn=7c4239440db8fc9d045b5dfdfe341c87&amp;chksm=b0e9e3aa97e9e84e8358fd9c5b87cd6449f87ec3796c28de3417f01a525eb72997693a6592b6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[第六章更新～利用AI人工智能辅助逆向分析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0dGo5xSFy2fj4vQpV51hfyibozIhn4NnFC43kHiaPmShDDWcZrvniaBYA4GcVWgoic5MW9Eq6kHJyGsCR0icHjxljfnPYbDvqe7XUA/640?wxtype=jpeg&amp;wxfrom=0"/><p>本周更新手动分析、逐行调试、重复排查……在攻防对抗中，效率就是生命线，可当恶意样本指数级增长，人力终究有极限。这时候，如果AI能成为你的“外脑”，把低效劳动交给机器，而你专注攻克核心难题，那效率是否直</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625748&amp;idx=3&amp;sn=933ab8b2b06dbb42c5c0a8635d2da076&amp;chksm=b03df81423fbfa995c1a7af7f272519e2526a2d6040185521bd0b0e57c3ccb683cec64b9bfb4&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Mon, 28 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[CVE-2025-54068 实战：打穿 Livewire 站点并落地 WebShell]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K3LCiafC7Q75NgZib5gkXnQjujQXxYvh1aDFcFsAiacWz5txsRicyicuxBB0TXMG0T99fy6GQ9D0VDODBB7mfLe42cLA16A8JmTDWAU/640?wxtype=jpeg&amp;wxfrom=0"/><p>目标：https://target.example.com（共享主机，PHP 8.3.36）漏洞：livewire/livewire v3.4.11 — CVE-2025-54068，属性注入导致任意</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625690&amp;idx=1&amp;sn=66f0dbe324c116465e0c559c8e43b750&amp;chksm=b0d23f3dcd049b4f56fd3428c6c71e4dd3b0499aa6ee4270c8a1fe44d452dbc2480c5af3fe48&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0ElFWRPTUVCljFvJWWibVO4rDwbDFKLOyVAM5CQdWhJicgTSNgg4yzdia6cwmAEdAxseQvkWZ4YysO9AaETqiaPv4tc0QsbQ3wSeY/640?wxtype=jpeg&amp;wxfrom=0"/><p>分析这个漏洞的过程中发现，网上大部分相关文章对其栈结构的理解都有偏差——把 strcat 的写入起点当成了上一帧的 saved ebp。实际上漏洞函数是 FPO 变体帧：写入起点是本帧局部变量区，往上</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625172&amp;idx=1&amp;sn=de3a2b55be131e711ec1c93d34560b1b&amp;chksm=b009aad9cea9e92f6a8d84c3a653f8370f5a03eddd784f948da50aa90b44cbb447c88b54255f&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 07 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[利用AI人工智能辅助逆向分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0dGo5xSFy2fj4vQpV51hfyibozIhn4NnFC43kHiaPmShDDWcZrvniaBYA4GcVWgoic5MW9Eq6kHJyGsCR0icHjxljfnPYbDvqe7XUA/640?wxtype=jpeg&amp;wxfrom=0"/><p>手动分析、逐行调试、重复排查……在攻防对抗中，效率就是生命线，可当恶意样本指数级增长，人力终究有极限。这时候，如果AI能成为你的“外脑”，把低效劳动交给机器，而你专注攻克核心难题，那效率是否直接翻倍？</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625172&amp;idx=2&amp;sn=7dc471d313a719ac91ed09a25241f25d&amp;chksm=b04ad8ab39edf87b80826ee05b89e24495ac0564d8731f027089c6cec9bd4a58de617a81df85&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[七神分析之还原篇]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0LM27KpWProWyvgxibq310YDvL8dTXaTvuRMGsdBQDqsqyiaqLGCE61WRf9fmyDcmlyfw1pBujytianiaTHRwaqaGFReoibEl7I4rE/640?wxtype=jpeg&amp;wxfrom=0"/><p>上文：七神VMP真正的分析与还原https://bbs.kanxue.com/thread-292925.htm从上篇来看，结构可以看出来了，但是还是没还原到程序，得到的是去虚拟化的 trace 日志</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=1&amp;sn=ed82d01c5e3d7d745cd8223f37aa7edb&amp;chksm=b0796808b0de09471aa489764f3aa084ac6afe2fabb8f6951baa298ef425beb192e6d31deb49&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 18:10:36 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[30小时玩转 CTF！名校冠军讲师带队，多校多企业采购]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0gr5Gy0AEXgffYI9KIDQuibonTv2WQTI0k18FB07rIoHLTOia3ZBUwKR1mkn9GIbM8g3Y9ia7UXfUeRU6R38LyaiaaxOjdx8IQuE4/640?wxtype=jpeg&amp;wxfrom=0"/><p>作为CTF初学者，在学习的过程中你是否遇到过以下问题：下定决心想要学习CTF，不知道如何入门从哪开始；知识点太过零散，没有一个明确的学习路径感到非常困惑；学完理论知识后，却找不到一个适合的实操环境来巩</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=2&amp;sn=aee56d52df26b0c7fc341316479967be&amp;chksm=b0ee1f27c1960a161b98045528587f4a557b59689501d38c1ba82b6f0b9df6d1cfad65b1d6bb&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sat, 05 Dec 2026 18:10:36 +0800</pubDate>
     </item>
   </channel>
 </rss>
