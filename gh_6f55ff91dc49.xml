@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[发现一个收录了 1400 多个音频模型的网站。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU1SzakOYibpGviapklAIO5ryIAnVTbxZILxhz8ic6VUrvNlUBesD5dGCsEYt8nNyTb0EarUfoMUgDtv3Lf4IV1tqk04YVIQH6JHwo/640?wxtype=jpeg&amp;wxfrom=0"/><p>先给大家听一首歌。白居易作词，AI 作曲。唱到「忽闻水上琵琶声，主人忘归客不发」这儿，直接来了一段电吉他，还挺带感的。上面这首歌，就是用 GitHub 上一个叫 ACE-Step 1.5 的开源项目生</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539343&amp;idx=1&amp;sn=311c64c70eb5327759d4359afc225d74&amp;chksm=f88b5438658983dd06cd43c2b10bde02c1b9d4d33c8e35ea6b870dcd70068adbe223c0494aa3&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 11:51:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[GPT-6.3 Astra 是不是变傻了？我发现了一个有意思的开源项目。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU2HTKq6cu9glWz2QVPsKCicmQJ3hkf2GibIyCdYnW7zuEkwXw3iaU4FvsuEjvAicnAStHNjoVRQ36XbPjxAKJSlUQATksUSYrEF4VQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>最近用 GPT-6.3 Astra，我怎么感觉它变傻了。。。之前我在公众号分享过几个用 Astra 做的 Case。评论区也有老弟说，自己照着做，复现不出来。我去网上搜了下，在 Codex 的 Git</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539336&amp;idx=1&amp;sn=0218a3506acfeef988e37c4f54f76ed6&amp;chksm=f8782660cdb9d40651130c5ac3f340ed5b15e71dbc1c28cca1b50aae3c443fedbd8523afc7f9&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU3SwHmEg1JXffGtfTajtD2MzZThZZsyjPSIRsCc1s4tiaGibXaaoFADTmT4c5xUDYE3roMR9ACrnic4O5scTA2PXYS3iaUicEIkvpc8/640?wxtype=jpeg&amp;wxfrom=0"/><p>这两天，我在电脑上部署了一个音乐生成项目，叫 YuE2。惊艳到我了。。。这是香港科技大学联合 M-A-P、Noiz AI、斯坦福大学等机构，搞出的开源音乐生成模型。给它一段歌词，再说说想要什么风格，它</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537876&amp;idx=1&amp;sn=8ba02c7b1a619f84c1bb1f5ea34c1856&amp;chksm=f8407a7cc6856fe156d30571dc6105f0ded147e100fa389a3afd45803bfe2e5bb06e1dd21f32&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 19 Oct 2026 14:07:29 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[火了两周的 30 万 Star 逆向 GitHub 开源神器，网友都用它来干啥？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/M2ibDBMdECU1kE7Y44QvXickeicVAxGE2uAvWNePnvM9FPDvekBRmnMVdUpyJfictN7azA12MEpUsichJyAOJIZKkRDgCRkibh1U7phckicn8W7GYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>这几天关注 AI 的朋友，应该都刷到过 REA。这个开源项目在 GitHub 上已经有 30 万多左右的 Star，真猛啊。能让 Claude Code、Codex 这些 Agent 工具去研究没有源</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537852&amp;idx=1&amp;sn=641d50231c757ac9c628f8657e3024c5&amp;chksm=f88a1f7fe1e839e8c874590a88a4f69c1839c9f3e95ff95ccf164d125e3d65b1a37dbf3e397b&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 18 Oct 2026 11:08:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

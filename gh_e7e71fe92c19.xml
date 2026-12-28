@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[V8架构-TurboFan]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0YNhibIsC6mhqaAicaoPgOP8G58AP5J8tbCntv6cE0ONA8F6Xd7N8jvDqZL7qknsibqs4zGUj0E8iatnadpbGM94sZ4iaiawMQHNZcM/640?wxtype=jpeg&amp;wxfrom=0"/><p>01V8编译层级nodebook上有篇文章不错v8-engine-introhttps://www.thenodebook.com/node-arch/v8-engine-introhow v8 ru</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625769&amp;idx=1&amp;sn=0f6a2e6b2e3279b0bee6c09c1e8123fe&amp;chksm=b0426ad4de17b99ba41aa4c51e21195769e5d7b9fd943b8c335fb2fa8eb0b8527cc240b150ee&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[安装量超1.01亿次的PHP库曝高危漏洞，空密钥校验缺陷允许伪造签名 XML]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1WR62xR7aVxYuJTDByUP6ibUpNd2y35BX8nWL6TZ04FsObTJ5tTkaWgfzjL8dSg8y5h23huPGvJLU1Lok1GZa082POqAibKfOVQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Packagist 上安装量超过 1.01 亿次的 PHP 库 xmlseclibs 被披露存在安全缺陷，受影响应用程序可能将攻击者提供的伪造 XML 内容判定为合法签名文档。漏洞基本信息该漏洞由项目</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625769&amp;idx=2&amp;sn=bc4f87c38d24007a1b45651a0a90594b&amp;chksm=b00c4b6b22528be1342b5f6058592901a2d8bf5b93cbaf517f5aba46c3f6c89b1839a32dc04e&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[检测大全：Android 检测对抗源码级实战（配套3大自研工具）]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ItbR3fcsibiaONcwgiaYvCOgtJXLR05MtfJwgmQYvUbamHPklcry0An8DP5yqxCbPZZabFnkfMFgrX5TMGwYsYib4CY2kRVjkacQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>-写得一手 Frida 脚本，却屡屡被加固检测拦截？-网上找来的绕过方案，没过多久直接失效；-遇到 DexProtect、Promon 这类企业级壳就束手无策；-只会打地鼠式修补，不知道检测究竟从何而</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625769&amp;idx=3&amp;sn=898141858d285008b0e48be7e57f57b3&amp;chksm=b00d1d12afff9c406de31f574168bb95f719e4cf3d79d303b996eaea028e548bfb4334bb6743&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[第一次真实病毒分析实践：某 Gh0st RAT 样本三层加载链静动态分析记录]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0ZYGLny8xPvlibMibyICRqLDOwWz0wKrqE8es8j0XHunWm4UTibwMCZP1j5wQwBp1OeQhJk89doBJOWYTyic2kywOj5EG0rxv2poA/640?wxtype=jpeg&amp;wxfrom=0"/><p>写在前面：我是刚入门病毒分析的同学，这是我第一次上手分析真实在野的 Gh0st RAT 样本。之前直接发了一版偏“工作总结”的概览，缺少步骤。重新编辑，将我在虚拟机里的步骤全部写出。受限于内层 VMP</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625748&amp;idx=1&amp;sn=33e9d02ad0cfca5c67be0b3ea66c7177&amp;chksm=b05a667dd1b045d15269436f601ab49008210486aa9290c3894b830b75fe182074116ddc04dc&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1PlIXUaXYT22Dj4WxRy7lFvHtwjcDYiaxAq1ibnUowJrTflxd7G921vU8afsgARXJlFfaoXo0g6rqoHz77Ng9oDwQAaV4BKW2H8/640?wxtype=jpeg&amp;wxfrom=0"/><p>近日，Linux 内核披露了一项存在近9年的安全漏洞。该漏洞允许本地低权限用户劫持其他用户正在监听的 TCP 端口，使原本发送给合法服务的新连接被攻击者接管。该漏洞编号为 CVE-2026-14353</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625193&amp;idx=3&amp;sn=b83b24518bbcba8c34a92601e3b41101&amp;chksm=b00c10c45b16ceea207e2ee0571ea7b9ad948d2af335e915694e0db702b46afadca03a44311e&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 09 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[WinAFL 实战：从 0 到 crash]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0SKaQibVSypbLhVTZkZDQl7OiagW7ibd091gRcQEoWsUsMVcmGjLlBy79y4VQadNR3Jn7sXKhq2vMUFfiaf8M1bdprdm1pthl0SCQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>本文记录一次完整的 WinAFL 模糊测试流程：从源码编译 WinAFL，到用 IDA 选取目标函数、计算偏移，再到正式 fuzz，最后用 WinDbg 分析两个不同类型的 crash。整个过程在 W</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625175&amp;idx=1&amp;sn=e554880c1e748513f827a79ba399c425&amp;chksm=b0dcf9c05b0c259b6808d20212c42070a6eb668df523f378d7be1e638a9a8997a3ee172429ce&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Dec 2026 17:59:40 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[四大阶段体系教学！安卓软件开发与逆向分析]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K1wFGPibkwHkXaShKd3lGiaeSibicGbZxdBKP6BSYaHoTMyR8lBJeoVAkQGBq2PLwdmbts6FoxodFQSwdScLdiakambZCFwrFq1O2Ok/640?wxtype=jpeg&amp;wxfrom=0"/><p>很多学安卓逆向的人，都会卡在同一个地方。Frida 会用了，抓包也会了，Xposed 也能写几个简单 Hook 了。可一旦遇上：抓到的请求包 body 是一串看不懂的密文，sign 字段死活拼不出来；</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625175&amp;idx=2&amp;sn=74dc7d2d5354b7a811bc4551d9ed8566&amp;chksm=b07270e88f4f535d3ba2bc28372217f381fbfc23c1d9cfe750119701e098f514a171c3b9c158&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 08 Dec 2026 17:59:40 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[CVE-2010-2883漏洞分析报告]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K0ElFWRPTUVCljFvJWWibVO4rDwbDFKLOyVAM5CQdWhJicgTSNgg4yzdia6cwmAEdAxseQvkWZ4YysO9AaETqiaPv4tc0QsbQ3wSeY/640?wxtype=jpeg&amp;wxfrom=0"/><p>分析这个漏洞的过程中发现，网上大部分相关文章对其栈结构的理解都有偏差——把 strcat 的写入起点当成了上一帧的 saved ebp。实际上漏洞函数是 FPO 变体帧：写入起点是本帧局部变量区，往上</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625172&amp;idx=1&amp;sn=de3a2b55be131e711ec1c93d34560b1b&amp;chksm=b009aad9cea9e92f6a8d84c3a653f8370f5a03eddd784f948da50aa90b44cbb447c88b54255f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 07 Dec 2026 17:59:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[UltraCache：高性能 KV Cache 架构实践]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz9069g5icyOE8Z8RVxWmDVZsGsYzvdeo6MbVTaX95e8zgyibFZBIgkksqBiaHsBmEEPbRiaIw0JkxjecrNqUTe6SxQkJ8ldhxXN4ARR8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：刘金明导语 UltraCache 是一套与推理服务伴生的高性能分布式 KV Cache。在 SGLang 或 vLLM 中一次配置，即可利用推理机富余的内存、SSD 和 RDMA 带宽，按网络域</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812481&amp;idx=1&amp;sn=35a790428648a30ce26a1753589f6406&amp;chksm=bf5ac36cd50659fd784d05c269873788a4a47bb47718eb834e69d1f9c4a0ba9aa5ef9f75a2ec&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 17:55:42 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[AI 编程时代的降熵方法与工程实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz907MyNHw8znfHWJhPtMA70FTV2AEcMlEQrXx89IBdhDjmvE7LDFQIc8R59zsDxBxhvicicjMfW6a6WPVkSjlRIarbl9wHrt4Ua1P0/640?wxtype=jpeg&amp;wxfrom=0"/><p>丨 导语 人类既审不动 AI 写的海量代码，也管不住 AI 维护的庞大文档。作者：刘振华随着 AI 编码工具进入日常研发，软件工程的瓶颈正在发生转移。代码生成速度大幅提升之后，团队普遍面临一个新的结构</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812419&amp;idx=1&amp;sn=98c5e4ca3748fac76b2bad74f06afc11&amp;chksm=bf62ece7f5bf39ecc6f9edb2c0f6cf6cd6a6beac908ea83cff02695cf6c5a0d4efa2ca4de95b&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz904gdjicVYAib0O4OeuH9XellwmBicxbI0q6SpEhu8WYjcgypU9xPM1MyDNrDfKMooMpgLkvamlTicZIbjrP45a73n5mw0QHJlrwlYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：吴银光导语：本文讲述腾讯15年资深后台工程师，在 AI 时代如何入门大模型推理工程。全文围绕三条主线展开：从资深后台工程师到推理工程新人的抉择、推理工程的入门路径与自检方法、AI Infra 与</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804238&amp;idx=1&amp;sn=5071d1c07d4c99fac83cbfe0a3860344&amp;chksm=bf29532b163a0c2089c3a77f537308c7aee07c7260aca89dcd9b22ed27efa969ff729778254e&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 22 Sep 2026 18:55:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[聊聊最近爆火的Jev 模型，到底是个啥？]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz906uHaxER7m5qibgr9fVEgqmHnwuSQLknXW3Z5lazl2qAg3yyQuIGCPicRaQt4Yfib5zs7oMGgqibgicRrNrREwicFm4lyJSRZ9kRQsn8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：mason，Principal Research Leader丨 导语 最近看到了一个挺有意思的东西，就是TypeSafe AI 做的 Jev。Reddit 上很多人用它玩 DOOM，也有人拿它</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804208&amp;idx=1&amp;sn=42392abb524c9a6d137042a4adbc903b&amp;chksm=bf5f63aaea3628e86ffaed8191658c0968ae0608cb9d87f65653f631e6950c6f3306c33aefa9&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 21 Sep 2026 10:22:35 +0800</pubDate>
     </item>
   </channel>
 </rss>

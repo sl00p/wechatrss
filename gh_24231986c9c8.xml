@@ -11,6 +11,18 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fef6yUQTP1eCup98lnQzeHplvxsCGdicRicVv11pibicibkaZAicRsRKZMSmnk0ta2m40Iyy7Neics2FvvjGwEZrCUjwN7E90o8L7VdUXQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Apache Kafka 凭借高吞吐、低延迟和良好的横向扩展能力，已成为消息和流数据领域的事实标准。随着业务全面上云，用户对 Kafka 的期待也在变化：数据要保留更久，集群要能随业务快速伸缩，历史数</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525950&amp;idx=1&amp;sn=05b1501fd568da0c7e8f0dfa20e8fd05&amp;chksm=e8270c08c5e0cf3a2d979451c2ceea35b1fc60a7cdda0e7c1bfcf133c6b540616847876ebaa8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[ArkCLI 一站式 GenMedia：“把梦开出去”]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FefnU54hOQO9dPKx5nWd9aFlM3cUM5ibOlfnPBYiaZYx3nCwnMAiaRXPg2AAVwTcwLXRBhHcJYkWJvrIRTGFuPs5rFBKcpX2YliauNg/640?wxtype=jpeg&amp;wxfrom=0"/><p>一只红色玩具车被推过客厅地板。镜头贴近前轮，轮子还在转，脚下的木地板已经换成柏油路；再拉远，开上高架的是一辆同款真车。滚轮的沙沙声，也在这一刻换成了引擎声。这支广告没有实地拍摄，没有专业的制作团队，甚</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525950&amp;idx=2&amp;sn=2925f40f267faa16e9946a206b96452e&amp;chksm=e884850ed0c57d2bf31a55142b765ff5d55a81548e669f78d12f4df30cba6cfbf70571cc555c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[模型之上：拆解视频 AI 落地的三重技术跃迁]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FeeMicAz8jic6rFJSTibMAO6f11Vbs6jR03MHIyPqFbvvWaXOvu6er81lj0MreUz0vKOAaZ8DEkqib4CCTDkjU92vvibYEhqphnVkqJs/640?wxtype=jpeg&amp;wxfrom=0"/><p>过去一段时间，基础模型的表现是衡量 AI 技术进展的重要标尺：参数规模、榜单排名、生成速度与单镜头逼真度，构成了竞争的主旋律。但随着多模态大模型逐步走向应用、Agent 开始在更多实际场景中承担复杂任</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525889&amp;idx=1&amp;sn=33156dae47e295accd73fff65476c705&amp;chksm=e8f226d330092b7d400dcff9f7e7f430c6d8c171a07afa88ed7036c3d5fa54f1aab86d34bc69&amp;scene=0&amp;xtrack=1#rd</link>
@@ -297,18 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/FGB4hYw9FeflpY9rVZpw1tWa2lLhMgIw93HxsbCrPMK8TVw0IiaVDS9xwPPm7uExWeCQqHwjL8QF2GblLGsicw4bXwJ0qjCyE4lhFO9e8Z3ow/640?wxtype=jpeg&amp;wxfrom=0"/><p>Context is all you need：Context 用对了，Agent 办公才高效面向 AI Agent 的上下文数据库。用一个文件系统组织知识、记忆和技能，做 Agent Native</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247523063&amp;idx=1&amp;sn=70910f0ca4b9f5fb519c7d4d94f481f6&amp;chksm=e896fd2af37d595180b84901a606c36b55306b594004e8d2854d45aab8ae4791b48199e354aa&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 09 Oct 2026 19:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Codex 额度用完之后，如何用 OpenViking 接着把活干完]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9Fed2MpKQ1fu2xibVjnXWuWtSYz8I55AicAJfonibiaZpeqD1AGA65T7ibb6z6xZc1b1DCVmiaiaw0CeLBUa8ae7uO3HAGHUOxFQPpDXsBU/640?wxtype=jpeg&amp;wxfrom=0"/><p>一、OpenViking 在 Agent 上下文中的价值当用户同时使用多个 Coding Agent 时，真正影响协作体验的，往往不是单个模型够不够强，而是上下文能不能跟着任务一起流动。现实里，用户在</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247523063&amp;idx=2&amp;sn=bb1142c4825757cfa1032af451b2b242&amp;chksm=e8937c3424c617a8317acb5e2057313bc16e1daeee4edb4258846c5a1a1226abe8ea448c1e05&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Fri, 09 Oct 2026 19:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[用Agent Plan解锁AI导演体验：通过CUA搭Blender白模指导武侠视频生成]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/FGB4hYw9FeeIcksPUJiau21v0LoEjtsxMcXlwZlq2Wc2ufjfo7ggwWm1T4AcbzboFrraqIVsDjB2gLSNZUUae4OyWZcd5dsz1dMvJSRQx0V8/640?wxtype=jpeg&amp;wxfrom=0"/><p>用 AI 直接生成一段带动作和运镜的视频，最容易卡住的地方是：动作和镜头对不上你想要的效果。提示词里写 "360 度环绕镜头"" 第 7 秒主角撩剑反击 "，模型往往给不出稳定结果 —— 动作节点偏</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247522909&amp;idx=1&amp;sn=82ca1c732c0de74e3530284c6c4df3f1&amp;chksm=e80d6929645a638026000b4bd9a2212534d914bed0217bf9dd8e06e039cb144dd44928d7738f&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 08 Oct 2026 19:00:22 +0800</pubDate>
     </item>
   </channel>
 </rss>
