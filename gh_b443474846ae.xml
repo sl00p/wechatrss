@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[走出 Agent 试点之后，企业 AI 正在换一种活法]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiaPBkiaZjmqKFAI1UichrsfLVlyjtfwicYjx4KZ855CxSIyg3VibgwQBxuTQyClNkX6wABBRCBAGbTXImVVyKu3xLFh5NMGNazTkkY/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 白默 过去两年，几乎每个人都在电脑上用过 AI：查资料、写邮件、改文档，自己私下用起来确实顺手，有时甚至会觉得惊艳。很多公司也是这么想的：立项、采购、找团队做试点、在内部大会上演示，一段时间</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300437&amp;idx=1&amp;sn=ad54df3cda5fc07ac3342e0d4676cbfa&amp;chksm=bc535b98490b134f47c634eefda56704353d47111843b181b64a7660271d0c6cc3446d9066c6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 30 Dec 2026 12:15:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[把百万上下文显存压到几十 MiB？HorizonKV 在 MLX 与 vLLM 上实测]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNg0zIa8VibroNOqam5KZwbsIflQpQcHTJWBIlqibFZk8iaaKia99I2QstF1mgZEiboCMJOKu9mpNGhUZia5MVC8yicQ3AqqNy6BqIHICs/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 王为 这几天 AI 圈都在刷 LastKV——让所有层共享最后一层历史缓存，128K 显存直降约 90%。但它要改模型架构重新训练或微调，手头现成的 Qwen4、DeepSeek 今天直接用</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300437&amp;idx=2&amp;sn=c6ecc60586799576f0afbc835cdc82ff&amp;chksm=bc3f1633ff3421ddd9c414e1a5a95f0731172fa97fa3427b153e525069a1a7342219186219c6&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 30 Dec 2026 12:15:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[鸿智数创陈奇的年度观察｜从模型竞速到场景落地，2027年具身智能的机会在哪里？]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiadWM6cUwKPzC1Js620dcNhuoicQK5iclcWIqic7VmdiaTs7EMrgiccYRUUK0mG26fgUUsL62niaa4B81xMl6iaJkmBnAibp9bhIcqIMak/640?wxtype=jpeg&amp;wxfrom=0"/><p>2026 年，具身智能产业正在经历一场从技术驱动向应用驱动的转变。上半年，机器人本体厂商加速量产，具身大模型密集发布，围绕数据、算力和算法的竞争持续升温。进入下半年，通用大模型加速向物理世界延伸，越来</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300437&amp;idx=3&amp;sn=ca8ac7378a23ade5554041ac9ce6c7d4&amp;chksm=bce69c22ebaa4817a14c4422d1848ae30d988358c78197d9387be9973a8dde5af7b60444a42c&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 30 Dec 2026 12:15:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[从问数到自建 Agent，出海企业正在把主动权还给业务一线]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNjvLyOD3icuibaIibVJU2yAO4p4YIsw4nud7aIbDibBY63bqmxJWSY9EkfRibBZl9IYCaFMfrEeDh9xkURdXMzkIR4o9UAKvvpEgXUw/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | 王玮 越来越多中国企业开始面对出海之后的问题：产品已经卖到海外，怎样才能真正在当地做起生意，并且长久地做下去？一些消费电子企业开始在海外建立仓储和售后服务网络，过去主要依靠经销商开拓海外市场</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651300406&amp;idx=1&amp;sn=9b5f01d6aae60b97275b4ed06825743f&amp;chksm=bce332feae5b2fda74adde7b5d82caa7564e1bcf2107158f306679b2c360af5ce09e71766cb6&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNgwjia6X09PvbMBhMibaVa3FBmdTYA7NJae15w4ssfI4cHXMxLN4gEcO9Y7Kajdn9WPUCEcQCnia5wRDXr0O1pfJf86OTpA2n1oss/640?wxtype=jpeg&amp;wxfrom=0"/><p>编译｜宇琪策划 | Tina如果你在过去一年里认真调过 LLM 的生产任务，你一定和上下文窗口搏斗过：文档太长装不下，你需要切块、嵌入、检索、合并，每一步都在泄漏信息。然后你写了工具调用，让模型通过</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299304&amp;idx=2&amp;sn=404914d6a1a8f165d988722f33e56929&amp;chksm=bc55fb13ce778c520bd23c3b8e0d0a77d4b5c1655bba86bf6cb3d55f174be0a8a04c41a781ca&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Mon, 14 Dec 2026 14:40:54 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Claude 写了 800 行脚本完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgQPMexcmYVnYaDIellhHPvYJ5llAxs0EWCDHrBwmLhiafhRJ5LliaicCRMLsFG3ljBPe0hn5HjeNDCDvtglcib2jVERqM6oNwEKzQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Claudio Masolo 译者 | 田橙 Yelp 已经将其 Cassandra 集群从传统的自管 Kubernetes 集群 迁移 到 Amazon EKS。它没有在节点之间传输数据，</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299304&amp;idx=3&amp;sn=28028a537096be048822de4f960db6d8&amp;chksm=bc38829fb143644d3f6eb333b1d9a7787866ff76e2acd879a7c3911b7fd9993e3b600e4e57c8&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 14 Dec 2026 14:40:54 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/hLLZnAbUwNgV4cOAVR40DpmL1MSn9JoGaryibc5OLwOHkzDOuwnkhuSoUmSIMgWCjJh7YibLkLPzUA0dXLKKFW7uVHPGpAkVTpOS2I9jB9aibc/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者 | Tina “我们奖励智能体达成目标，但它们会不惜一切代价去实现这些目标。”图灵奖与诺贝尔奖得主杰弗里·辛顿（Geoffrey Hinton）今年 11 月曾这样警告自主智能体的内在倾向。在辛</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299170&amp;idx=1&amp;sn=9c6f60f117878c9b82618cafb45d781e&amp;chksm=bc6ec3587f3d9381f440a436c6bbe0e8c64a4911735cef19aeeaec10d6e1a12be4a67a60fb6d&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 13 Dec 2026 10:15:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/hLLZnAbUwNiayqzlYPDFyZrOrbrF8chMJeYUZVQ7FlHicVlgPiaOQ1Ng2KQ5biaPpBYJ1TibP6pFXObKxNPjmA4ndp9YkmyGfdCPYJrx32U7QN4Q/640?wxtype=jpeg&amp;wxfrom=0"/><p>让 coding agent 把一个算法优化一版并不难，难的是让它连续优化上百轮，并且越改越好。把这样一场搜索全部交给 agent 自己管理时，我们在对照实验中看到：搜索很快收窄到一两个方向；每一轮都</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&amp;mid=2651299170&amp;idx=2&amp;sn=d12656a7cd9bc161805028cf43350661&amp;chksm=bc79b31671ba34f1b4a126b30200e810b71a51f98ec9952cebdd7400579441091af9581aedd2&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Sun, 13 Dec 2026 10:15:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

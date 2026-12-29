@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[从黑盒到可观测：DataWorks DataAgent 的可观测能力建设]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz6YLU9EIYUrYoCicicWsrz9daAGQzySAqUVLTkkodT9yUwHYzXJHJkemjsyj3xicvn0QNxdJ9gZWDNzjibvtgshwEf4FZZ4xmfdhYg/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 95 篇文章（ 本文阅读时间：约 25 分钟 ）01摘要随着 DataWorks DataAgent 从单一数据助手逐步演进为跨控制台、IDE、BFF、模型网关、MCP 与数据服务</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513216&amp;idx=1&amp;sn=fdf8557fe04699ff0488559c836c2c0a&amp;chksm=ce9b9b6e118b1865e0fea2278fcc217a325496b4c7abe585f16eaebf3db3a78a68c10837c106&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[TSGR 淘宝主搜 ITEM&amp;SKU 混合粒度生成式检索：不只生成，更要价值选优]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz6fbXtEqurr6Q6eFD7cHiaJ1yJOBnROd94agzZzWwaEC4zhTiaCu0WVwBcdlAGC5bicLtORPNmfBKGI1cxx4txssKKyOHrrTI8Nuc/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 94 篇文章（ 本文阅读时间：约 40 分钟 ）01背景近段时间来，生成式召回依托基座大模型的通用能力，能够深入刻画用户序列中的意图偏好、解析复杂 query 的背景信息，在长尾</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513195&amp;idx=1&amp;sn=7f9722418d9337f9cd02325f9b6e0c27&amp;chksm=ce0f2e7a3d79bb54fad04f97ea1981c0c8662ce418e5b270aab118973d3e1aa2c897b2de8167&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/kN3t5R6pdz6ibB4GtpL4FviaicxcskvGvvqq4aZHUibic2sjto4s6sSdXj2Gnia6ib8avITbzejvSmXdBAfy0nr2UbsP24vn887kma4yWDhcm0rdTI/640?wxtype=jpeg&amp;wxfrom=0"/><p>这是2026年的第 58 篇文章（ 本文阅读时间：约 20 分钟 ）前言：「5 人 7 天」 实验本文分享一个案例。5人、7天，用 Qoder 开发 QoderWork，完成了传统情况下需要 20 人</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511376&amp;idx=1&amp;sn=24f1d3ed57ccb6b4faad4a1aaac091bd&amp;chksm=ce5b216802bafdbc3f66a1ef7cb76ba14ebc7f859e82bb8e2e684c22ebbffd31e4a1ee345e7b&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 04 Sep 2026 18:08:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[AI Agent 应用精细化评测：评测体系设计与工程实践]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/kN3t5R6pdz6dia1cSu61ibyGykj3Je4lJDQsjRzujQeyeAoJoYavjC78l0LrttxFDDEgbuMTUkUHuUfViaItnwKzqvw6DgBSJWglSj4AhcT8qQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>Good evaluations help teams ship AI agents more confidently. Without them, it’s easy to get stuck in</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247511370&amp;idx=1&amp;sn=c9f4ff1d054cb229ac2f8c1462fcb05e&amp;chksm=ce280955d3c380290f54719205870075d4313d0f21874cb2b0504695eda94de8fd1b02f190c0&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Wed, 02 Sep 2026 18:10:14 +0800</pubDate>
     </item>
   </channel>
 </rss>

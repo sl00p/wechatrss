@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[这周 GitHub 上贼火的 7 个开源项目，英伟达那个有点东西。]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU35lqmwX2icFtsO74hLkkqNDfWbMCw8hSq0qjYTYeTY3HBr8LHycTiawGN3iaaKr1pkiaYRbAphfkJ6l3WIZE79oRTkicibr9mccykxg/640?wxtype=jpeg&amp;wxfrom=0"/><p>018 个 Agent 一起干活只看左边这张照片，你能在谷歌地图上找到拍照的地方吗？中间这张街景，就是英伟达刚开源的 Agent NOCA 找出来的。虽然一个是傍晚，一个是大白天。还真对上了。NOCA</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539344&amp;idx=1&amp;sn=9dd8d5bde94155bf49ae7c0ddf1200dd&amp;chksm=f88efcd83d908fcdd212bd4b6730c99f973c0c81c6a5358bbd55d9a862b3dfce3672c70bd5ae&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 30 Dec 2026 15:18:44 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[发现一个收录了 1400 多个音频模型的网站。]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU1SzakOYibpGviapklAIO5ryIAnVTbxZILxhz8ic6VUrvNlUBesD5dGCsEYt8nNyTb0EarUfoMUgDtv3Lf4IV1tqk04YVIQH6JHwo/640?wxtype=jpeg&amp;wxfrom=0"/><p>先给大家听一首歌。白居易作词，AI 作曲。唱到「忽闻水上琵琶声，主人忘归客不发」这儿，直接来了一段电吉他，还挺带感的。上面这首歌，就是用 GitHub 上一个叫 ACE-Step 1.5 的开源项目生</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247539343&amp;idx=1&amp;sn=311c64c70eb5327759d4359afc225d74&amp;chksm=f88b5438658983dd06cd43c2b10bde02c1b9d4d33c8e35ea6b870dcd70068adbe223c0494aa3&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU304Lv8mH4Ohg5dXMlPwwRqoHd0VB9XbNGib0QzjSB3CYFPPysaRsZghSaJLRSFy6Nck2Afb5RrpHC536SddVBGf940nzjX7Ov4/640?wxtype=jpeg&amp;wxfrom=0"/><p>我家的投影仪遥控器，经常找不到。找到之后，也是开机、打开腾讯视频找到播放记录，继续看上次没看完的综艺或者电视剧。想看电影的时候也纠结。饭都吃到一半了，电影还没选好。后来我就想，我电脑就在客厅，能不能直</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537902&amp;idx=1&amp;sn=bab85f388e137fed4534ec70fc77f18b&amp;chksm=f87cd67bc1ca769909000a1771cf4efaae3b1c05cfbc443e422e58590e4ffc2a50fb997d5d56&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Tue, 20 Oct 2026 10:10:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[玩了一天 1.2 万人收藏的开源音乐模型，真的惊艳到我了。。。]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/M2ibDBMdECU3SwHmEg1JXffGtfTajtD2MzZThZZsyjPSIRsCc1s4tiaGibXaaoFADTmT4c5xUDYE3roMR9ACrnic4O5scTA2PXYS3iaUicEIkvpc8/640?wxtype=jpeg&amp;wxfrom=0"/><p>这两天，我在电脑上部署了一个音乐生成项目，叫 YuE2。惊艳到我了。。。这是香港科技大学联合 M-A-P、Noiz AI、斯坦福大学等机构，搞出的开源音乐生成模型。给它一段歌词，再说说想要什么风格，它</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&amp;mid=2247537876&amp;idx=1&amp;sn=8ba02c7b1a619f84c1bb1f5ea34c1856&amp;chksm=f8407a7cc6856fe156d30571dc6105f0ded147e100fa389a3afd45803bfe2e5bb06e1dd21f32&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Mon, 19 Oct 2026 14:07:29 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,6 +11,12 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[万字长文：AI Infra 与内存墙——从 HBM 瓶颈到注意力架构演进]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz904CtaIYX9ev2gnPaT6Ex41ibluxica1MhtIOaiauX7GPCByZENL1Ae3mNJqH0TxIOp5hEZ8UicLMK93HvfFZzhjftjOk18ibMZB9BX8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：binnnliu前段时间给团队做了一次关于 AI Infra 与内存墙的技术分享。分享中很多前因后果只能点到为止，所以重新整理成这篇完整的长文，把整条脉络系统梳理了一遍分享给大家。另外，本次技术</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812523&amp;idx=1&amp;sn=d9db8438223892f1f239ae94d2c8f50e&amp;chksm=bf0ceba4707deab5add7ca85d49c7124de508e743d7a731517208c60a59b87c16b7722234686&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Wed, 30 Dec 2026 17:45:16 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[UltraCache：高性能 KV Cache 架构实践]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/KVER9adz9069g5icyOE8Z8RVxWmDVZsGsYzvdeo6MbVTaX95e8zgyibFZBIgkksqBiaHsBmEEPbRiaIw0JkxjecrNqUTe6SxQkJ8ldhxXN4ARR8/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：刘金明导语 UltraCache 是一套与推理服务伴生的高性能分布式 KV Cache。在 SGLang 或 vLLM 中一次配置，即可利用推理机富余的内存、SSD 和 RDMA 带宽，按网络域</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812481&amp;idx=1&amp;sn=35a790428648a30ce26a1753589f6406&amp;chksm=bf5ac36cd50659fd784d05c269873788a4a47bb47718eb834e69d1f9c4a0ba9aa5ef9f75a2ec&amp;scene=0&amp;xtrack=1#rd</link>
@@ -303,12 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz907icfTaHPMZufbeu3h7ynjOIBmeo6IbproyksASwTEuibLKJDlw0XeT8TEcXs5yQv6nGv4Ib5noiaQGo1hEa9Itdw9ib12EbWibzSoA/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：careylu，AI Agent开发工程师SRE 每天面对去重后数百个错误码告警：retcode 含义不清、调用链难追、运行时证据分散。人工排查一个错误码需要 3～8 小时不等，大量时间花在跨系</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804239&amp;idx=1&amp;sn=877bddfed68e73a327c4c25e836d8258&amp;chksm=bf21ac0f895af63b1acdd850166b5b7c431e7acf415b7915531a0637ebc7cc316d2922754cf8&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Wed, 23 Sep 2026 17:28:48 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[腾讯15年资深后台工程师，转战大模型推理的抉择]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/KVER9adz904gdjicVYAib0O4OeuH9XellwmBicxbI0q6SpEhu8WYjcgypU9xPM1MyDNrDfKMooMpgLkvamlTicZIbjrP45a73n5mw0QHJlrwlYI/640?wxtype=jpeg&amp;wxfrom=0"/><p>作者：吴银光导语：本文讲述腾讯15年资深后台工程师，在 AI 时代如何入门大模型推理工程。全文围绕三条主线展开：从资深后台工程师到推理工程新人的抉择、推理工程的入门路径与自检方法、AI Infra 与</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649804238&amp;idx=1&amp;sn=5071d1c07d4c99fac83cbfe0a3860344&amp;chksm=bf29532b163a0c2089c3a77f537308c7aee07c7260aca89dcd9b22ed27efa969ff729778254e&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Tue, 22 Sep 2026 18:55:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
