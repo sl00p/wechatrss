@@ -11,6 +11,24 @@
       <link>https://mp.weixin.qq.com/</link>
     </image>
     <item>
+      <title><![CDATA[游戏辅助工具逆向原理深度剖析]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1ssq57IglGSoichpcjA3mn3GPGINf7lxpg4wskYuaJHfH7OFZJGy6BZicgWF9CwjuJAcltIxM2JF32WcpyAKLsIUUme2OwiaujgQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>01 卡密登录分析AndroidManifest.xml设置入口为com.example.myapplication.SplashActivity。android:name="com.example.</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625830&amp;idx=1&amp;sn=f94cd5bf3cb4f7b3b768dee147d402db&amp;chksm=b0ab68372b08421e0eee0f1b8c139528ef1380b6eef5d22f7585a3ab7b0a140ab9647e2616b8&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 31 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI增强的攻击检测：从规则迭代到检测能力自进化]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0sPrlGIicQwYOS84Rems5o7gUZ7E1YGmxqkj9OkGYbXWw2ReawziaLeDjia7X7Sz0GD4na09qibtF14ibticEVYaut8gdleAsWv0CUQ/640?wxtype=jpeg&amp;wxfrom=0"/><p>12月27日，在2026京粤港澳网络空间安全大会人工智能安全与前沿技术论坛暨2026安满周专题报告发布会上，蚂蚁集团高级算法专家翁海琴以《AI增强的攻击检测：从规则迭代到检测能力自进化》为题作主旨演讲</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625830&amp;idx=2&amp;sn=9fdc1a0991fd3d2a76544a3c3542b587&amp;chksm=b09d56259f4652a6c74b5c226ad0188249bba4cc719dcff1fd1e1941ccde9da067d21bca0e61&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 31 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[谷歌确认黑客窃取两款 Gemini 4 AI 模型代码]]></title>
+      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1Z3mBicmMRl15hic08vYRcqXOdyqLTnvNea7P70OvoQBc72RTNnhb3H3Shf1bjsE0SKP74HiaMy1cuwcYPDibQVfibcib1JIV2Zckwg/640?wxtype=jpeg&amp;wxfrom=0"/><p>谷歌对外证实，攻击者利用员工凭证相关漏洞，窃取 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的模型代码，用户数据未受到影响。✦事件经过✦攻击者在 2026 年 12 月 2</p>]]></description>
+      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625830&amp;idx=3&amp;sn=f982b28c8aaacd87974c2951bdeed776&amp;chksm=b0a9b6ab2b318447aad17f75314ef8566ad47dcdf0ec8cad0161412286185ee22978adcc4635&amp;scene=0&amp;xtrack=1#rd</link>
+      <pubDate>Thu, 31 Dec 2026 17:59:00 +0800</pubDate>
+    </item>
+    <item>
       <title><![CDATA[音频社交客户端逆向]]></title>
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1C4wbfSBOZmCvsI1MdT0MXWWVwa0Jnpyy6dT4Z4Qf9D7iaIp7ITK5wicA2w0slibIUfZxYTNkpl9iaic6hTARic6aHatJX9z0eCGGjo/640?wxtype=jpeg&amp;wxfrom=0"/><p>反编译 apk 提取文件，从 dex 字符串和 native 库两个方向入手，分析对外入口与接口、深链回调链、模拟器与 hook 检测机制三部分。逆向线能理到什么程度没把握，基本的应该能达到。可能干不</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625817&amp;idx=1&amp;sn=157116c0eeef88281e3f176e479bc675&amp;chksm=b0a23daa52aa18b1b80164627c52fb75fb392e71050a72a1b5fcfbd69ed18c9f9b4e11ca527c&amp;scene=0&amp;xtrack=1#rd</link>
@@ -291,24 +309,6 @@
       <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K1b07I26XQB9naJK9Rlj3PbyI2BsxPAUXibSoAbhbgyDTcVLCrqzAr32DTRZS2f3dO3Kw4IvrsqpBIXZSGWib5bUeCrPV5IBLnh4/640?wxtype=jpeg&amp;wxfrom=0"/><p>该攻击利用浏览器扩展与 Windows 恶意程序协同运行，可修改真实网银页面中的交易信息，并通过伪造验证界面获取用户身份认证信息。意大利反欺诈安全公司 Cleafy 近日披露了一种名为 Wallet</p>]]></description>
       <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625252&amp;idx=3&amp;sn=b8b02e3afd92c4d7104260ef0901e0a9&amp;chksm=b052186bb0438d7503670e42f481410230f43a904e95e50354570b508c0a73e43ff43b330c76&amp;scene=0&amp;xtrack=1#rd</link>
       <pubDate>Fri, 11 Dec 2026 17:59:00 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[海外电商app白盒 AES 识别与密钥恢复]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K0yYuGIqLMKKibTbLUlRfUCSia0syzOxanQb065uUMMDc5NfWxHicEfwnLMZ8wlgHickHZnOogSgKeU6dia9tSib7V4SUeS749YiajQvM/640?wxtype=jpeg&amp;wxfrom=0"/><p>1.前言本文记录如何从 ARM64 指令 trace D:\tome\tome_u2_new4.trace 出发，定位 extra 字段的数据处理路径，识别其中的白盒 AES-128-CTR，并从 l</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625202&amp;idx=1&amp;sn=bbc6cc720e0c25abca96757cd01dc85e&amp;chksm=b0f1bbc028cca3902579b9f65df6ecbd38b3686a1ac2aad3c3957d8c80d98c28cb09d12b5815&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Dec 2026 18:04:32 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[F5 确认 BIG‑IP APM 漏洞已在野利用，未认证远程代码执行风险]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/mmbiz_jpg/Cpo2XCpI7K202Qx8WySHbjDAaFFibKWVjXELicYbz4mJwqTWPxK0q1IBUG7yVd5u2qsWgYYK6XmeoktGt891OvDyc2FaEQxvofTH9jkI1rbz8/640?wxtype=jpeg&amp;wxfrom=0"/><p>漏洞编号：CVE‑2026‑145717近日，F5 官方发布安全公告，确认 BIG‑IP Access Policy Manager（APM）存在一处临界级别远程代码执行漏洞，且已经监测到攻击者在真实</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625202&amp;idx=2&amp;sn=2f5a4f8678242a399b8993aa4d807ad2&amp;chksm=b00b15739542562771cee896ccb460974026c7b300b4e4a23b5515e42140c78bb35340487e5a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Dec 2026 18:04:32 +0800</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[第9章内容更新 | 企业Al Agent安全异常行为监控实战]]></title>
-      <description><![CDATA[<img referrerpolicy="no-referrer" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/Cpo2XCpI7K3oqhn1BGnJo8GicRkY8MsjLWHPIvMwth1dx3c0etVRxd52iaocsugWZ9mYpuPFvVJCJdS4hZF4NfZeYBcluTVw8wIia6YF304VzU/640?wxtype=jpeg&amp;wxfrom=0"/><p>随着大语言模型在企业中的快速普及，AI 调用行为已成为安全管理的新盲区。员工将 API密钥、数据库凭证、客户隐私数据直接粘贴至对话窗口，攻击者通过 Prompt 注入绕过 Agent 安全策略，Tok</p>]]></description>
-      <link>http://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625202&amp;idx=3&amp;sn=aa23fffd76236487a3a1c5067bd4c2c0&amp;chksm=b0c7043a526854d4a0166ccd6732b84b2f4e93fc594c18383f3a497cc0928de99e54dc84898a&amp;scene=0&amp;xtrack=1#rd</link>
-      <pubDate>Thu, 10 Dec 2026 18:04:32 +0800</pubDate>
     </item>
   </channel>
 </rss>
